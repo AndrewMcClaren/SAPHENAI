@@ -67,7 +67,7 @@ Un cambio por prompt: gasta menos créditos y, si algo sale mal, es fácil rever
 
 ## Estado al 21/10 en la noche (informe de Lovable)
 
-**Alerta:** los cambios se hicieron en **una copia del proyecto que empezó vacía**: sin usuarios, sin empresas, sin procesos programados y sin las 8 claves (Twilio, Gemini y otras). Además, Lovable dice que el flujo de capacitación por WhatsApp **no existe** en esa copia, aunque el prototipo que se le mostró a Jennifer el 11 de junio sí tenía cápsulas. Es muy probable que la copia salga del código exportado el 1 de junio, que no tiene cápsulas. **Hay que confirmar qué proyecto es cuál antes de seguir.**
+**Alerta:** los cambios se hicieron en **una copia del proyecto que empezó vacía**: sin usuarios, sin empresas, sin procesos programados y sin las 8 claves (Twilio, Gemini y otras). Además, Lovable dice que el flujo de capacitación por WhatsApp **no existe** en esa copia, aunque el prototipo que se le mostró a Jennifer el 11 de junio sí tenía cápsulas. **Confirmado (21/10):** la copia es un **remix del proyecto original**. Un remix copia el código, pero no la base de datos, los procesos programados ni las claves, y eso explica por qué arrancó vacía. El remix está conectado a GitHub en `AndrewMcClaren/saphen-ai` (privado; la cuenta `andresparada-dev` de este PC no tiene acceso). Falta confirmar si el original sí tiene el flujo de cápsulas y cuál de los dos proyectos está publicado en saphenai.lovable.app.
 
 | Prompt | Estado en la copia |
 |---|---|
