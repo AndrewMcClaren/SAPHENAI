@@ -25,7 +25,9 @@
 
 ## Contexto para leerle (menos de 1 minuto)
 
-> "SAPHEN es un asistente por WhatsApp para consultores en seguridad y salud en el trabajo que asesoran a varias micropymes. Recoge la evidencia que mandan los trabajadores, avisa los vencimientos y envía capacitaciones cortas. Tengo un prototipo, pero nadie lo usa ni paga todavía. Hablé con dos consultores SST. La primera ya se arregla con WhatsApp y Drive. El segundo, con 20 años de experiencia, me dijo que no pagaría porque ya hace casi todo con Gems de Gemini por $20.000 al mes. Así que mi competencia real no es otro software: es la IA general. Necesito decidir dónde la IA me da algo que un Gem no da."
+> "SAPHEN es una startup de cumplimiento normativo con IA para micropymes. Empezamos por seguridad y salud en el trabajo, con un asistente por WhatsApp para el consultor SST que atiende varias empresas: recoge la evidencia de los trabajadores, avisa los vencimientos y envía capacitaciones cortas. La visión de largo plazo es un 'cerebro operativo' de la micropyme, alimentado por todo lo que pasa por WhatsApp. Hoy tengo un prototipo, pero nadie lo usa ni paga. Hablé con dos consultores: la primera se arregla con WhatsApp y Drive; el segundo, con 20 años de experiencia, no pagaría porque ya hace casi todo con Gems de Gemini por $20.000 al mes. Tengo dos dudas: dónde me da la IA algo que un Gem no da, y si me quedo en SST o pruebo otro nicho de cumplimiento."
+
+**Por qué así:** la visión (cumplimiento normativo y cerebro operativo) va en una frase, para que el mentor la conozca sin que la hora se vaya en eso. Las dos dudas quedan dichas desde el principio, y son las que le das para trabajar.
 
 ## Bloque A — Las preguntas de negocio (35 minutos)
 
@@ -34,6 +36,11 @@
 
 *Si dice que sí:* "¿Cómo lo explicarías en una frase para que un consultor lo entienda en 10 segundos?"
 *Si dice que no:* "¿Entonces dónde pondrías el valor?"
+
+**A1b. ¿Me quedo en SST o abro otro nicho de cumplimiento?**
+> "Con dos entrevistas, ninguna valida el problema. Estoy tentado de mirar otros nichos de cumplimiento, como SAGRILAFT o reportes a entidades de control, que parecen más urgentes. Mi plan es no cambiar todavía: hablar con 3 consultores técnicos o tecnólogos, que según el consultor de 20 años son los que sí sufren el problema. Si menos de 2 lo validan, crecer hacia lo que ese mismo consultor ya hace (ambiental, seguridad vial) antes de saltar a un nicho donde no conozco a nadie. ¿Qué evidencia necesitarías ver tú para decir 'cambia de nicho'?"
+
+*Lo que buscas:* un criterio para decidir, no una opinión sobre qué nicho es mejor. Si te recomienda un nicho, pregúntale: "¿A quién conoces que sufra ese problema y con quien pueda hablar esta semana?".
 
 **A2. ¿Dónde hace falta IA y dónde no?**
 > "De mis tres trabajos (recoger evidencia, alertar vencimientos y capacitar), creo que las alertas son reglas y no necesitan IA. La IA la usaría para leer la foto o el documento que manda el trabajador, sacar la fecha y archivarlo en la carpeta correcta. ¿Lo partirías igual? ¿Qué me cuesta vender como IA algo que no lo es?"
