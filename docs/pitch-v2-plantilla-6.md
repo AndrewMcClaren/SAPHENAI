@@ -1,0 +1,108 @@
+# Pitch v2 en la plantilla institucional de 6 diapositivas
+
+**Fecha:** 21 de octubre de 2026. **Pitch:** martes 27 de octubre, etapa de Ideación, virtual, 2 minutos.
+**Fuentes:** el correo de Santoto Emprende del 21/10, la "Cartilla Pitch - Santoto Emprende 2026" y la plantilla `PRESENTACION-MULTICAMPUS.pptx` (en Descargas).
+
+## Lo que cambió con el correo
+
+| Antes | Ahora (obligatorio) |
+|---|---|
+| 4 slides de contenido en la plantilla anterior (`pitch-santoto-emprende-2026.pptx`, 5 slides en total) | **Exactamente 6 slides**: portada, 4 de contenido y cierre, en la plantilla nueva |
+| Fondo de la plantilla anterior | **Fondo institucional de la plantilla nueva**, sin cambiarlo |
+| Títulos cambiados por los nombres de los criterios | Se puede ajustar el contenido y la distribución, pero hay que **conservar la estructura** |
+
+**Hay que pasar todo el contenido a la plantilla nueva.** El pitch actual no sirve tal como está.
+
+## Lo que evalúa el jurado en Ideación (9 criterios)
+
+Problema · propuesta de valor · **prototipo** · mercado · impactos y ODS · comunicación · liderazgo · convicción · tiempo (2 minutos). **La marca no se evalúa en Ideación.**
+
+Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo atiende bien, la propuesta de valor y qué la hace distinta, el prototipo, el mercado objetivo y cómo llegarías a él, y el ODS conectado con el impacto. **Sin prometer ingresos recurrentes:** eso es de otra etapa y quita puntos.
+
+## Errores del pitch actual que hay que quitar
+
+| Dice hoy | Problema |
+|---|---|
+| "Hoy maneja 10-15 empresas" | Supuesto. El único dato real es 7 (Jahir) |
+| "El papeleo mensual no le deja aceptar más" y "El techo no es la demanda. Es el Excel" | Jahir dijo lo contrario: su límite es conseguir clientes |
+| "2 consultoras SST comprometieron pilotos" | Falso desde el 20/10 |
+| "Meta: de 15 a 40-50 empresas" | Sin evidencia |
+| "Crecemos hacia tributario, laboral y operaciones" | Contradice el análisis: se crece por lo que el mismo consultor ya hace (ambiental, seguridad vial) |
+| ODS 8 y ODS 16 | La cartilla pide poder explicar la conexión en una frase. Mejor uno solo y bien explicado: **ODS 8, meta 8.8** |
+
+## Contenido slide por slide
+
+### Slide 1 — Portada
+- **SAPHEN AI**
+- **Etapa de Ideación**
+- **El nombre tal como quedó en el formulario de inscripción.** La cartilla dice que si los nombres no coinciden con la inscripción es causal de descalificación. Revisa si te inscribiste como "Andres" o "Andrés" y usa exactamente eso.
+
+### Slide 2 — Describe tu idea (con el enlace del video, obligatorio)
+- **Título de apoyo:** "El asistente del consultor SST por WhatsApp"
+- SAPHEN le escribe a cada trabajador por WhatsApp, recoge la evidencia (foto, documento, asistencia), la archiva con fecha y deja la carpeta de cada empresa lista para la inspección.
+- **Para quién:** el consultor SST independiente que atiende varias micropymes.
+- **Etapa:** idea en estructuración con prototipo funcional, sin ingresos.
+- **Enlace del video, abajo:** https://youtu.be/qIczj7hrNy8
+
+### Slide 3 — Alineación con los ODS
+- **ODS 8, meta 8.8:** proteger los derechos laborales y promover entornos de trabajo seguros.
+- Los tres textos complementarios de la plantilla:
+  1. "Las mipymes generan el 80% del empleo" (Acopi y Anif, citados por La República).
+  2. "Capacitación en el celular, sin parar la operación."
+  3. "Evidencia que protege a la empresa y al trabajador ante una inspección."
+
+### Slide 4 — Describe: problema, propuesta de valor y prototipo
+1. **Problema:** 1,7 millones de empresas registradas (Confecámaras, 2024); toda empresa con al menos un trabajador debe tener SG-SST, y las empresas cumplen en promedio el 42% de los estándares (estudio académico de la U. Santo Tomás, 28 empresas). El consultor persigue fotos y firmas por WhatsApp y correo y las sube a mano a Drive.
+2. **Propuesta de valor:** "Un consultor ya puede redactar con IA. Lo que nadie hace por él es conseguir la evidencia." Diferencial: de 8 competidores revisados, ninguno junta varios clientes por consultor, WhatsApp para recoger la evidencia y la carpeta lista para imprimir.
+3. **Prototipo:** reemplaza la gráfica de ejemplo ("Serie1") por **una captura del prototipo**: el WhatsApp con una evidencia recibida y el panel donde aparece archivada. El prototipo es un criterio de Ideación y la gráfica de ejemplo no dice nada.
+
+### Slide 5 — Mercado
+**Ojo:** la plantilla dice que esta slide aplica solo a las etapas Temprana y Crecimiento, pero la cartilla pone **Mercado** como criterio de Ideación ("demuestra que conoces a tu mercado objetivo y cómo llegarías a él"). Úsala para el mercado y confírmalo con el coordinador.
+- **Cliente:** el consultor SST independiente; foco inicial en técnicos y tecnólogos con varias micropymes.
+- **Tamaño:** más de 170.000 licencias SST expedidas (MinSalud, 2013-2022, vía Safetya). ~10.000 consultores independientes como **estimación propia**.
+- **Cómo llegamos:** LinkedIn y referidos entre consultores; nosotros configuramos sus primeras 3 empresas.
+- **Cómo se compra:** demo por WhatsApp → configuramos 3 empresas → prueba de 2 semanas → plan mensual desde $35.000 por empresa.
+- **Las 3 fotos de ejemplo de la plantilla** se cambian por imágenes propias (capturas del prototipo o del flujo). No uses imágenes con marcas ajenas.
+
+### Slide 6 — Gracias
+- **La petición, en una línea:** "Buscamos 3 consultores para el piloto y capital semilla para pasar a WhatsApp verificado e IA con protección de datos."
+- Correo de contacto.
+
+## Guion de 2 minutos (274 palabras, dentro de las 250-280 de la cartilla)
+
+| Slide | Tiempo | Guion |
+|---|---|---|
+| 1 | 10 s | "Soy Andrés Parada, de SAPHEN AI. Una consultora SST me dijo: para el Ministerio, lo que no está documentado no existe." |
+| 2 | 15 s | "SAPHEN es el asistente por WhatsApp del consultor SST independiente: le escribe a cada trabajador, recoge la evidencia y la deja lista para la inspección. Hoy es un prototipo funcional." |
+| 3 | 15 s | "Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan el 80% del empleo, y sus trabajadores casi no se capacitan porque la empresa no los suelta. Con SAPHEN aprenden desde el celular, sin parar la operación." |
+| 4 | 55 s | "En Colombia hay 1,7 millones de empresas y toda empresa con un trabajador debe tener SG-SST, pero cumplen en promedio solo el 42% de los estándares. Ese cumplimiento lo sostiene un consultor que persigue fotos y firmas por WhatsApp y correo, y las sube a mano a Drive. Entrevisté consultores. Uno con 20 años me dijo que no pagaría, porque ya redacta con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no redacta; consigue y prueba la evidencia. Revisé ocho competidores y ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir. Este es el prototipo: el trabajador manda la foto, SAPHEN la archiva con fecha y el consultor la ve en su panel." |
+| 5 | 20 s | "Le vendemos al consultor, no a la pyme. Hay más de 170.000 licencias SST; empezamos por técnicos y tecnólogos con varias micropymes. Llegamos por LinkedIn y referidos, configuramos nosotros sus primeras tres empresas y cobramos desde 35.000 pesos por empresa al mes." |
+| 6 | 5 s | "Buscamos tres consultores para el piloto y el capital semilla para pasar a WhatsApp verificado. El consultor asesora; SAPHEN consigue la evidencia." |
+
+**Por qué este guion suma en cada criterio:**
+- **Liderazgo:** cuenta una decisión tomada con evidencia ("me dijo que no pagaría… eso definió el producto"). Es justo lo que pide la cartilla: "cuenta una decisión difícil que tomaste y qué aprendiste".
+- **Convicción:** usa datos propios (entrevistas, 8 competidores revisados) en lugar de frases genéricas.
+- **Coherencia con el video:** el video habla del posicionamiento anterior. La frase de la entrevista explica el cambio sin contradecirlo.
+- **La frase final** es la que el jurado debe recordar.
+
+**Lo que puede cambiar después de la mentoría de IA del jueves:** la frase de la propuesta de valor ("SAPHEN no redacta; consigue y prueba la evidencia"). Si Julián la mejora, cámbiala en la slide 4 y en el guion.
+
+## Pendientes que exige la cartilla
+
+- [ ] **Confirmar por correo** con la sede la hora exacta del turno, la plataforma y si se presenta con diapositivas. No presentarse a la hora fijada es descalificación inmediata.
+- [ ] **Verificar la asistencia al Bootcamp:** no haber hecho al menos un curso es causal de descalificación.
+- [ ] **Mentorías:** cierran el 23 de octubre. Ir a todas las confirmadas.
+- [ ] **Nombres iguales a los del formulario de inscripción.**
+- [ ] **Sin marcas ajenas:** nada de logos de WhatsApp, Gemini, Lovable, Twilio ni de competidores en las slides. Escribir "WhatsApp" como palabra está bien.
+- [ ] **Ensayos:** cronometrar entre 1:50 y 2:00, grabarse, ensayar con alguien ajeno al tema y hacer simulacro de preguntas (sábado y domingo), prueba técnica el lunes 26.
+
+## Preguntas probables (de la cartilla), con respuesta en menos de 20 segundos
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Quién es tu cliente y por qué te elegiría? | El consultor SST independiente con varias micropymes. Porque le conseguimos la evidencia de cada trabajador sin que tenga que perseguirla, y le dejamos la carpeta lista para la inspección. |
+| ¿Qué te diferencia de lo que ya existe? | Revisamos ocho competidores: unos le venden a la empresa, otros cobran el WhatsApp aparte y ninguno junta varios clientes, WhatsApp y la carpeta imprimible. Y frente a ChatGPT o Gemini: ellos redactan, nosotros conseguimos la evidencia. |
+| ¿Cómo ganas dinero? | Suscripción mensual del consultor por número de empresas, desde $35.000 por empresa. El piloto empieza con 3 empresas. |
+| ¿Qué harías con el capital semilla? | Pasar el WhatsApp del sandbox a un número verificado, usar IA de pago que proteja los datos de salud de los trabajadores y arrancar los primeros pilotos. |
+| ¿Qué sigue en los próximos tres meses? | Tres consultores usando SAPHEN cada semana con al menos una empresa real, y el primer pago antes de terminar noviembre. |
+| ¿Cómo mides tu impacto y tu ODS? | Trabajadores capacitados y evidencias recogidas por mes en las micropymes de los consultores del piloto. |

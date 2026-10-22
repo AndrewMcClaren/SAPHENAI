@@ -25,7 +25,7 @@ SAPHEN AI es un asistente por WhatsApp que le ordena el SG-SST al **consultor SS
 1. **Reactivar a Jennifer** (no responde desde junio): pedirle sus números (empresas, tarifa), un piloto con 3 de sus empresas configurado por ti y permiso para citarla. Las preguntas están en `entrevista-jennifer-notas.md`.
 2. **Confirmar "10-15 empresas por consultor"**: sigue siendo un supuesto y es la pregunta más probable del jurado. Jahir tiene 7. Pregúntalo a Julieth y a Jennifer.
 3. **Conversaciones por LinkedIn**, según `guia-linkedin-consultores.md`. El 19/10 respondieron 3 consultores: Jahir (llamada hecha el 20/10, veredicto rojo; pedirle 2 colegas técnicos o tecnólogos), Julieth (por agendar el jueves 22 o el viernes 23) y Astrid (noviembre). Karen, Henry, Camilo, Nydia y Mireya siguen pendientes, y faltan los enlaces de sus perfiles. Todo está en `seguimiento-consultores.md`.
-4. **Actualizar las slides** (`pitch-santoto-emprende-2026.pptx`, editable en `pptx-edit/`):
+4. **Pasar el pitch a la plantilla institucional nueva (6 slides, obligatoria desde el correo del 21/10):** contenido y guion en `docs/pitch-v2-plantilla-6.md`; plantilla y cartilla en `plantilla-santoto/`. **Actualizar las slides** (`pitch-santoto-emprende-2026.pptx`, editable en `pptx-edit/`):
    - Agregar las capacitaciones por WhatsApp a la slide 3.
    - En la slide 4, cambiar "2 consultoras comprometieron pilotos": **ya no es cierto**. Frase propuesta en `analisis-entrevista-jahir.md`, sección 8.
    - En la slide 2, no afirmar "10-15 empresas": el único dato real es 7 (Jahir).
