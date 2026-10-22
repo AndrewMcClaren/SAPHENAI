@@ -1,5 +1,7 @@
 # Pitch v2 en la plantilla institucional de 6 diapositivas
 
+**Archivo armado:** `pitch-santoto-emprende-2026-v2.pptx` (y su PDF). El guion de cada slide va en las notas del orador. Se generó con `plantilla-santoto/scripts/build_pitch_v2.py`. Los íconos SVG de la plantilla se cambiaron por círculos numerados propios, porque no traen imagen de respaldo y no se ven en todas las versiones de PowerPoint.
+
 **Fecha:** 21 de octubre de 2026. **Pitch:** martes 27 de octubre, etapa de Ideación, virtual, 2 minutos.
 **Fuentes:** el correo de Santoto Emprende del 21/10, la "Cartilla Pitch - Santoto Emprende 2026" y la plantilla `PRESENTACION-MULTICAMPUS.pptx` (en Descargas).
 
