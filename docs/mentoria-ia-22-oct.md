@@ -59,6 +59,8 @@
 
 ## Bloque B — Preguntas técnicas (solo si domina el tema)
 
+**Si ves que domina la parte técnica,** usa las preguntas 3.1, 3.3, 3.4 y 8.1 de `preguntas-tecnicas.md`: cómo medir que la IA no invente normas, cómo protegerse de que un trabajador manipule al bot, qué proveedor de IA usar con datos de salud y qué medir en el piloto. Ese documento tiene además las preguntas para el ingeniero y para José Álvaro.
+
 **B1. Que la IA no invente normas.**
 > "Si el sistema se equivoca en una norma, el que queda mal es el consultor. ¿Cómo lo controlo? Pensaba que cite el artículo, que cuando no sepa le pase la pregunta al consultor y armar una prueba con preguntas reales."
 
