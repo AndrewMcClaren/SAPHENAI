@@ -97,7 +97,15 @@ Lovable revisó el original (saphenai.lovable.app) sin cambiar nada. Resultado:
 1. **En el panel de admin del original, pulsar "Sincronizar CRON_SECRET".** Después, en la siguiente hora en punto, pedirle a Lovable que revise si el proceso de alertas de Vigía devolvió 200 en vez de 401.
 2. **Probar el WhatsApp:** escribirle al número del sandbox desde tu celular. Si no responde, volver a unirte enviando `join <código>`; el código está en la consola de Twilio, en la sección del sandbox de WhatsApp.
 
-## Decisión pendiente: ¿original o remix?
+## Decidido (22/10): el remix es el proyecto oficial
+
+El original se quedó sin créditos y sin acceso (límite alcanzado). Consecuencias:
+- No se puede pulsar "Sincronizar CRON_SECRET" ni copiar las claves del original: **todas las claves salen de su fuente** (tabla de abajo).
+- El subdominio `saphenai` no se puede liberar: **el enlace de las slides 4 y 6 pasa a saphen-ai.lovable.app**.
+- Al mover el webhook de Twilio al remix, el WhatsApp del original deja de responder. Es lo esperado.
+- El original sigue publicado como respaldo; no se borra.
+
+## Comparación que llevó a la decisión
 
 | | Original (saphenai.lovable.app) | Remix (saphen-ai.lovable.app) |
 |---|---|---|
