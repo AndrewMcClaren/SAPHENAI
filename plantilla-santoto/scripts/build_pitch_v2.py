@@ -149,7 +149,7 @@ write(c3, [
     P(("del empleo del país está en las mipymes", True, 16, NAVY), space_after=4),
     P(("Acopi y Anif, citados por La República", False, 11, MUTED)),
 ])
-notes(s, "15 s · Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan el 80% del empleo, y sus trabajadores casi no se capacitan porque la empresa no los suelta. Con SAPHEN aprenden desde el celular, sin parar la operación.")
+notes(s, "15 s · Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan el 80% del empleo, y sus trabajadores casi no se capacitan porque la empresa no los suelta. Con SAPHEN van a poder aprender desde el celular, sin parar la operación.")
 
 # ---------- Slide 4: problema, propuesta, prototipo ----------
 s = S[3]

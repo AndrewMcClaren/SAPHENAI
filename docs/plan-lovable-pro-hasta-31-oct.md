@@ -80,6 +80,36 @@ Un cambio por prompt: gasta menos créditos y, si algo sale mal, es fácil rever
 | 13. Vencidas | Hecho. El proceso diario corre a las 00:15 (hora de Bogotá); la primera vez es la noche del 21 |
 | 14, 15 y 16 | Pendientes |
 
+## Decisión: el remix pasa a ser el proyecto oficial
+
+**saphenai.lovable.app es el original** y no tiene ninguno de los cambios. El remix sí los tiene, está conectado a GitHub y no arrastra las empresas de prueba. Pasarse al remix cuesta un día de configuración; volver a aplicar los 10 cambios al original cuesta créditos y deja el código fuera de GitHub.
+
+**El original no se borra ni se toca hasta después del pitch:** es el respaldo.
+
+### Pasos (jueves 22, antes del congelamiento)
+
+| # | Quién | Qué |
+|---|---|---|
+| 1 | Tú, en Lovable | Guardar en el remix las 8 claves que pide Lovable (Twilio, Gemini y las demás), con los mismos valores del original. Se ponen en el formulario de claves de Lovable, nunca en el chat |
+| 2 | Tú | Crear tu cuenta en el remix y pedirle a Lovable que te asigne "Ferretería El Tornillo S.A.S." (prompt 17) |
+| 3 | Lovable | Crear los procesos programados que tenía el original (prompt 18) |
+| 4 | Tú, en Twilio | En la configuración del sandbox de WhatsApp, cambiar la URL del webhook por la del remix: `https://saphen-ai.lovable.app/api/public/twilio/whatsapp` |
+| 5 | Tú | Probar de punta a punta: mandar una foto por WhatsApp y ver que aparece como evidencia en el panel. Si funciona, **tomar la captura limpia para la slide 4 y grabar el clip de respaldo** |
+| 6 | Tú, en Lovable | **Publicar el remix:** hoy saphen-ai.lovable.app responde "No working published build found yet", así que nadie puede verlo. Si Lovable deja cambiar el subdominio, liberar `saphenai` en el original (por ejemplo, ponerle `saphenai-v1`) y asignárselo al remix. Si no, cambiar el enlace en las slides 4 y 6 por saphen-ai.lovable.app |
+| 7 | Tú | Descargar el PDF de la carpeta para inspección (prompt 9) y revisarlo, o pasármelo |
+
+**Si el WhatsApp no queda funcionando el jueves en la noche:** el pitch va sin demo en vivo, solo con las slides (en Ideación basta con el prototipo conceptual), y el enlace de las slides apunta a saphen-ai.lovable.app, que ya tiene el mensaje correcto.
+
+**17. Asignar la empresa de demostración**
+> Ya creé mi cuenta con el correo [tu correo]. Asígname como consultor de "Ferretería El Tornillo S.A.S." y verifica que la veo en "Mis empresas". No cambies nada más.
+
+**18. Procesos programados**
+> En este proyecto no existen los procesos programados que tenía el proyecto original. Ya guardé las claves. Crea los procesos que necesita la app para funcionar: las alertas de vencimiento por WhatsApp a los contactos de cada empresa y las alertas de Vigía SST, además del proceso diario de vencidas que ya creaste. Al final dime cuáles creaste, a qué hora corre cada uno y cómo veo si corrieron.
+
+### La capacitación por WhatsApp
+
+Lovable dice que el flujo de capacitación (cápsulas, envío al trabajador, pregunta de verificación y registro) **no existe en el código**. Como el remix copia el código del original, lo más probable es que el original tampoco lo tenga, y que lo que se le mostró a Jennifer en junio fueran mensajes del agente, no un flujo completo. **Compruébalo en el original.** Mientras tanto, el pitch no presenta la capacitación como algo que ya funciona. Construirla queda para después del 27 (prompt 7).
+
 ## Correcciones del panel (salieron de la revisión del 21/10)
 
 Van **antes** del prompt 8, el miércoles 21 o el jueves 22. Son errores que un consultor o un jurado notaría.
