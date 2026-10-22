@@ -65,6 +65,21 @@ Un cambio por prompt: gasta menos créditos y, si algo sale mal, es fácil rever
 **12. WhatsApp real** (después de registrar el número en Twilio)
 > Cambia el remitente de WhatsApp del sandbox al nuevo número [número en formato +57…]. Quita de las instrucciones de vinculación el paso de enviar "join <código>". El webhook sigue siendo /api/public/twilio/whatsapp.
 
+## Estado al 21/10 en la noche (informe de Lovable)
+
+**Alerta:** los cambios se hicieron en **una copia del proyecto que empezó vacía**: sin usuarios, sin empresas, sin procesos programados y sin las 8 claves (Twilio, Gemini y otras). Además, Lovable dice que el flujo de capacitación por WhatsApp **no existe** en esa copia, aunque el prototipo que se le mostró a Jennifer el 11 de junio sí tenía cápsulas. Es muy probable que la copia salga del código exportado el 1 de junio, que no tiene cápsulas. **Hay que confirmar qué proyecto es cuál antes de seguir.**
+
+| Prompt | Estado en la copia |
+|---|---|
+| 1 a 6 | Hechos. La empresa de demostración existe, pero nadie la ve porque no hay usuarios |
+| 7. Capacitación por WhatsApp | **No se pudo:** el flujo no existe en la copia |
+| 8. Mis empresas | Hecho |
+| 9. Carpeta para inspección | Hecho, **sin revisar el PDF** |
+| 10. /privacidad | Hecho. Usa `privacidad@saphenai.com`: **confirmar que ese correo existe y recibe mensajes**; si no, la política incumple la Ley 1581 |
+| 11 y 12. IA de pago y WhatsApp real | Pendientes: faltan las claves |
+| 13. Vencidas | Hecho. El proceso diario corre a las 00:15 (hora de Bogotá); la primera vez es la noche del 21 |
+| 14, 15 y 16 | Pendientes |
+
 ## Correcciones del panel (salieron de la revisión del 21/10)
 
 Van **antes** del prompt 8, el miércoles 21 o el jueves 22. Son errores que un consultor o un jurado notaría.
