@@ -1,0 +1,11 @@
+﻿.claude/
+.agents/
+graphify-out/
+pptx-edit/
+flyers/
+*.mp4
+*.png
+*.jpg
+*.pdf
+*.pptx
+

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>SAPHEN AI · Por qué</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=block" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  .canvas {
+    background:
+      radial-gradient(560px 520px at 92% 6%, rgba(176, 102, 67, 0.32), transparent 70%),
+      radial-gradient(600px 560px at 0% 96%, rgba(150, 118, 214, 0.20), transparent 70%),
+      linear-gradient(180deg, var(--bg-2), var(--bg));
+  }
+  h1 { font-size: 64px; margin-top: 24px; }
+  .bento { margin-top: 32px; display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+  .hero { grid-column: span 12; }
+  .hero .core { display: flex; align-items: center; gap: 30px; padding: 24px 30px; background: linear-gradient(160deg, rgba(74, 38, 26, 0.95), rgba(22, 11, 8, 0.95)); }
+  .half { grid-column: span 6; }
+  .half .core { padding: 24px 26px; }
+  .num { font-weight: 800; letter-spacing: -0.04em; line-height: 0.95; }
+  .hero .num { font-size: 104px; white-space: nowrap; }
+  .half .num { font-size: 80px; margin-bottom: 12px; }
+  .stat-text { font-size: 21px; line-height: 1.4; color: var(--muted); }
+  .stat-text strong { color: var(--cream); font-weight: 600; }
+  .src { margin-top: 12px; font-size: 15px; letter-spacing: 0.04em; color: var(--faint); }
+  .quote .core { padding: 26px 30px; background: linear-gradient(180deg, rgba(36, 19, 14, 0.94), rgba(19, 10, 7, 0.94)); }
+  .quote .q { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: 40px; line-height: 1.12; color: var(--cream); }
+  .quote .q .accent { background: var(--aurora-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .close { margin-top: 24px; font-size: 25px; line-height: 1.42; color: var(--muted); }
+  .close strong { color: var(--cream); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <svg class="constellation" style="right:-90px; top:190px" width="320" height="320" viewBox="0 0 320 320">
+    <line x1="60" y1="40" x2="200" y2="80"/><line x1="200" y1="80" x2="280" y2="200"/><line x1="60" y1="40" x2="120" y2="200"/>
+    <line x1="120" y1="200" x2="280" y2="200"/><line x1="120" y1="200" x2="170" y2="300"/>
+    <circle cx="60" cy="40" r="5"/><circle cx="200" cy="80" r="7"/><circle cx="280" cy="200" r="5"/><circle cx="120" cy="200" r="6"/><circle cx="170" cy="300" r="5"/>
+  </svg>
+  <div class="grain"></div>
+
+  <div class="content">
+    <div class="brand"><img src="assets/icon-transparent.png" alt="">SAPHEN AI</div>
+
+    <span class="eyebrow" style="margin-top:30px"><span class="dot"></span>¿Por qué SAPHEN AI?</span>
+    <h1>Cumplir el SG-SST<br>no es opcional.<br><span class="serif">Hacerlo a mano, sí.</span></h1>
+
+    <div class="bento">
+      <div class="shell hero"><div class="core">
+        <div class="num copper-text">1,7 M</div>
+        <div>
+          <div class="stat-text"><strong>empresas en Colombia.</strong> Desde el primer trabajador, todas deben tener SG-SST.</div>
+          <div class="src">CONFECÁMARAS 2024 · DECRETO 1072 DE 2015</div>
+        </div>
+      </div></div>
+
+      <div class="shell half"><div class="core">
+        <div class="num copper-text">42%</div>
+        <div class="stat-text">es el <strong>cumplimiento promedio</strong> de los estándares en las empresas estudiadas: nivel crítico.</div>
+        <div class="src">GARCÍA-CARREÑO ET AL., 2020</div>
+      </div></div>
+
+      <div class="shell half"><div class="core">
+        <div class="num copper-text">$42 M</div>
+        <div class="stat-text">de multa a una microempresa si un incumplimiento causa un <strong>accidente mortal</strong>. En una pequeña: hasta $262 M.</div>
+        <div class="src">DECRETO 1072 · SMMLV 2026</div>
+      </div></div>
+
+      <div class="shell hero quote"><div class="core">
+        <div class="q">“En una inspección, lo que no está documentado <span class="accent">no existe.</span>”</div>
+      </div></div>
+    </div>
+
+    <p class="close">Y el consultor que sostiene todo eso trabaja entre WhatsApp, correo y carpetas de Drive. <strong>SAPHEN AI convierte ese caos en un sistema.</strong></p>
+
+    <div class="footer">
+      <span class="footnote">El empleado digital del consultor SST</span>
+      <span class="pill">saphenai.lovable.app
+        <span class="knob"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

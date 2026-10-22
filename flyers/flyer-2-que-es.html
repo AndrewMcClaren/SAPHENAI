@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>SAPHEN AI · Qué es</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=block" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  h1 { font-size: 72px; margin-top: 24px; }
+  .lead { margin-top: 20px; font-size: 26px; max-width: 900px; }
+  .bento {
+    margin-top: 32px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 16px;
+  }
+  .core { position: relative; padding: 24px 26px 24px; }
+  .card-head { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
+  .card-head .icon { width: 54px; height: 54px; margin: 0; flex: none; }
+  .card-head .icon svg { width: 27px; height: 27px; }
+  .card-title { font-size: 29px; margin: 0; }
+  .card-text { font-size: 21px; }
+  .a { grid-column: span 7; }
+  .b { grid-column: span 5; }
+  .c { grid-column: span 5; }
+  .d { grid-column: span 7; }
+  .a .core { background: linear-gradient(160deg, rgba(74, 38, 26, 0.95), rgba(22, 11, 8, 0.95)); }
+  .tag {
+    position: absolute; top: 22px; right: 22px; padding: 6px 13px; border-radius: 999px;
+    font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+    color: #1a0b06; background: var(--copper-grad);
+  }
+  .a .card-head { margin-top: 30px; }
+  .duo { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .duo .core { padding: 20px 24px; display: flex; align-items: center; gap: 18px; }
+  .duo .k { font-size: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--copper-hi); white-space: nowrap; }
+  .duo .v { font-size: 22px; line-height: 1.35; color: var(--cream); }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <svg class="constellation" style="right:-60px; top:20px" width="340" height="300" viewBox="0 0 340 300">
+    <line x1="40" y1="60" x2="170" y2="30"/><line x1="170" y1="30" x2="290" y2="120"/><line x1="40" y1="60" x2="140" y2="180"/>
+    <line x1="140" y1="180" x2="290" y2="120"/><line x1="140" y1="180" x2="240" y2="270"/>
+    <circle cx="40" cy="60" r="6"/><circle cx="170" cy="30" r="5"/><circle cx="290" cy="120" r="7"/><circle cx="140" cy="180" r="6"/><circle cx="240" cy="270" r="5"/>
+  </svg>
+  <div class="grain"></div>
+
+  <div class="content">
+    <div class="brand"><img src="assets/icon-transparent.png" alt="">SAPHEN AI</div>
+
+    <span class="eyebrow" style="margin-top:30px"><span class="dot"></span>¿Qué es SAPHEN AI?</span>
+    <h1>El empleado digital<br>del <span class="serif">consultor SST.</span></h1>
+    <p class="lead">Automatiza el día a día del SG-SST de <strong>todas sus empresas</strong>. El operario solo responde por <strong>WhatsApp</strong>: sin apps ni portales.</p>
+
+    <div class="bento">
+      <div class="shell a"><div class="core">
+        <span class="tag">El dolor número 1</span>
+        <div class="card-head">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
+          <div class="card-title">Capacitaciones por WhatsApp</div>
+        </div>
+        <div class="card-text">Cápsulas cortas que el trabajador responde desde su celular, sin parar la operación.</div>
+      </div></div>
+      <div class="shell b"><div class="core">
+        <div class="card-head">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></div>
+          <div class="card-title">Alertas de vencimientos</div>
+        </div>
+        <div class="card-text">Exámenes médicos, inspecciones y reuniones obligatorias, antes de que se venzan.</div>
+      </div></div>
+      <div class="shell c"><div class="core">
+        <div class="card-head">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 7h6l2 2h10v10H3z"/><path d="m9 14 2 2 4-4"/></svg></div>
+          <div class="card-title">Evidencia ordenada</div>
+        </div>
+        <div class="card-text">Fotos y firmas de WhatsApp, organizadas por empresa con fecha y hora.</div>
+      </div></div>
+      <div class="shell d"><div class="core">
+        <div class="card-head">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 15h7M9 18h4"/></svg></div>
+          <div class="card-title">Documentos explicados</div>
+        </div>
+        <div class="card-text">La IA le explica al representante legal qué está firmando y por qué, en lenguaje simple.</div>
+      </div></div>
+    </div>
+
+    <div class="duo">
+      <div class="shell"><div class="core"><span class="k">Consultor</span><span class="v">Un panel con todas sus empresas y su nivel de cumplimiento.</span></div></div>
+      <div class="shell"><div class="core"><span class="k">Empresa</span><span class="v">Cero apps nuevas. Todo pasa por WhatsApp.</span></div></div>
+    </div>
+
+    <div class="footer">
+      <span class="footnote">Prototipo funcional · Pilotos con consultores SST</span>
+      <span class="pill">saphenai.lovable.app
+        <span class="knob"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

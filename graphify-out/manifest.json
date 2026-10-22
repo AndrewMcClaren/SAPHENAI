@@ -1,0 +1,122 @@
+{
+  "skills-lock.json": {
+    "mtime": 1792163209.9867167,
+    "seen": 1792164524.2363334,
+    "ast_hash": "62c54d36d1a66f74dbf82e93445abdac",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1792163714.214313,
+    "seen": 1792164524.2363424,
+    "ast_hash": "ead343f829b5433db4813bc5239ddff9",
+    "semantic_hash": ""
+  },
+  "saphen_content_master_30.md": {
+    "mtime": 1782932651.2324882,
+    "seen": 1792164962.9476,
+    "ast_hash": "fd7d775831bc8f53f38c6b73cfb22ec4",
+    "semantic_hash": "fd7d775831bc8f53f38c6b73cfb22ec4"
+  },
+  "docs/deck-saphen.md": {
+    "mtime": 1792214650.4876387,
+    "seen": 1792253931.16536,
+    "ast_hash": "a184a4abb7eeda4925c4cd6630042c27",
+    "semantic_hash": ""
+  },
+  "docs/web-saphen.md": {
+    "mtime": 1792164512.5395947,
+    "seen": 1792164962.9475958,
+    "ast_hash": "1aed2f9afb515f5a4be8a4d5fd6b708e",
+    "semantic_hash": "1aed2f9afb515f5a4be8a4d5fd6b708e"
+  },
+  "docs/informe-saphen.md": {
+    "mtime": 1792164627.88577,
+    "seen": 1792164962.94759,
+    "ast_hash": "52adaf595ac4b6d3b81e066c75a48064",
+    "semantic_hash": "52adaf595ac4b6d3b81e066c75a48064"
+  },
+  "docs/analisis-cerebro-operativo-recurrencia.md": {
+    "mtime": 1792206107.520924,
+    "seen": 1792253931.16535,
+    "ast_hash": "1cd03bd368e849881b9be3fc225232bd",
+    "semantic_hash": ""
+  },
+  "docs/analisis-estrategico-integral.md": {
+    "mtime": 1792249584.28065,
+    "seen": 1792253931.1653533,
+    "ast_hash": "21602b1308f2a44a84b03601963722c7",
+    "semantic_hash": ""
+  },
+  "docs/analisis-video-postulacion.md": {
+    "mtime": 1792249576.8915157,
+    "seen": 1792253931.1653554,
+    "ast_hash": "7e03d7266585d2b11b99a04a9b6f80cc",
+    "semantic_hash": ""
+  },
+  "docs/benchmark-startups-global.md": {
+    "mtime": 1792214692.4920633,
+    "seen": 1792253931.1653574,
+    "ast_hash": "2c67f49a937460bbd2d64dee1ae7663f",
+    "semantic_hash": ""
+  },
+  "docs/entrevista-jennifer-notas.md": {
+    "mtime": 1792250780.381251,
+    "seen": 1792253931.165362,
+    "ast_hash": "a227c3af5945ee650f091b77d522dbb1",
+    "semantic_hash": ""
+  },
+  "docs/entrevistas-consultores-sst.md": {
+    "mtime": 1792205558.0680335,
+    "seen": 1792253931.165364,
+    "ast_hash": "a21b6cc119f22156a9b74e85705002ea",
+    "semantic_hash": ""
+  },
+  "docs/estrategia-anti-inercia.md": {
+    "mtime": 1792207327.0051227,
+    "seen": 1792253931.1653657,
+    "ast_hash": "70b4d846d07ad23758054ccdb3f3dd1b",
+    "semantic_hash": ""
+  },
+  "docs/evaluacion-stack-rivales-fundraising.md": {
+    "mtime": 1792214692.8639781,
+    "seen": 1792253931.1653674,
+    "ast_hash": "51c6656253bd8d08880679103e032726",
+    "semantic_hash": ""
+  },
+  "docs/guia-linkedin-consultores.md": {
+    "mtime": 1792247462.9427085,
+    "seen": 1792253931.165369,
+    "ast_hash": "afae93d7f9f22adb5de496af9f85ccaa",
+    "semantic_hash": ""
+  },
+  "docs/mapa-competitivo-pg.md": {
+    "mtime": 1792206986.2545693,
+    "seen": 1792253931.1653748,
+    "ast_hash": "cf197940b40bf913fe14c43684f19b04",
+    "semantic_hash": ""
+  },
+  "docs/plan-5-dias-santoto.md": {
+    "mtime": 1792244581.508922,
+    "seen": 1792253931.1653764,
+    "ast_hash": "04a6a0477ae7eb498b7573d90650ea2e",
+    "semantic_hash": ""
+  },
+  "docs/plan-ejecucion-mom-test.md": {
+    "mtime": 1792206326.4790542,
+    "seen": 1792253931.1653783,
+    "ast_hash": "10f883575f40c64d8a631c7f1951d1fc",
+    "semantic_hash": ""
+  },
+  "docs/verificacion-cifras-pitch.md": {
+    "mtime": 1792249839.144244,
+    "seen": 1792253931.16538,
+    "ast_hash": "e2a67c9d515a0f2efbef761f62ec2344",
+    "semantic_hash": ""
+  },
+  "docs/estado-producto-pg.md": {
+    "mtime": 1792253996.1764202,
+    "seen": 1792254361.3122816,
+    "ast_hash": "115a1a6146fdd65aa038244622191781",
+    "semantic_hash": ""
+  }
+}

@@ -1,0 +1,108 @@
+# Cómo aprovechar Lovable Pro hasta el 31 de octubre
+
+**Contexto:** el plan Pro vence el 31/10/2026. El pitch es el 27/10. Después del 31 quedas en el plan gratis, con pocos créditos diarios.
+**Regla de oro:** cambios pequeños antes del pitch, nada grande entre el 23 y el 27 (riesgo de romper el demo), y lo pesado para el piloto entre el 28 y el 31.
+
+## Lo primero, hoy: conectar Lovable con GitHub
+
+Es lo más valioso que puedes hacer con el Pro, y no gasta créditos.
+- El código exportado que tienes en Descargas es del **1 de junio**: está desactualizado (no trae las cápsulas de capacitación, por ejemplo).
+- Con GitHub conectado, el código actual queda a tu nombre, y después del 31 puedo revisarlo y editarlo aquí con Claude Code **sin gastar créditos de Lovable**. Los cambios se sincronizan solos con Lovable.
+- En Lovable: **Settings → GitHub → Connect**, crea el repositorio y pásame el enlace o clónalo en esta carpeta.
+
+## Calendario
+
+| Fecha | Qué hacer en Lovable | Por qué |
+|---|---|---|
+| **Sáb 17 - dom 18** | GitHub. Prompts 1 a 4 (textos de la web, tono del bot, etiquetas internas) | Son cambios de texto: baratos y sin riesgo |
+| **Lun 19 - mar 20** | Prompts 5 a 7 (datos de demo, respuesta sin información, flujo de capacitación). **Graba el clip de respaldo apenas funcione** | Es lo que se ve en el pitch |
+| **Mié 21 - jue 22** | Prompt 8 (vista "Mis empresas"), solo si lo anterior quedó estable | Refuerza la promesa "un panel con todas tus empresas" |
+| **Vie 23 - lun 26** | **Congelado:** ningún cambio al producto | Que nada se rompa antes del pitch |
+| **Mar 27** | Pitch | |
+| **Mié 28 - vie 31** | Prompts 9 a 12 (carpeta para inspección, política de datos, IA de pago, WhatsApp real). Antes de que venza el Pro: confirma que GitHub tiene la última versión y descarga una copia de la base de datos | Deja listo el piloto |
+
+## Prompts listos para pegar
+
+Un cambio por prompt: gasta menos créditos y, si algo sale mal, es fácil revertirlo.
+
+**1. Textos de la página de inicio**
+> En la página de inicio cambia solo los textos del hero. Etiqueta superior: "PARA CONSULTORES SST". Titular: "El empleado digital del consultor SST". Segunda línea, en cursiva y con el mismo degradado actual: "por WhatsApp." Subtítulo: "Evidencia, alertas de vencimiento y capacitaciones del SG-SST de todas tus empresas. El operario solo responde por WhatsApp." Elimina la frase "Sin consultores externos. Sin software nuevo." No cambies el diseño, los colores ni los botones.
+
+**2. Sección Kaizen, Lean y Six Sigma**
+> Oculta en la página de inicio la sección de Kaizen, Lean Flow y Six Sigma. No la borres del código; solo no la muestres. No modifiques las demás secciones.
+
+**3. Tono del bot**
+> En los prompts de todos los agentes y en los mensajes fijos del bot de WhatsApp, cambia el voseo ("tenés", "recordá", "sos", "querés", "podés") por tuteo neutro colombiano ("tienes", "recuerda", "eres", "quieres", "puedes"). Agrega a cada prompt de agente esta instrucción: "Escribe en español colombiano neutro, tuteando, sin voseo ni modismos regionales." No cambies la lógica.
+
+**4. Etiquetas internas**
+> En el panel "Tu empresa", sección "Lo que pasó hoy", no muestres nombres internos de agentes como ORCHESTRATOR o FALLBACK: muestra siempre "SAPHEN". En el copiloto, oculta el contador "Base de conocimiento (RAG) N chunks" para los usuarios que no sean administradores.
+
+**5. Empresa de demostración**
+> Crea una empresa de demostración ficticia: "Ferretería El Tornillo S.A.S.", 8 trabajadores, riesgo II, en Bogotá. Como tiene menos de 10 trabajadores, usa Vigía SST (no COPASST) y los 7 estándares mínimos de la Resolución 0312 de 2019. Carga 3 obligaciones próximas: un examen médico ocupacional periódico, la capacitación del mes y la autoevaluación anual de estándares mínimos (artículo 27 de la Resolución 0312). En los documentos de ejemplo, reemplaza cualquier nombre de empresa real por nombres ficticios.
+
+**6. Cuando la IA no tiene la respuesta**
+> Cuando el copiloto o un agente no tenga información verificada, en lugar de "No tengo información verificada sobre ese tema" responde: "Esa consulta la debe revisar tu consultor SST. Ya le dejé la pregunta en su panel." Crea además una tarea pendiente visible para el consultor en su panel, con la pregunta, la empresa y la fecha.
+
+**7. Flujo de capacitación de punta a punta**
+> Revisa de punta a punta el flujo de capacitación por WhatsApp: el consultor programa una cápsula, el trabajador la recibe, responde la pregunta de verificación y en el panel del consultor aparece como completada, con nombre, fecha y hora. Si algún paso falla, corrígelo sin cambiar el diseño. Al final dime qué pasos probaste.
+
+**8. Vista "Mis empresas" del consultor**
+> Crea una vista "Mis empresas" para el consultor: una tabla con todas sus empresas, el puntaje de cumplimiento de cada una, cuántas obligaciones vencen en los próximos 15 días y la fecha de la última evidencia recibida. Al hacer clic en una empresa se abre su panel. Usa el mismo estilo visual del resto de la app.
+
+**9. Carpeta para inspección**
+> En el panel de cada empresa agrega un botón "Descargar carpeta para inspección" que genere un PDF con: datos de la empresa, estándares que le aplican, capacitaciones realizadas con fecha y asistentes, evidencias recibidas (foto, fecha, hora y quién la envió) y obligaciones pendientes. Usa la librería jspdf que ya está en el proyecto.
+
+*Por qué este:* Jennifer contó que el Ministerio revisa unas cosas en digital y otras en físico, y que antes de cada inspección ella reúne todo a mano.
+
+**10. Política de tratamiento de datos (Ley 1581)**
+> Crea la página /privacidad con la política de tratamiento de datos personales de SAPHEN AI según la Ley 1581 de 2012: responsable y correo de contacto, finalidades (gestión del SG-SST, recordatorios y evidencias por WhatsApp), tratamiento de datos sensibles de salud con autorización expresa, derechos del titular (conocer, actualizar, rectificar y suprimir), procedimiento para consultas y reclamos, y fecha de vigencia. Enlázala en el pie de página y en el paso de autorización al vincular WhatsApp.
+
+*Ojo:* es un borrador. Pídele a alguien de la universidad (consultorio jurídico) que lo revise antes del piloto.
+
+**11. IA de pago como principal** (solo después de activar la facturación en Google AI Studio)
+> Cambia el orden de los proveedores de IA: usa primero GEMINI_API_KEY (Gemini directo) y deja el gateway de Lovable solo como respaldo. Mantén el manejo de errores 402 y 429 que ya existe.
+
+**12. WhatsApp real** (después de registrar el número en Twilio)
+> Cambia el remitente de WhatsApp del sandbox al nuevo número [número en formato +57…]. Quita de las instrucciones de vinculación el paso de enviar "join <código>". El webhook sigue siendo /api/public/twilio/whatsapp.
+
+## Correcciones del panel (salieron de la revisión del 21/10)
+
+Van **antes** del prompt 8, el miércoles 21 o el jueves 22. Son errores que un consultor o un jurado notaría.
+
+**13. Obligaciones vencidas**
+> En la pestaña SGSST de cada empresa, cuando la fecha de vencimiento de una obligación ya pasó y no tiene evidencia, muestra el estado "Vencida" en rojo, no "pending". Cuando una obligación recurrente (mensual, trimestral, semestral, anual) se cumple o se vence, crea la siguiente con la nueva fecha. Revisa que el proceso programado (cron) que hace esto esté corriendo, y dime cuándo corrió por última vez.
+
+*Por qué:* hoy, 21 de octubre, la "Inspección general de seguridad" del 6 de julio sigue en "pending". Las alertas de vencimiento son uno de los tres trabajos de SAPHEN, y no están funcionando.
+
+**14. Obligaciones según el tamaño de la empresa**
+> Las obligaciones que se crean para cada empresa deben depender del número de trabajadores y del nivel de riesgo, según la Resolución 0312 de 2019. Si la empresa tiene 10 trabajadores o menos, usa "Vigía SST" en lugar de COPASST (la reunión mensual del COPASST no aplica). Muestra en la ficha de la empresa cuántos estándares mínimos le aplican (7, 21 o 62). No cambies el diseño.
+
+*Por qué:* "Industrial Manufactura" tiene 1 empleado y el sistema le asigna reunión mensual del COPASST.
+
+**15. Multa potencial**
+> Oculta la columna "Multa potencial" en el panel de administración y en el panel de la empresa hasta que la validemos. No borres el cálculo del código.
+
+*Por qué:* hoy muestra 10 salarios mínimos ($17.509.050) para empresas de 1 empleado. Según el Decreto 472 de 2015, el tope para una microempresa en una inspección es de 5 salarios (unos $8,75 millones). Una cifra inflada en un producto de cumplimiento le quita credibilidad. Además, desde el Decreto 2642 de 2022 las multas se calculan en UVT.
+
+**16. Limpiar las empresas de prueba**
+> En el panel de administración agrega un filtro "Ocultar empresas de prueba" activado por defecto. Marca como prueba "RLS Co A", "RLS Co B", "Universidad Demo SAS" y "Universidad Santo Tomás S.A.S.". En los paneles que ve el consultor o la empresa, muestra los estados y la recurrencia en español (pendiente, vencida, cumplida; mensual, trimestral, semestral, anual) y oculta los nombres internos como "inspecciones_seguridad".
+
+*Por qué:* la universidad aparece como empresa cliente, y los jurados del pitch son de esa universidad. No conviene que la vean como cliente si no lo es.
+
+## Lo que falta y no depende de Lovable
+
+| Pendiente | Dónde | Costo |
+|---|---|---|
+| Activar la facturación de Gemini (para el prompt 11) | Google AI Studio | ~US$10/mes de tope |
+| SIM prepago y registro del número como remitente de WhatsApp (para el prompt 12) | Twilio y Meta Business | ~$10.000 y ~US$10/mes |
+| Aprobar las plantillas de utilidad (recordatorios y vencimientos) | Meta, desde Twilio | Gratis |
+| Confirmar si el proyecto usa Lovable Cloud o un Supabase propio | Panel de Lovable | Define si pagas Supabase Pro |
+| Un consultor para el piloto (Jennifer: 3 empresas) | LinkedIn o WhatsApp | Tiempo |
+| Revisión de la política de datos | Consultorio jurídico de la universidad | Gratis |
+| Slides 2 y 3 con lo de la entrevista, y la frase de los pilotos | Pitch | Lo dejaste en espera |
+
+## Después del 31 de octubre
+
+- Con GitHub conectado, sigo los cambios aquí, desde el repositorio, sin créditos.
+- Con el plan gratis de Lovable usa solo los créditos diarios para cosas visuales pequeñas.
+- Si el piloto arranca con un consultor real, vuelve a contratar el Pro, US$25 al mes (está en el escenario B de `docs/inversion-stack-piloto.md`).

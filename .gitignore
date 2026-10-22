@@ -1,0 +1,16 @@
+# Videos del demo y de la postulación (pesan ~190 MB; se guardan aparte)
+*.mp4
+*.mov
+
+# Skills instaladas de terceros (se reinstalan desde skills-lock.json)
+.claude/skills/
+
+# Caché de graphify y perfiles temporales de render
+graphify-out/cache/
+flyers/.render-profile/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
