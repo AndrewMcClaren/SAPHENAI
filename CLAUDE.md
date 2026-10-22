@@ -51,4 +51,15 @@ Este proyecto tiene instaladas skills en `.claude/skills/`. Antes de responder, 
 | Revisar un deck o sus cifras | `ib-check-deck`, `deck-refresh` |
 | Navegar el código del proyecto | `graphify` |
 
+### Agentes del proyecto (`.claude/agents/`)
+
+Para tareas largas o que se pueden hacer aparte, delega en estos agentes en lugar de cargar las skills en la conversación principal. Cada uno precarga sus skills y conoce las reglas del proyecto.
+
+| Agente | Cuándo usarlo |
+|---|---|
+| `investigador-mercado-sst` | Verificar competidores, precios y cifras del mercado SST con fuente |
+| `analista-entrevistas` | Analizar una entrevista con un consultor o preparar el guion de la siguiente |
+| `verificador-cifras` | Antes de presentar o enviar cualquier material con números (pitch, deck, web) |
+| `revisor-producto-sst` | Revisar el panel, los flujos o el código contra la norma SST, la Ley 1581 y la confiabilidad |
+
 Las skills de finanzas (M&A, LBO, DCF, fondos) y de bufete (litigios, matters, investigaciones) no aplican a SAPHEN AI. Úsalas solo si el usuario las pide de forma explícita.
