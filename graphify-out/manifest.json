@@ -1,14 +1,14 @@
 {
   "skills-lock.json": {
-    "mtime": 1792163209.9867167,
-    "seen": 1792164524.2363334,
-    "ast_hash": "62c54d36d1a66f74dbf82e93445abdac",
+    "mtime": 1792254872.2751198,
+    "seen": 1792639664.538496,
+    "ast_hash": "9019185cad3d6dd477eb05d7cd811142",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1792163714.214313,
-    "seen": 1792164524.2363424,
-    "ast_hash": "ead343f829b5433db4813bc5239ddff9",
+    "mtime": 1792637333.5930352,
+    "seen": 1792639664.5385013,
+    "ast_hash": "f23351a1f80701bd40b08406a03fc9c1",
     "semantic_hash": ""
   },
   "saphen_content_master_30.md": {
@@ -18,9 +18,9 @@
     "semantic_hash": "fd7d775831bc8f53f38c6b73cfb22ec4"
   },
   "docs/deck-saphen.md": {
-    "mtime": 1792214650.4876387,
-    "seen": 1792253931.16536,
-    "ast_hash": "a184a4abb7eeda4925c4cd6630042c27",
+    "mtime": 1792552037.7174573,
+    "seen": 1792639664.5385315,
+    "ast_hash": "f7ea88477edc5d48d798493f1df8ce49",
     "semantic_hash": ""
   },
   "docs/web-saphen.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "docs/entrevista-jennifer-notas.md": {
-    "mtime": 1792250780.381251,
-    "seen": 1792253931.165362,
-    "ast_hash": "a227c3af5945ee650f091b77d522dbb1",
+    "mtime": 1792498888.5977485,
+    "seen": 1792639664.5385334,
+    "ast_hash": "cd17aba1df277b76917886ad375c4341",
     "semantic_hash": ""
   },
   "docs/entrevistas-consultores-sst.md": {
@@ -96,9 +96,9 @@
     "semantic_hash": ""
   },
   "docs/plan-5-dias-santoto.md": {
-    "mtime": 1792244581.508922,
-    "seen": 1792253931.1653764,
-    "ast_hash": "04a6a0477ae7eb498b7573d90650ea2e",
+    "mtime": 1792498752.5044136,
+    "seen": 1792639664.538567,
+    "ast_hash": "cd0806e3e824fe1a3feb6ee3ae17c959",
     "semantic_hash": ""
   },
   "docs/plan-ejecucion-mom-test.md": {
@@ -108,15 +108,129 @@
     "semantic_hash": ""
   },
   "docs/verificacion-cifras-pitch.md": {
-    "mtime": 1792249839.144244,
-    "seen": 1792253931.16538,
-    "ast_hash": "e2a67c9d515a0f2efbef761f62ec2344",
+    "mtime": 1792552044.950916,
+    "seen": 1792639664.5385823,
+    "ast_hash": "04384f7d96bbb241bee4006e42c5d9b8",
     "semantic_hash": ""
   },
   "docs/estado-producto-pg.md": {
     "mtime": 1792253996.1764202,
     "seen": 1792254361.3122816,
     "ast_hash": "115a1a6146fdd65aa038244622191781",
+    "semantic_hash": ""
+  },
+  "plantilla-santoto/scripts/build_pitch_v2.py": {
+    "mtime": 1792638843.2005405,
+    "seen": 1792639664.5384858,
+    "ast_hash": "5cc5af1b2f4cbf438f5fe0f42a5b1095",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1792639616.6996467,
+    "seen": 1792639664.5385044,
+    "ast_hash": "6d27bfc2ff859c57faaa088385a1faee",
+    "semantic_hash": ""
+  },
+  "docs/analisis-ax1-contabilidad-vs-sst.md": {
+    "mtime": 1792552037.7194738,
+    "seen": 1792639664.5385082,
+    "ast_hash": "9135d06ac20d115a9ea6b852a55501f8",
+    "semantic_hash": ""
+  },
+  "docs/analisis-entrevista-jahir.md": {
+    "mtime": 1792551153.8134854,
+    "seen": 1792639664.5385163,
+    "ast_hash": "836e6b7a61cb78d098ff3618b989f93d",
+    "semantic_hash": ""
+  },
+  "docs/ax1-y-competencia-sst.md": {
+    "mtime": 1792552009.581728,
+    "seen": 1792639664.5385263,
+    "ast_hash": "e622a81d8dd9bab5b42e6588702d7f16",
+    "semantic_hash": ""
+  },
+  "docs/entrevista-jennifer-transcripcion.md": {
+    "mtime": 1792498877.4636776,
+    "seen": 1792639664.5385354,
+    "ast_hash": "572eca8cfed6687ee94630812e82ed79",
+    "semantic_hash": ""
+  },
+  "docs/estado-saphen.md": {
+    "mtime": 1792639616.680592,
+    "seen": 1792639664.5385423,
+    "ast_hash": "2e28c7d9e62695777c87734d0ab7fb49",
+    "semantic_hash": ""
+  },
+  "docs/guion-jahir-20-oct.md": {
+    "mtime": 1792498056.9665103,
+    "seen": 1792639664.5385516,
+    "ast_hash": "9dc685c7c43262e5aada45aba8f8cf3e",
+    "semantic_hash": ""
+  },
+  "docs/guion-julieth.md": {
+    "mtime": 1792588633.9445734,
+    "seen": 1792639664.5385537,
+    "ast_hash": "8694a1a51bfc1e1e5d9ab2dd7b478bbf",
+    "semantic_hash": ""
+  },
+  "docs/inversion-stack-piloto.md": {
+    "mtime": 1792254941.8020568,
+    "seen": 1792639664.5385587,
+    "ast_hash": "f0b76d982dfeee70b6f604738c79aabf",
+    "semantic_hash": ""
+  },
+  "docs/mentoria-ia-22-oct.md": {
+    "mtime": 1792639028.7022722,
+    "seen": 1792639664.538563,
+    "ast_hash": "e64c17e5e2d581ddbed4926d2a90511f",
+    "semantic_hash": ""
+  },
+  "docs/pitch-v2-plantilla-6.md": {
+    "mtime": 1792638855.3700602,
+    "seen": 1792639664.5385652,
+    "ast_hash": "b3d68b27c6a1b596e509b4b80a5cfa44",
+    "semantic_hash": ""
+  },
+  "docs/plan-jueves-22-oct.md": {
+    "mtime": 1792636365.2597716,
+    "seen": 1792639664.5385714,
+    "ast_hash": "dce2d8d6b0d941e1401e101988a940ad",
+    "semantic_hash": ""
+  },
+  "docs/plan-lovable-pro-hasta-31-oct.md": {
+    "mtime": 1792591921.1231422,
+    "seen": 1792639664.538573,
+    "ast_hash": "0cde9cd0cb923dbb5d011b34c9127354",
+    "semantic_hash": ""
+  },
+  "docs/preguntas-jose-alvaro.md": {
+    "mtime": 1792551010.9418302,
+    "seen": 1792639664.5385752,
+    "ast_hash": "b4e5ca675ccd0a6449153b1674051f6d",
+    "semantic_hash": ""
+  },
+  "docs/preguntas-tecnicas.md": {
+    "mtime": 1792639028.2325346,
+    "seen": 1792639664.5385768,
+    "ast_hash": "ab8a4120c48a126410bf3c647e0ede07",
+    "semantic_hash": ""
+  },
+  "docs/seguimiento-consultores.md": {
+    "mtime": 1792588653.412235,
+    "seen": 1792639664.5385787,
+    "ast_hash": "e5b3ed81e553da97a812e12a784d90f6",
+    "semantic_hash": ""
+  },
+  "docs/validacion-problema-cumplimiento.md": {
+    "mtime": 1792551168.7071686,
+    "seen": 1792639664.5385802,
+    "ast_hash": "62943b4f143e49a5c4f8de1b1931b368",
+    "semantic_hash": ""
+  },
+  "imagenes/referencias/yc-requests-for-startups-otono-2026.webp": {
+    "mtime": 1792639591.2681694,
+    "seen": 1792639664.538589,
+    "ast_hash": "a7494c1acbe6325a063c1af2c13ead34",
     "semantic_hash": ""
   }
 }

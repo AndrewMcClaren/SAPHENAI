@@ -1,14 +1,19 @@
-# Graph Report - saphen  (2026-10-17)
+# Graph Report - saphen  (2026-10-21)
 
 ## Corpus Check
-- 20 files · ~42,727 words
+- 38 files · ~78,396 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 1 file(s) not represented in the graph (top: (none) 1)
+- Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 475 nodes · 508 edges · 38 communities (34 shown, 4 thin omitted)
-- Extraction: 90% EXTRACTED · 10% INFERRED · 1% AMBIGUOUS · INFERRED: 49 edges (avg confidence: 0.83)
+- 675 nodes · 694 edges · 52 communities (50 shown, 2 thin omitted)
+- Extraction: 92% EXTRACTED · 7% INFERRED · 1% AMBIGUOUS · INFERRED: 49 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `c0bb01c3`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Master Plan: 30 LinkedIn carousels
@@ -45,10 +50,24 @@
 - Carrusel 28: Integracion DIAN y contabilidad
 - Art. 216 CST (culpa patronal)
 - Carrusel 20: Estres de visitas ARL
-- Carrusel 7: Multiplicar clientes (consultores SST)
-- Carrusel 23: Riesgos del teletrabajo
-- Carrusel 29: Riesgos prestacion de servicios
+- Análisis de la entrevista con Jahir Hernández (20 de octubre de 2026)
+- Hoja de puntaje (marca durante la llamada; termínala en los 10 minutos siguientes)
+- build_pitch_v2.py
 - Cómo va SAPHEN AI, con el marco de Paul Graham (17 de octubre de 2026)
+- Pitch v2 en la plantilla institucional de 6 diapositivas
+- Cómo se diferenció AX1, y quién compite con SAPHEN en SST
+- Hoja de seguimiento
+- Estado de SAPHEN AI — para retomar desde otra cuenta
+- Preguntas para el profesor José Álvaro Rodríguez Botero
+- Mentoría "Inteligencia artificial aplicada a los negocios" — jueves 22 de octubre, 9:00 a 10:00 a. m.
+- Preguntas técnicas para fortalecer SAPHEN
+- ¿La contabilidad es tan urgente como el cumplimiento SST? Y qué copiar de AX1
+- Inversión en stack para el piloto: qué comprar con $900.000
+- Validación del problema: ¿el cumplimiento del SG-SST le duele a alguien lo suficiente como para pagar?
+- Llamada con Julieth Vanessa Moreno Vásquez — 20 minutos
+- Cómo aprovechar Lovable Pro hasta el 31 de octubre
+- Plan del jueves 22 de octubre
+- entrevista-jennifer-transcripcion.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `Master Plan: 30 LinkedIn carousels` - 32 edges
@@ -59,8 +78,8 @@
 6. `PARTE 2: Carruseles del 16 al 30 (Nuevos Conceptos y Prompts de Alta Fidelidad)` - 16 edges
 7. `Entrevista con consultora SST: Jennifer (11 de junio de 2026)` - 12 edges
 8. `Pitch Deck SAPHEN AI (2026)` - 12 edges
-9. `Guía: encontrar y entrevistar consultores SST por LinkedIn` - 11 edges
-10. `Analisis: modelo de recurrencia del Cerebro Operativo` - 10 edges
+9. `Análisis de la entrevista con Jahir Hernández (20 de octubre de 2026)` - 11 edges
+10. `Guía: encontrar y entrevistar consultores SST por LinkedIn` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Resolucion 0312 (in carousels)` --semantically_similar_to--> `Resolucion 0312 de 2019`  [INFERRED] [semantically similar]
@@ -69,10 +88,13 @@
   saphen_content_master_30.md → docs/informe-saphen.md
 - `Carrusel 5: Costo real del incumplimiento (130M)` --conceptually_related_to--> `Micro: 1-5 SMMLV (8.75M), mortal 24 SMMLV (42M)`  [AMBIGUOUS]
   saphen_content_master_30.md → docs/informe-saphen.md
-- `Master Plan: 30 LinkedIn carousels` --references--> `Saphen AI (company)`  [INFERRED]
-  saphen_content_master_30.md → docs/deck-saphen.md
 - `Carrusel 22: Comite de convivencia laboral` --conceptually_related_to--> `Group 2: 11-50, 21 standards`  [AMBIGUOUS]
   saphen_content_master_30.md → docs/informe-saphen.md
+- `Master Plan: 30 LinkedIn carousels` --references--> `Saphen AI (company)`  [INFERRED]
+  saphen_content_master_30.md → docs/deck-saphen.md
+
+## Import Cycles
+- None detected.
 
 ## Hyperedges (group relationships)
 - **Market sizing TAM/SAM/SOM** — docs_deck_saphen_tam, docs_deck_saphen_sam, docs_deck_saphen_som [EXTRACTED 1.00]
@@ -85,15 +107,15 @@
 - **Carousels on inspection evidence** — saphen_content_master_30_carrusel_1_el_consultor_fantasma_vs_ley_diaria, saphen_content_master_30_carrusel_4, saphen_content_master_30_carrusel_8, saphen_content_master_30_carrusel_12 [INFERRED 0.75]
 - **Carousels on labor-law reform and payroll** — saphen_content_master_30_carrusel_3_la_nueva_jornada_laboral_ley_2466, saphen_content_master_30_carrusel_21, saphen_content_master_30_carrusel_29 [INFERRED 0.75]
 
-## Communities (38 total, 4 thin omitted)
+## Communities (52 total, 2 thin omitted)
 
 ### Community 0 - "Master Plan: 30 LinkedIn carousels"
-Cohesion: 0.20
-Nodes (12): Carrusel 12: Inspector amigable, Carrusel 15: Asistente IA de gerentes, Carrusel 18: Inducciones fantasma, Carrusel 19: Examenes medicos ocupacionales, Carrusel 1: El Consultor "Fantasma" vs. Ley Diaria, Carrusel 26: Perfil de cargo en contratacion, Carrusel 30: Gestion de riesgos sin frenar ventas, Carrusel 4: Drive vs evidencia en tiempo real (+4 more)
+Cohesion: 0.12
+Nodes (16): Audience: SST consultants, Carrusel 15: Asistente IA de gerentes, Carrusel 18: Inducciones fantasma, Carrusel 19: Examenes medicos ocupacionales, Carrusel 22: Comite de convivencia laboral, Carrusel 23: Riesgos del teletrabajo, Carrusel 26: Perfil de cargo en contratacion, Carrusel 29: Riesgos prestacion de servicios (+8 more)
 
 ### Community 1 - "Informe: investigacion de mercado y marco SG-SST"
 Cohesion: 0.14
-Nodes (14): Cierre 3-30 dias del establecimiento, Traditional SST software (ISOTools, Kawak...), Accident cost 80-150M COP, Coordinador SST 2.14M COP/mo, Informe: investigacion de mercado y marco SG-SST, Ley 1562 de 2012, Ley 1610 de 2013 (cierre), 521,226 accidents, 408 deaths (2024) (+6 more)
+Nodes (14): Cierre 3-30 dias del establecimiento, Mentora Colombia (AI+WhatsApp, 349k/mo), Accident cost 80-150M COP, Coordinador SST 2.14M COP/mo, Informe: investigacion de mercado y marco SG-SST, Ley 1562 de 2012, Ley 1610 de 2013 (cierre), 521,226 accidents, 408 deaths (2024) (+6 more)
 
 ### Community 2 - "Pitch Deck SAPHEN AI (2026)"
 Cohesion: 0.12
@@ -108,12 +130,12 @@ Cohesion: 0.12
 Nodes (16): CTA Probar Demo WhatsApp, CTA Ver como funciona, Kaizen (Toyota 1950), Lean Flow (Detroit 1913), Lema: Procesos, Personas, Decisiones, 10 modules (Asistente, Procesos, Riesgos, ...), Acceso (login portal), Areas de analisis (+8 more)
 
 ### Community 5 - "PARTE 1: Carruseles del 1 al 15 (Prompts de Alta Fidelidad + Copys)"
-Cohesion: 0.12
-Nodes (15): Carrusel 10: La Verdad Incómoda sobre el Copasst, Carrusel 11: Del Caos Físico al Orden Digital, Carrusel 12: El Inspector Amigable (La Realidad del Ministerio), Carrusel 13: Nómina, Impuestos y SST (El Ecosistema), Carrusel 14: ¿Cuánto Cuesta una Demanda Laboral por Accidente?, Carrusel 15: El Asistente de IA de los Gerentes, Carrusel 2: El Embudo de Firmas Físicas, Carrusel 4: Carpetas de Drive vs. Evidencia en Tiempo Real (+7 more)
+Cohesion: 0.14
+Nodes (14): Carrusel 10: La Verdad Incómoda sobre el Copasst, Carrusel 11: Del Caos Físico al Orden Digital, Carrusel 12: El Inspector Amigable (La Realidad del Ministerio), Carrusel 13: Nómina, Impuestos y SST (El Ecosistema), Carrusel 14: ¿Cuánto Cuesta una Demanda Laboral por Accidente?, Carrusel 15: El Asistente de IA de los Gerentes, Carrusel 2: El Embudo de Firmas Físicas, Carrusel 4: Carpetas de Drive vs. Evidencia en Tiempo Real (+6 more)
 
 ### Community 6 - "PARTE 2: Carruseles del 16 al 30 (Nuevos Conceptos y Prompts de Alta Fidelidad)"
-Cohesion: 0.12
-Nodes (16): Carrusel 16: La Trampa del "Control de Asistencia" Tradicional, Carrusel 17: La Ilusión del Consultor Todoterreno, Carrusel 18: El Peligro de las Inducciones Fantasma, Carrusel 19: Los Exámenes Médicos Ocupacionales, Carrusel 20: El Estrés de las Visitas de la ARL, Carrusel 21: ¿Qué Cambió Realmente en el Recargo Nocturno?, Carrusel 22: El Comité de Convivencia Laboral Obligatorio, Carrusel 23: Los Riesgos Ocultos del Teletrabajo en Colombia (+8 more)
+Cohesion: 0.11
+Nodes (17): Carrusel 16: La Trampa del "Control de Asistencia" Tradicional, Carrusel 17: La Ilusión del Consultor Todoterreno, Carrusel 18: El Peligro de las Inducciones Fantasma, Carrusel 19: Los Exámenes Médicos Ocupacionales, Carrusel 20: El Estrés de las Visitas de la ARL, Carrusel 21: ¿Qué Cambió Realmente en el Recargo Nocturno?, Carrusel 22: El Comité de Convivencia Laboral Obligatorio, Carrusel 23: Los Riesgos Ocultos del Teletrabajo en Colombia (+9 more)
 
 ### Community 7 - "Pitch Deck SAPHEN AI (2026)"
 Cohesion: 0.15
@@ -124,16 +146,16 @@ Cohesion: 0.17
 Nodes (11): 1. Marco normativo vigente (verificado a septiembre de 2026), 2. Tabla de multas por tamaño de empresa y su cálculo en pesos 2026, 3. Tamaño y estado del mercado, 4. Costos del incumplimiento y de la alternativa actual, 5. Contexto de adopción tecnológica, 6. Copy, persuasión y objeciones, Advertencias sobre datos que Saphen AI podría estar usando de forma imprecisa, Caveats generales de la investigación (+3 more)
 
 ### Community 9 - "Resolucion 0312 de 2019"
-Cohesion: 0.20
-Nodes (10): Autoevaluacion anual (art. 27), Circular 027/2026 deadline 31 Jul 2026, Group 1: <=10 workers, 7 standards, Group 2: 11-50, 21 standards, Group 3: >50, 60 standards, Resolucion 0312 de 2019, Resolucion 1111 de 2017 (derogada), Carrusel 22: Comite de convivencia laboral (+2 more)
+Cohesion: 0.25
+Nodes (8): Autoevaluacion anual (art. 27), Circular 027/2026 deadline 31 Jul 2026, Group 1: <=10 workers, 7 standards, Group 2: 11-50, 21 standards, Group 3: >50, 60 standards, Resolucion 0312 de 2019, Resolucion 1111 de 2017 (derogada), Carrusel 27: Autoevaluacion SG-SST 31 dic
 
 ### Community 10 - "Estructura de la web SAPHEN AI"
 Cohesion: 0.20
 Nodes (9): Estructura de la web SAPHEN AI, Flujo del producto (app, según las demos), Sección 1: Hero (inicio), Sección 2: Mapa de módulos, Sección 3: Metodologías, Sección 4: Áreas de análisis, Sección 5: Clientes objetivo, Sección 6: Acceso (+1 more)
 
 ### Community 11 - "CLAUDE.md"
-Cohesion: 0.50
-Nodes (3): graphify, Modo orquestador (SAPHEN AI), Tabla de enrutamiento
+Cohesion: 0.40
+Nodes (4): Agentes del proyecto (`.claude/agents/`), graphify, Modo orquestador (SAPHEN AI), Tabla de enrutamiento
 
 ### Community 12 - "Analisis estrategico integral: SAPHEN AI"
 Cohesion: 0.06
@@ -181,7 +203,7 @@ Nodes (9): Análisis del video de postulación (Santoto Emprende 2026), Cumplimi
 
 ### Community 23 - "Plan de 5 días para llegar al pitch del 27 de octubre"
 Cohesion: 0.20
-Nodes (9): Checklist de cada criterio del jurado, Día 1 — lunes 19: evidencia y contacto con consultores, Día 2 — martes 20: mentoría con el ingeniero de sistemas y demo de respaldo, Día 3 — miércoles 21: conversaciones y pitch v2, Día 4 — jueves 22: mentoría con el coordinador de emprendimiento y social, Día 5 — viernes 23: versión final y prueba técnica, Fin de semana y lunes 26, Lo que no hay que hacer esta semana (+1 more)
+Nodes (9): Checklist de cada criterio del jurado, Día 1 — lunes 19: evidencia y contacto con consultores, Día 2 — martes 20: mentoría con el ingeniero de sistemas y demo de respaldo, Día 3 — miércoles 21: conversaciones y pitch v2, Día 4 — jueves 22: mentoría de IA y mentoría con el coordinador, Día 5 — viernes 23: versión final y prueba técnica, Fin de semana y lunes 26, Lo que no hay que hacer esta semana (+1 more)
 
 ### Community 24 - "Decreto 472 de 2015 (multas)"
 Cohesion: 0.36
@@ -204,8 +226,8 @@ Cohesion: 0.40
 Nodes (5): Reporte accidente 2 dias habiles (FURAT), Decreto 1072 de 2015, Decreto 1295 de 1994, No-report fine up to 200 SMMLV, Carrusel 25: Accidente grave: que hacer
 
 ### Community 29 - "Carrusel 8: 3 papeles criticos Res 0312"
-Cohesion: 0.40
-Nodes (5): Carrusel 10: Verdad incomoda del Copasst, Carrusel 5: Costo real del incumplimiento (130M), Carrusel 8: 3 papeles criticos Res 0312, COPASST, Resolucion 0312 (in carousels)
+Cohesion: 0.22
+Nodes (9): Carrusel 10: Verdad incomoda del Copasst, Carrusel 12: Inspector amigable, Carrusel 1: El Consultor "Fantasma" vs. Ley Diaria, Carrusel 4: Drive vs evidencia en tiempo real, Carrusel 5: Costo real del incumplimiento (130M), Carrusel 8: 3 papeles criticos Res 0312, COPASST, Ministerio del Trabajo inspection (+1 more)
 
 ### Community 30 - "Carrusel 3: La Nueva Jornada Laboral (Ley 2466)"
 Cohesion: 0.40
@@ -219,9 +241,73 @@ Nodes (4): Carrusel 13: Nomina, impuestos y SST ecosistema, Carrusel 28: Integra
 Cohesion: 0.67
 Nodes (3): Art. 216 CST (culpa patronal), Sentencia SL1917-2025 (50M widow, 25M each child), Carrusel 14: Costo demanda laboral por accidente
 
+### Community 34 - "Análisis de la entrevista con Jahir Hernández (20 de octubre de 2026)"
+Cohesion: 0.10
+Nodes (19): 10. Estado de la validación después de 2 entrevistas, 1. En una línea, 2. Los hechos (lo que dijo, sin interpretar), 3. Puntaje con la hoja del guion, 4. Las creencias que cambian, 5. Lo más importante: tu competencia es Gemini, 6. Las tres pistas que dejó, 7. El mercado: lo que sí verifiqué (+11 more)
+
+### Community 35 - "Hoja de puntaje (marca durante la llamada; termínala en los 10 minutos siguientes)"
+Cohesion: 0.11
+Nodes (18): Antes de la llamada (15 minutos), Apertura (1 minuto), Cierre (7 minutos, empieza en el minuto 22), Comparación con Jennifer, Compromiso más alto que logró, Dato de entrada — Su cartera (3 minutos), Datos, Fuerzas del cambio (+10 more)
+
+### Community 36 - "build_pitch_v2.py"
+Cohesion: 0.13
+Nodes (4): badge(), P(), textbox(), write()
+
 ### Community 37 - "Cómo va SAPHEN AI, con el marco de Paul Graham (17 de octubre de 2026)"
 Cohesion: 0.29
 Nodes (6): Cómo va SAPHEN AI, con el marco de Paul Graham (17 de octubre de 2026), Dónde está el producto hoy, La prueba de fin de mes, Lo que diría Paul Graham, aplicado a SAPHEN, Qué hacer, en concreto, Veredicto en una línea
+
+### Community 38 - "Pitch v2 en la plantilla institucional de 6 diapositivas"
+Cohesion: 0.13
+Nodes (14): Contenido slide por slide, Errores del pitch actual que hay que quitar, Guion de 2 minutos (274 palabras, dentro de las 250-280 de la cartilla), Lo que cambió con el correo, Lo que evalúa el jurado en Ideación (9 criterios), Pendientes que exige la cartilla, Pitch v2 en la plantilla institucional de 6 diapositivas, Preguntas probables (de la cartilla), con respuesta en menos de 20 segundos (+6 more)
+
+### Community 39 - "Cómo se diferenció AX1, y quién compite con SAPHEN en SST"
+Cohesion: 0.14
+Nodes (13): Cómo se diferenció AX1, y quién compite con SAPHEN en SST, Cómo se diferenció en un mercado lleno (Siigo, Alegra, World Office y otros), Fuentes, La conclusión, La línea de tiempo, La respuesta corta: AX1 nunca estuvo exactamente en tu lugar, Lo que no hay que copiar, Los números reales (+5 more)
+
+### Community 40 - "Hoja de seguimiento"
+Cohesion: 0.15
+Nodes (12): Análisis de cada contacto, Astrid: no es un "no", es un "después", Carolina: su pregunta es una buena señal, Conexiones nuevas que no son clientes, Hoja de seguimiento, Jahir: el más valioso de los tres, Julieth: útil, pero quizá no es la compradora, Lo que hay que corregir en el mensaje de entrada (+4 more)
+
+### Community 41 - "Estado de SAPHEN AI — para retomar desde otra cuenta"
+Cohesion: 0.17
+Nodes (10): Decisiones tomadas, Después del pitch (30 días), Dónde estamos, Estado de SAPHEN AI — para retomar desde otra cuenta, Lo que no pasa a la otra cuenta, Pendientes antes del pitch (27 de octubre), Qué hay en la carpeta, Lo que no está en el repositorio (+2 more)
+
+### Community 42 - "Preguntas para el profesor José Álvaro Rodríguez Botero"
+Cohesion: 0.17
+Nodes (11): 1. La cifra del mercado: lo más útil antes del pitch ★, 2. Datos de salud y gobierno de datos: lo que bloquea el piloto ★, 3. La evidencia que vale ante una inspección ★, 4. El modelo de datos, 5. Extraer datos de lo que llega por WhatsApp, 6. Medir el piloto, 7. Mantener la norma al día (para después), Cierre (+3 more)
+
+### Community 43 - "Mentoría "Inteligencia artificial aplicada a los negocios" — jueves 22 de octubre, 9:00 a 10:00 a. m."
+Cohesion: 0.18
+Nodes (10): Agenda (60 minutos), Bloque A — Las preguntas de negocio (35 minutos), Bloque B — Preguntas técnicas (solo si domina el tema), Bloque C — La frase del pitch (10 minutos), Cierre (5 minutos), Contexto para leerle (menos de 1 minuto), Lo que no hay que hacer, Mentoría "Inteligencia artificial aplicada a los negocios" — jueves 22 de octubre, 9:00 a 10:00 a. m. (+2 more)
+
+### Community 44 - "Preguntas técnicas para fortalecer SAPHEN"
+Cohesion: 0.18
+Nodes (10): 1. Confiabilidad: que nada falle en silencio, 2. WhatsApp en producción, 3. IA: que no invente y que sea medible, 4. Datos personales, salud y seguridad, 5. La evidencia que vale ante una inspección, 6. Modelo de datos y reglas de la norma, 7. El código y cómo se construye, 8. Medir el piloto (+2 more)
+
+### Community 45 - "¿La contabilidad es tan urgente como el cumplimiento SST? Y qué copiar de AX1"
+Cohesion: 0.20
+Nodes (9): 1. Qué hace AX1 y cómo lo vende, 2. Contabilidad frente a SST: cuál duele más, 3. La cuña: el pedazo más pequeño del cumplimiento que duele de verdad, 4. Cómo crecer después, sin saltar a la contabilidad, 5. Qué copiar de AX1 y qué no, 6. Qué hacer con esto esta semana, ¿La contabilidad es tan urgente como el cumplimiento SST? Y qué copiar de AX1, La respuesta corta (+1 more)
+
+### Community 46 - "Inversión en stack para el piloto: qué comprar con $900.000"
+Cohesion: 0.20
+Nodes (9): Fuentes, Inversión en stack para el piloto: qué comprar con $900.000, Lo que hay que hacer y no cuesta nada, Orden de compra sugerido, Precios actuales (octubre de 2026), Qué usa SAPHEN hoy (revisado en el código exportado), Resumen, Supuestos de uso del piloto (+1 more)
+
+### Community 47 - "Validación del problema: ¿el cumplimiento del SG-SST le duele a alguien lo suficiente como para pagar?"
+Cohesion: 0.20
+Nodes (9): 1. Dolor específico, 2. Perfil del early adopter, 3. Cinco preguntas de descubrimiento, 4. Criterios de validación, 5. Veredicto: vitamina o analgésico, Antes de empezar: ¿de quién es el dolor?, En cada conversación, En el lote (Jennifer, Jahir, Julieth y 2 más, antes de mediados de noviembre) (+1 more)
+
+### Community 48 - "Llamada con Julieth Vanessa Moreno Vásquez — 20 minutos"
+Cohesion: 0.22
+Nodes (8): Al colgar (10 minutos), anota, Apertura (1 minuto), Bloque 1 — Quién es (3 minutos), Bloque 2 — Las 3 preguntas clave (10 minutos), Cierre (5 minutos, empieza en el minuto 15), Cómo cambia el panorama según lo que salga, Llamada con Julieth Vanessa Moreno Vásquez — 20 minutos, Reglas (lo que aprendiste de Jennifer y Jahir)
+
+### Community 49 - "Cómo aprovechar Lovable Pro hasta el 31 de octubre"
+Cohesion: 0.25
+Nodes (7): Calendario, Correcciones del panel (salieron de la revisión del 21/10), Cómo aprovechar Lovable Pro hasta el 31 de octubre, Después del 31 de octubre, Lo primero, hoy: conectar Lovable con GitHub, Lo que falta y no depende de Lovable, Prompts listos para pegar
+
+### Community 50 - "Plan del jueves 22 de octubre"
+Cohesion: 0.40
+Nodes (4): Hoy en la noche (miércoles 21), antes de dormir, Jueves 22, Plan del jueves 22 de octubre, Si el día se complica, lo mínimo
 
 ## Ambiguous Edges - Review These
 - `Carrusel 1: El Consultor "Fantasma" vs. Ley Diaria` → `Consultor mensual 250k-680k COP`  [AMBIGUOUS]
@@ -235,22 +321,22 @@ Nodes (6): Cómo va SAPHEN AI, con el marco de Paul Graham (17 de octubre de 202
 
 ## Knowledge Gaps
 - **55 isolated node(s):** `Carrusel 15: Asistente IA de gerentes`, `Carrusel 18: Inducciones fantasma`, `Carrusel 19: Examenes medicos ocupacionales`, `Carrusel 26: Perfil de cargo en contratacion`, `Carrusel 30: Gestion de riesgos sin frenar ventas` (+50 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 323 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 487 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Master Plan: 30 LinkedIn carousels` connect `Master Plan: 30 LinkedIn carousels` to `Art. 216 CST (culpa patronal)`, `Carrusel 20: Estres de visitas ARL`, `Pitch Deck SAPHEN AI (2026)`, `Estructura de la web SAPHEN AI`, `Carrusel 23: Riesgos del teletrabajo`, `PARTE 1: Carruseles del 1 al 15 (Prompts de Alta Fidelidad + Copys)`, `Carrusel 29: Riesgos prestacion de servicios`, `Carrusel 7: Multiplicar clientes (consultores SST)`, `Resolucion 0312 de 2019`, `WhatsApp 94% of Colombia`, `Reporte accidente 2 dias habiles (FURAT)`, `Carrusel 8: 3 papeles criticos Res 0312`, `Carrusel 3: La Nueva Jornada Laboral (Ley 2466)`, `Carrusel 28: Integracion DIAN y contabilidad`?**
-  _High betweenness centrality (0.070) - this node is a cross-community bridge._
+- **Why does `Master Plan: 30 LinkedIn carousels` connect `Master Plan: 30 LinkedIn carousels` to `Art. 216 CST (culpa patronal)`, `Carrusel 20: Estres de visitas ARL`, `Pitch Deck SAPHEN AI (2026)`, `Estructura de la web SAPHEN AI`, `PARTE 1: Carruseles del 1 al 15 (Prompts de Alta Fidelidad + Copys)`, `Resolucion 0312 de 2019`, `WhatsApp 94% of Colombia`, `Reporte accidente 2 dias habiles (FURAT)`, `Carrusel 8: 3 papeles criticos Res 0312`, `Carrusel 3: La Nueva Jornada Laboral (Ley 2466)`, `Carrusel 28: Integracion DIAN y contabilidad`?**
+  _High betweenness centrality (0.035) - this node is a cross-community bridge._
 - **Are the 7 inferred relationships involving `Saphen AI (company)` (e.g. with `Traditional SST software (ISOTools, Kawak...)` and `Mentora Colombia (AI+WhatsApp, 349k/mo)`) actually correct?**
   _`Saphen AI (company)` has 7 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `Carrusel 15: Asistente IA de gerentes`, `Carrusel 18: Inducciones fantasma`, `Carrusel 19: Examenes medicos ocupacionales` to the rest of the system?**
   _55 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Informe: investigacion de mercado y marco SG-SST` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+- **Should `Master Plan: 30 LinkedIn carousels` be split into smaller, more focused modules?**
+  _Cohesion score 0.125 - nodes in this community are weakly interconnected._
 - **Why does `Saphen AI (company)` connect `Pitch Deck SAPHEN AI (2026)` to `Master Plan: 30 LinkedIn carousels`, `Informe: investigacion de mercado y marco SG-SST`, `Estructura de la web SAPHEN AI`, `Saphen AI website`, `Competitive matrix`?**
-  _High betweenness centrality (0.066) - this node is a cross-community bridge._
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._

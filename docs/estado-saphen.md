@@ -1,6 +1,6 @@
 # Estado de SAPHEN AI — para retomar desde otra cuenta
 
-**Actualizado:** 17 de octubre de 2026. **Plan del jueves 22:** `docs/plan-jueves-22-oct.md`. **Empieza aquí:** abre la sesión en `C:\Users\us\Videos\saphen` y lee este archivo, `CLAUDE.md` y `.agents/product-marketing.md`.
+**Actualizado:** 21 de octubre de 2026. **Plan del jueves 22:** `docs/plan-jueves-22-oct.md`. **Empieza aquí:** abre la sesión en `C:\Users\us\Videos\saphen` y lee este archivo, `CLAUDE.md` y `.agents/product-marketing.md`.
 
 ## Dónde estamos
 
@@ -25,14 +25,10 @@ SAPHEN AI es un asistente por WhatsApp que le ordena el SG-SST al **consultor SS
 1. **Reactivar a Jennifer** (no responde desde junio): pedirle sus números (empresas, tarifa), un piloto con 3 de sus empresas configurado por ti y permiso para citarla. Las preguntas están en `entrevista-jennifer-notas.md`.
 2. **Confirmar "10-15 empresas por consultor"**: sigue siendo un supuesto y es la pregunta más probable del jurado. Jahir tiene 7. Pregúntalo a Julieth y a Jennifer.
 3. **Conversaciones por LinkedIn**, según `guia-linkedin-consultores.md`. El 19/10 respondieron 3 consultores: Jahir (llamada hecha el 20/10, veredicto rojo; pedirle 2 colegas técnicos o tecnólogos), Julieth (por agendar el jueves 22 o el viernes 23) y Astrid (noviembre). Karen, Henry, Camilo, Nydia y Mireya siguen pendientes, y faltan los enlaces de sus perfiles. Todo está en `seguimiento-consultores.md`.
-4. **Pasar el pitch a la plantilla institucional nueva (6 slides, obligatoria desde el correo del 21/10):** contenido y guion en `docs/pitch-v2-plantilla-6.md`; plantilla y cartilla en `plantilla-santoto/`. **Actualizar las slides** (`pitch-santoto-emprende-2026.pptx`, editable en `pptx-edit/`):
-   - Agregar las capacitaciones por WhatsApp a la slide 3.
-   - En la slide 4, cambiar "2 consultoras comprometieron pilotos": **ya no es cierto**. Frase propuesta en `analisis-entrevista-jahir.md`, sección 8.
-   - En la slide 2, no afirmar "10-15 empresas": el único dato real es 7 (Jahir).
-   - La frase de liderazgo ("cuando grabé el video le vendíamos a la pyme…") ya está en el guion.
-5. **Mentorías** con el ingeniero de sistemas y con el coordinador, según `plan-5-dias-santoto.md`. Confirmada: "IA aplicada a los negocios" con Julián David Pareja Garzón, jueves 22 de 9:00 a 10:00 a. m., virtual (preparación en `mentoria-ia-22-oct.md`). Preguntas para el profesor José Álvaro Rodríguez Botero (datos y gobierno de datos) en `preguntas-jose-alvaro.md`. Faltar a una es causal de descalificación. Pregúntale al coordinador si está bien que cambiara los títulos de la plantilla.
+4. **Pitch v2 listo en la plantilla institucional (6 slides):** `pitch-santoto-emprende-2026-v2.pptx` y su PDF, con el guion en las notas del orador. Contenido y razones en `docs/pitch-v2-plantilla-6.md`. Ya no dice "10-15 empresas" ni "2 consultoras comprometieron pilotos". Falta: ajustar la frase de la propuesta de valor si la mejora Julián, confirmar con el coordinador el uso de la slide 5 para el mercado y pasarle el `verificador-cifras` antes de entregar. El pitch anterior (`pitch-santoto-emprende-2026.pptx`) queda solo como referencia.
+5. **Mentorías** con el ingeniero de sistemas y con el coordinador, según `plan-5-dias-santoto.md`. Confirmada: "IA aplicada a los negocios" con Julián David Pareja Garzón, jueves 22 de 9:00 a 10:00 a. m., virtual (preparación en `mentoria-ia-22-oct.md`). Preguntas para el profesor José Álvaro Rodríguez Botero (datos y gobierno de datos) en `preguntas-jose-alvaro.md`. Faltar a una es causal de descalificación. Las mentorías cierran el 23 de octubre.
 6. **Grabar el clip de respaldo del WhatsApp**: primero renombra el contacto a "Saphen AI" y quita el voseo del prompt.
-7. **Revisar el nombre en la portada:** dice "Andres", sin tilde.
+7. **Revisar el nombre en la portada:** dice "Andres", sin tilde. Tiene que coincidir con el formulario de inscripción (causal de descalificación si no coincide).
 
 8. **Invitación al plan piloto del nuevo centro de emprendimiento de la universidad** (20/10), con Orlando Romero Rubio. Es aparte de Santoto Emprende: formulario de 10 minutos, una sesión de diagnóstico con él y luego unos 2 meses de acompañamiento con docentes, este año o el próximo. En el formulario, en "docente que acompaña", va su nombre. Formulario enviado el 20/10; falta agendar el diagnóstico, mejor después del 27. **Sigue sin respuesta la hora del pitch:** volver a preguntarla.
 
@@ -44,7 +40,10 @@ Recortar el producto a los 3 trabajos, pasar a infraestructura real, conseguir e
 
 | Para… | Archivo |
 |---|---|
-| El pitch | `pitch-santoto-emprende-2026.pptx` (versión final) · `docs/verificacion-cifras-pitch.md` (fuentes y preguntas del jurado) · `docs/analisis-estrategico-integral.md` (guion de 2 minutos) · `docs/plan-5-dias-santoto.md` |
+| El pitch | `pitch-santoto-emprende-2026-v2.pptx` (versión para el 27/10) · `docs/pitch-v2-plantilla-6.md` · `plantilla-santoto/` (plantilla y cartilla oficiales) · `docs/verificacion-cifras-pitch.md` (fuentes y preguntas del jurado) · `docs/analisis-estrategico-integral.md` (guion de 2 minutos) · `docs/plan-5-dias-santoto.md` |
+| Agentes de Claude Code | `.claude/agents/` (investigador de mercado SST, analista de entrevistas, verificador de cifras y revisor de producto SST). Se activan en una sesión nueva |
+| Fortalecer el producto | `docs/preguntas-tecnicas.md` (30 preguntas técnicas, con las 8 que bloquean el piloto) · `docs/plan-lovable-pro-hasta-31-oct.md` (prompts 13 a 16 de corrección) |
+| Imágenes | `imagenes/` (capturas del panel de admin del 21/10, slides del pitch v2 y referencias) |
 | Hablar con consultores | `docs/seguimiento-consultores.md` (hoja de seguimiento) · `docs/entrevista-jennifer-transcripcion.md` (audio completo transcrito) · `docs/guia-linkedin-consultores.md` · `docs/entrevistas-consultores-sst.md` · `docs/plan-ejecucion-mom-test.md` · `docs/entrevista-jennifer-notas.md` |
 | Vender | `docs/estrategia-anti-inercia.md` · `docs/mapa-competitivo-pg.md` |
 | Validar el problema y la ruta de crecimiento | `docs/ax1-y-competencia-sst.md` (cómo se diferenció AX1 y la competencia SST verificada) · `docs/analisis-entrevista-jahir.md` (entrevista del 20/10) · `docs/validacion-problema-cumplimiento.md` (veredicto: vitamina por ahora) · `docs/analisis-ax1-contabilidad-vs-sst.md` (por qué no empezar por contabilidad) · `docs/guion-jahir-20-oct.md` |
