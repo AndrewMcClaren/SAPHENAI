@@ -2,88 +2,98 @@
 
 **Mentor:** Julián David Pareja Garzón · **Modalidad:** 100% virtual · **Es obligatoria:** faltar a una mentoría programada es causal de descalificación de Santoto Emprende. Conéctate 5 minutos antes.
 
-**Para qué es esta hora:** salir con **3 decisiones concretas** sobre la IA de SAPHEN y una frase para explicarla en el pitch. No para recibir una clase general de IA.
+**Actualizado el 21/10** con lo que salió de la entrevista con Jahir, la competencia verificada, la historia de AX1, la lista de YC y la revisión del panel de admin.
 
-**Ojo con el enfoque del mentor:** la mentoría es de IA aplicada **a los negocios**, así que puede que no sea un experto técnico. Empieza por las preguntas de negocio (bloque A). Las técnicas (bloque B) solo si ves que domina el tema; si no, guárdalas para el ingeniero de sistemas.
+**Para qué es esta hora:** salir con **3 decisiones** y una frase para el pitch. Las decisiones que necesitas:
+1. **¿Qué parte de SAPHEN necesita IA de verdad?** Lo demás es software normal.
+2. **¿Cómo le gana SAPHEN a la IA general (Gemini, ChatGPT)?** Es lo que te dijo Jahir.
+3. **¿Qué medir en el piloto** para demostrar el valor en horas?
+
+**Ojo con el enfoque del mentor:** es de IA aplicada **a los negocios**. Empieza por el bloque A. Las preguntas técnicas (bloque B) hazlas solo si ves que domina el tema.
 
 ---
 
 ## Agenda (60 minutos)
 
-| Minutos | Qué | Lo que haces tú |
-|---|---|---|
-| 0-5 | Contexto | Lees el resumen de abajo, en menos de 1 minuto |
-| 5-12 | Demo | Muestras el clip del WhatsApp (o el prototipo) **solo con los 3 trabajos** |
-| 12-45 | Preguntas | Bloque A completo; bloque B si hay tiempo y el mentor domina el tema |
-| 45-55 | Pitch | Le dices tu frase sobre la IA y le pides que la mejore |
-| 55-60 | Cierre | Resumes las 3 decisiones y pides un contacto |
+| Minutos | Qué |
+|---|---|
+| 0-5 | Contexto: lees el párrafo de abajo |
+| 5-10 | Muestras solo el flujo de evidencia por WhatsApp (clip o prototipo) |
+| 10-45 | Bloque A completo y bloque B si hay tiempo |
+| 45-55 | La frase del pitch |
+| 55-60 | Cierre |
 
 ## Contexto para leerle (menos de 1 minuto)
 
-> "SAPHEN AI es un asistente por WhatsApp para consultores en seguridad y salud en el trabajo que asesoran a varias micropymes. Hace tres cosas: recoge la evidencia que mandan las empresas, avisa los vencimientos y envía capacitaciones cortas a los trabajadores. Tengo un prototipo funcional, pero todavía nadie lo usa ni paga. Esta semana estoy hablando con consultores para validar el problema; lo que he aprendido es que el consultor ya se arregla con WhatsApp y Drive, así que el problema le duele, pero no siempre lo suficiente para pagar. Quiero que la IA sea lo que haga la diferencia, y no sé bien dónde ponerla."
+> "SAPHEN es un asistente por WhatsApp para consultores en seguridad y salud en el trabajo que asesoran a varias micropymes. Recoge la evidencia que mandan los trabajadores, avisa los vencimientos y envía capacitaciones cortas. Tengo un prototipo, pero nadie lo usa ni paga todavía. Hablé con dos consultores SST. La primera ya se arregla con WhatsApp y Drive. El segundo, con 20 años de experiencia, me dijo que no pagaría porque ya hace casi todo con Gems de Gemini por $20.000 al mes. Así que mi competencia real no es otro software: es la IA general. Necesito decidir dónde la IA me da algo que un Gem no da."
 
-**Si el mentor pregunta por la parte técnica:** la app está hecha en Lovable (TanStack Start sobre Cloudflare Workers), con base de datos Supabase. La IA es Gemini: primero pasa por el gateway de Lovable y, si falla, va a una clave directa de Gemini. El WhatsApp corre sobre el sandbox de Twilio.
+## Bloque A — Las preguntas de negocio (35 minutos)
 
-## Bloque A — Preguntas de negocio (prioridad)
+**A1. ¿Cómo le gano a un Gem de Gemini? (la más importante)**
+> "Un consultor con experiencia ya usa Gems de Gemini para redactar documentos y entender la norma, por $20.000 al mes. Mi hipótesis es que un Gem escribe, pero no persigue a nadie: no le escribe al trabajador por WhatsApp para pedirle la foto, no actúa solo en la fecha correcta y no deja una prueba de quién mandó qué y cuándo. ¿Estás de acuerdo en que ahí está la diferencia, o me falta algo?"
 
-**A1. ¿Dónde aporta la IA y dónde basta una regla?**
-> "De los tres trabajos (evidencia, vencimientos y capacitaciones), ¿cuál necesita IA de verdad y cuál es solo un recordatorio programado? No quiero vender como IA algo que hace un Excel."
+*Si dice que sí:* "¿Cómo lo explicarías en una frase para que un consultor lo entienda en 10 segundos?"
+*Si dice que no:* "¿Entonces dónde pondrías el valor?"
 
-*Mi hipótesis, para contrastar con él:* las alertas de vencimiento son reglas. La IA sirve para leer la foto o el documento que manda el trabajador, sacar la fecha y clasificarlo en la carpeta correcta, y para responderle al trabajador o al representante legal en lenguaje sencillo.
+**A2. ¿Dónde hace falta IA y dónde no?**
+> "De mis tres trabajos (recoger evidencia, alertar vencimientos y capacitar), creo que las alertas son reglas y no necesitan IA. La IA la usaría para leer la foto o el documento que manda el trabajador, sacar la fecha y archivarlo en la carpeta correcta. ¿Lo partirías igual? ¿Qué me cuesta vender como IA algo que no lo es?"
 
-**A2. ¿Qué hace defendible un producto así?**
-> "Si cualquiera puede conectar WhatsApp con un modelo de IA en un fin de semana, ¿qué me protege? ¿Los datos que se acumulan por consultor, el conocimiento de la norma, el canal de consultores?"
+**A3. ¿Qué me protege a largo plazo?**
+> "Si cualquiera conecta WhatsApp con un modelo en un fin de semana, ¿qué me defiende? Mi apuesta es que, con el tiempo, SAPHEN acumula cómo se trabaja de verdad en cientos de micropymes: quién cumple, qué se retrasa, qué evidencia falta. Y Y Combinator pidió este otoño startups de cumplimiento con IA que reemplacen el trabajo, no la hoja de cálculo. ¿Es real esa ventaja de los datos para una empresa de mi tamaño, o es una historia para inversionistas?"
 
-**A3. ¿Cómo convierto una vitamina en un analgésico?**
-> "Hoy el consultor tolera el problema. Le duele de verdad en tres momentos: antes de una inspección, cuando llega a su tope de clientes y cuando un cliente queda mal. ¿Has visto productos de IA que se vendan atados a un momento así?"
+**A4. ¿Cómo convierto una vitamina en un analgésico?**
+> "Ninguno de los dos consultores sufre el problema lo suficiente para pagar. Les duele en momentos puntuales: antes de una inspección, cuando llegan al tope de clientes o cuando un cliente queda mal. ¿Has visto productos de IA que se venden atados a un momento así, en lugar de una suscripción mensual?"
 
-Si pregunta por qué crees que es una vitamina, la explicación está en `validacion-problema-cumplimiento.md`.
+**A5. ¿Cómo mido el ahorro sin que el consultor llene nada?**
+> "En el piloto quiero demostrar cuántas horas al mes le ahorro al consultor por cliente. ¿Qué medirías desde el primer día: mensajes que no tuvo que mandar, evidencias que llegaron solas, tiempo hasta tener la carpeta completa?"
 
-**A4. ¿Cómo mido el ahorro en el piloto?**
-> "En el piloto quiero demostrar cuántas horas al mes le ahorro al consultor por cliente. ¿Cómo lo medirías sin depender de que el consultor lleve un registro?"
+**A6. El precio frente a la competencia**
+> "Hay de todo: un producto de capacitaciones para asesores a $49.900 al mes, un software para consultores a $790.000 por 5 empresas, y la IA general a $20.000. Yo pienso cobrar $350.000 por 10 empresas. Si mi valor es ahorrar horas de perseguir evidencia, ¿cobro por empresa, por trabajador o por evidencia recogida?"
 
-**A5. ¿Cómo le pongo precio a un producto de IA?**
-> "Pienso cobrarle al consultor por número de empresas: $350.000 al mes por 10. AX1, que hace contabilidad con IA, cobra desde $99.000. ¿Cobro por empresa, por uso o por resultado?"
-
-## Bloque B — Preguntas técnicas (si el mentor domina el tema)
+## Bloque B — Preguntas técnicas (solo si domina el tema)
 
 **B1. Que la IA no invente normas.**
-> "Responde preguntas sobre la Resolución 0312 y el Decreto 1072. Si se equivoca en una norma, el que queda mal es el consultor. ¿Cómo lo controlo? Pensaba en tres cosas: que cite el artículo, que cuando no sepa le pase la pregunta al consultor y armar una prueba con 30 preguntas reales de consultores."
+> "Si el sistema se equivoca en una norma, el que queda mal es el consultor. ¿Cómo lo controlo? Pensaba que cite el artículo, que cuando no sepa le pase la pregunta al consultor y armar una prueba con preguntas reales."
 
-**B2. Datos de salud de los trabajadores.**
-> "El SG-SST maneja datos de salud, que son sensibles según la Ley 1581. ¿Basta con la API de pago de Gemini, que no usa los datos para entrenar, o debería anonimizar antes de enviarlos al modelo, o usar Vertex AI?"
+**B2. Datos de salud.**
+> "El SG-SST maneja datos de salud de los trabajadores. ¿Basta con la API de pago de Gemini, que no usa los datos para entrenar, o debería anonimizar antes de mandarlos al modelo?"
 
-**B3. Que el demo no falle.**
-> "En un demo el agente no respondió y tuve que cortar el video. ¿Qué es lo mínimo para que sea confiable: reintentos, un modelo de respaldo, una respuesta automática mientras procesa?"
+**B3. Confiabilidad.**
+> "En el demo el agente no respondió, y ayer encontré que las alertas de vencimiento no se están actualizando desde julio. ¿Qué es lo mínimo para que un sistema así no falle en silencio?"
 
-## Bloque C — La frase del pitch
+## Bloque C — La frase del pitch (10 minutos)
 
-Dile tu frase y pídele que la mejore:
+Dile esta versión y pídele que la mejore:
 
-> "SAPHEN usa IA para convertir lo que el trabajador manda por WhatsApp (una foto, un documento, una respuesta) en evidencia ordenada en la carpeta del consultor, con fecha y lista para una inspección."
+> "Un consultor SST ya puede redactar con ChatGPT. Lo que nadie hace por él es conseguir la evidencia: SAPHEN le escribe a cada trabajador por WhatsApp, recoge la foto o el documento, lo archiva con fecha y deja la carpeta lista para la inspección."
 
-Pregúntale: "¿Suena a 'un chatbot más'? ¿Qué cambiarías para que un jurado lo vea como algo defendible?"
+Pregúntale: "¿Se entiende en 10 segundos? ¿Suena a 'un chatbot más'? ¿Qué le quitarías?"
 
 ## Cierre (5 minutos)
 
-1. **Resume en voz alta:** "Me llevo tres decisiones: [1], [2] y [3]. ¿Es así?"
-2. **Pide un contacto:** "¿Conoces a alguien que trabaje en SST, en una ARL o en una empresa de tecnología para SST con quien me sirva hablar?"
-3. **Pide permiso para seguir:** "¿Te puedo escribir después del pitch para contarte cómo nos fue en el piloto?"
+1. **Resume:** "Me llevo tres decisiones: [1], [2] y [3]. ¿Es así?"
+2. **Pide un contacto:** "¿Conoces a alguien en SST, en una ARL o en una empresa de tecnología para SST con quien me sirva hablar?"
+3. **Deja la puerta abierta:** "¿Te puedo escribir después del pitch para contarte cómo nos fue en el piloto?"
+
+## Lo que no hay que hacer
+
+- No le muestres todo el panel: tiene errores (ver los prompts 13 a 16 de `plan-lovable-pro-hasta-31-oct.md`). Muestra solo el flujo de evidencia.
+- No le pidas validar la idea ("¿te parece buena?"). Pídele que te ayude a decidir.
+- No uses cifras sin fuente: nada de "90% de ahorro" ni las ventas viejas de AX1.
 
 ## Qué llevar listo
 
 - [ ] El enlace de la reunión, probado antes de las 9:00.
-- [ ] El clip del WhatsApp. **Si todavía no está grabado**, muestra el prototipo en vivo (saphenai.lovable.app) y prueba el flujo antes, a las 8:30.
+- [ ] El flujo de evidencia por WhatsApp, probado a las 8:30 (o el clip, si ya está grabado).
 - [ ] Este documento abierto para tomar notas.
-- [ ] Lo que salga de la llamada con Jahir de hoy, martes 20: el dato más fuerte que te dio.
 
 ## Notas de la mentoría (llenar al terminar)
 
 | | |
 |---|---|
-| Decisión 1 | |
-| Decisión 2 | |
-| Decisión 3 | |
+| Decisión 1: qué parte necesita IA | |
+| Decisión 2: cómo le gano a la IA general | |
+| Decisión 3: qué mido en el piloto | |
 | Frase del pitch, mejorada | |
 | Contacto que ofreció | |
 | Lo que no esperaba | |

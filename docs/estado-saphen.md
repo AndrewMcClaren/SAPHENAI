@@ -1,6 +1,6 @@
 # Estado de SAPHEN AI — para retomar desde otra cuenta
 
-**Actualizado:** 17 de octubre de 2026. **Empieza aquí:** abre la sesión en `C:\Users\us\Videos\saphen` y lee este archivo, `CLAUDE.md` y `.agents/product-marketing.md`.
+**Actualizado:** 17 de octubre de 2026. **Plan del jueves 22:** `docs/plan-jueves-22-oct.md`. **Empieza aquí:** abre la sesión en `C:\Users\us\Videos\saphen` y lee este archivo, `CLAUDE.md` y `.agents/product-marketing.md`.
 
 ## Dónde estamos
 
