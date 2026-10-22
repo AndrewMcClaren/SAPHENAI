@@ -80,17 +80,42 @@ Un cambio por prompt: gasta menos créditos y, si algo sale mal, es fácil rever
 | 13. Vencidas | Hecho. El proceso diario corre a las 00:15 (hora de Bogotá); la primera vez es la noche del 21 |
 | 14, 15 y 16 | Pendientes |
 
-## Decisión: el remix pasa a ser el proyecto oficial
+## Revisión del original (21/10 en la noche)
 
-**saphenai.lovable.app es el original** y no tiene ninguno de los cambios. El remix sí los tiene, está conectado a GitHub y no arrastra las empresas de prueba. Pasarse al remix cuesta un día de configuración; volver a aplicar los 10 cambios al original cuesta créditos y deja el código fuera de GitHub.
+Lovable revisó el original (saphenai.lovable.app) sin cambiar nada. Resultado:
 
-**El original no se borra ni se toca hasta después del pitch:** es el respaldo.
+- **Ninguno de los 10 cambios del remix está en el original.** Sigue el "Sin consultores externos", el voseo, Kaizen visible, las etiquetas internas y "Universidad Demo SAS" como empresa de demostración.
+- **Tiene datos:** 18 usuarios y 19 empresas, y 166 obligaciones vencidas que siguen como `pending`.
+- **La causa de que las alertas no corran desde julio:** los 4 procesos programados se lanzan a tiempo, pero **las llamadas a la app devuelven 401 (acceso rechazado)**. Casi seguro el `CRON_SECRET` guardado en la base de datos no coincide con el del servidor. El panel de admin tiene justo el botón para eso: **"Sincronizar CRON_SECRET"**.
+- **WhatsApp:** el último mensaje fue el 2 de julio. No se sabe si funciona hoy.
+- **La capacitación por WhatsApp tampoco existe en el original.** Solo se procesan certificados de capacitación que llegan como documento. Confirmado: el pitch no la presenta como algo que ya funciona.
+- **/privacidad** existe (versión anterior), pero el enlace desde el login apunta a `#`.
+- **Claves del original (9):** `ADMIN_BOOTSTRAP_TOKEN`, `ADMIN_EMAILS`, `CRON_SECRET`, `GEMINI_API_KEY`, `LOVABLE_API_KEY`, `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_WHATSAPP_FROM`, `TWILIO_WHATSAPP_NUMBER`.
 
+### Arreglos que no gastan créditos (hacer ya; sirven para cualquier camino)
+
+1. **En el panel de admin del original, pulsar "Sincronizar CRON_SECRET".** Después, en la siguiente hora en punto, pedirle a Lovable que revise si el proceso de alertas de Vigía devolvió 200 en vez de 401.
+2. **Probar el WhatsApp:** escribirle al número del sandbox desde tu celular. Si no responde, volver a unirte enviando `join <código>`; el código está en la consola de Twilio, en la sección del sandbox de WhatsApp.
+
+## Decisión pendiente: ¿original o remix?
+
+| | Original (saphenai.lovable.app) | Remix (saphen-ai.lovable.app) |
+|---|---|---|
+| Cambios del 21/10 | Hay que repetir 10 prompts (**créditos**) | Ya los tiene |
+| Claves | Ya están | Hay que ponerlas. Se consiguen: Twilio (SID, token y números) en la consola de Twilio; `GEMINI_API_KEY` se crea en Google AI Studio; `CRON_SECRET` y `ADMIN_BOOTSTRAP_TOKEN` se pueden generar nuevos; `ADMIN_EMAILS` es tu correo; `LOVABLE_API_KEY` la pone Lovable Cloud |
+| Datos | 18 usuarios, 19 empresas (en su mayoría de prueba) | Vacío, solo la empresa de demostración |
+| URL del pitch | Ya es la del pitch | Hay que publicar y mover el subdominio o cambiar el enlace en las slides |
+| GitHub | Sin conectar | Conectado |
+| Procesos programados | Existen, pero con error 401 | Solo el de vencidas; faltan los de alertas (prompt 18) |
+
+**Regla para decidir:** si te alcanzan los créditos para 10 prompts, el **original** (menos configuración y la URL ya es la del pitch). Si no, el **remix** (las claves se pueden conseguir y ahorras los créditos). En ambos casos el otro proyecto no se borra hasta después del pitch.
+
+## Si se escoge el remix
 ### Pasos (jueves 22, antes del congelamiento)
 
 | # | Quién | Qué |
 |---|---|---|
-| 1 | Tú, en Lovable | Guardar en el remix las 8 claves que pide Lovable (Twilio, Gemini y las demás), con los mismos valores del original. Se ponen en el formulario de claves de Lovable, nunca en el chat |
+| 1 | Tú, en Lovable | Guardar en el remix las claves que pide Lovable (ver la tabla de arriba para saber de dónde sale cada una). Se ponen en el formulario de claves de Lovable, nunca en el chat |
 | 2 | Tú | Crear tu cuenta en el remix y pedirle a Lovable que te asigne "Ferretería El Tornillo S.A.S." (prompt 17) |
 | 3 | Lovable | Crear los procesos programados que tenía el original (prompt 18) |
 | 4 | Tú, en Twilio | En la configuración del sandbox de WhatsApp, cambiar la URL del webhook por la del remix: `https://saphen-ai.lovable.app/api/public/twilio/whatsapp` |
