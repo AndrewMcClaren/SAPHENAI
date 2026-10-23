@@ -131,6 +131,12 @@ Pregúntale: "¿Se entiende en 10 segundos? ¿Suena a 'un chatbot más'? ¿Qué 
 | Costo ahorrado | Minutos ahorrados × casos × valor de la hora del consultor (que lo diga él, no estimarlo) | Piloto |
 | Costo de SAPHEN por empresa | Costo de API y WhatsApp del mes ÷ empresas activas | Piloto |
 
+### Tres advertencias (revisión del 22/10)
+
+- **El avatar con la voz del consultor:** la voz y la imagen de una persona pueden ser datos biométricos, que la Ley 1581 trata como sensibles. Si algún día se hace, necesita la autorización expresa del consultor y reglas claras de uso. Es otra razón para dejarlo para después.
+- **"Una prueba con datos reales del cliente":** solo con la autorización del cliente y, si hay datos de trabajadores, quitando nombres y documentos antes de pasarlos por la IA, que hoy no tiene una configuración de pago que proteja los datos.
+- **Faltaron dos cosas:** la decisión 1 (qué parte necesita IA) y la frase del pitch mejorada no quedaron registradas. La frase actual de la slide 4 se mantiene.
+
 ### Para el pitch del martes
 
 - Mantener la frase de la slide 4 ("SAPHEN no redacta; consigue y prueba la evidencia"): nada de lo transcrito la contradice.

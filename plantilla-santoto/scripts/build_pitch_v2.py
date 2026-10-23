@@ -190,7 +190,7 @@ for i, txt in enumerate(steps):
     write(circ, [P((str(i + 1), True, 18, WHITE), align=PP_ALIGN.CENTER)], anchor=MSO_ANCHOR.MIDDLE)
     circ.text_frame.margin_left = circ.text_frame.margin_right = 0
     textbox(s, 8.30, y, 4.15, step_h, [P((txt, False, 14, INK))], f"Texto paso {i+1}", anchor=MSO_ANCHOR.MIDDLE)
-textbox(s, 7.30, 6.45, 5.3, 0.4, [P(("Prototipo funcional en saphenai.lovable.app · 318 pruebas automatizadas", False, 11, MUTED))], "Pie prototipo")
+textbox(s, 7.30, 6.45, 5.3, 0.4, [P(("Prototipo funcional en saphen-ai.lovable.app · 318 pruebas automatizadas", False, 11, MUTED))], "Pie prototipo")
 notes(s, "55 s · En Colombia hay 1,7 millones de empresas y toda empresa con un trabajador debe tener SG-SST, pero cumplen en promedio solo el 42% de los estándares. Ese cumplimiento lo sostiene un consultor que persigue fotos y firmas por WhatsApp y correo, y las sube a mano a Drive. Entrevisté consultores. Uno con 20 años me dijo que no pagaría, porque ya redacta con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no redacta; consigue y prueba la evidencia. Revisé ocho competidores y ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir. Este es el prototipo: el trabajador manda la foto, SAPHEN la archiva con fecha y el consultor la ve en su panel.")
 
 # ---------- Slide 5: mercado ----------
@@ -232,7 +232,7 @@ notes(s, "20 s · Le vendemos al consultor, no a la pyme. Hay más de 170.000 li
 s = S[5]
 textbox(s, 3.09, 5.05, 4.2, 1.7, [
     P(("Buscamos 3 consultores SST para el piloto y capital semilla para pasar a WhatsApp verificado e IA con protección de datos.", False, 15, WHITE), space_after=6),
-    P(("saphenai.lovable.app", True, 14, WHITE)),
+    P(("saphen-ai.lovable.app", True, 14, WHITE)),
 ], "Peticion")
 notes(s, "5 s · Buscamos tres consultores para el piloto y el capital semilla para pasar a WhatsApp verificado. El consultor asesora; SAPHEN consigue la evidencia.")
 
