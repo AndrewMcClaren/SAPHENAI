@@ -22,7 +22,7 @@ SAPHEN AI es un asistente por WhatsApp que le ordena el SG-SST al **consultor SS
 
 ## Pendientes antes del pitch (27 de octubre)
 
-0. **Decidido el 22/10: el remix de Lovable (saphen-ai.lovable.app) es el proyecto oficial.** El original se quedó sin créditos. Hoy, último día antes del congelamiento: poner las claves en el remix (cada una sale de su fuente), crear la cuenta, prompts 17 y 18, webhook de Twilio, **publicar** y grabar el clip con tiempos medidos. Pasos en `plan-lovable-pro-hasta-31-oct.md`.
+0. **Decidido el 22/10: el remix de Lovable (saphen-ai.lovable.app) es el proyecto oficial.** El original se quedó sin créditos. Hoy, último día antes del congelamiento: poner las claves en el remix (cada una sale de su fuente), crear la cuenta, prompts 17 y 18, webhook de Twilio, **publicar** y grabar el clip con tiempos medidos. Pasos en `plan-lovable-pro-hasta-31-oct.md`. **Auditoría de la app publicada (22/10) con los 3 prompts de hoy y lo de después del pitch: `auditoria-remix-22-oct.md`.**
 
 1. **Reactivar a Jennifer** (no responde desde junio): pedirle sus números (empresas, tarifa), un piloto con 3 de sus empresas configurado por ti y permiso para citarla. Las preguntas están en `entrevista-jennifer-notas.md`.
 2. **Confirmar "10-15 empresas por consultor"**: sigue siendo un supuesto y es la pregunta más probable del jurado. Jahir tiene 7. Pregúntalo a Julieth y a Jennifer.
