@@ -150,6 +150,11 @@ El original se quedó sin créditos y sin acceso (límite alcanzado). Consecuenc
 **21. Revisar la seguridad del panel de administración (solo revisar)**
 > No cambies nada: solo revisa y respóndeme. ¿Un usuario que no es superadmin puede abrir /admin o llamar a sus funciones? ¿La service role de la base de datos se usa solo en el servidor? ¿Un consultor puede ver datos de una empresa que no tiene asignada? Si encuentras un problema, descríbelo y propón la corrección, pero no la apliques.
 
+**22. Hero de la página de inicio con la estructura de AX1** (después de los prompts 17 a 19; es solo texto)
+> En la página de inicio cambia solo los textos del hero. Etiqueta superior: "PARA CONSULTORES SST". Titular: "Cumplimiento SST automatizado con IA". Subtítulo: "El seguimiento repetitivo del SG-SST de todas tus empresas, hecho por WhatsApp." Texto debajo: "SAPHEN les pide la evidencia a tus trabajadores, la archiva con fecha, te avisa cada vencimiento y deja la carpeta de cada empresa lista para la inspección." Botón principal: "Solicitar demo". No cambies el diseño, los colores ni las demás secciones.
+
+*Por qué no "Todo el cumplimiento normativo":* hoy SAPHEN solo cubre SST, y sin la capacitación por WhatsApp. AX1 tampoco promete "toda la contabilidad": promete "todo el trabajo contable **repetitivo**" y enseguida enumera las tareas.
+
 ### La capacitación por WhatsApp
 
 Lovable dice que el flujo de capacitación (cápsulas, envío al trabajador, pregunta de verificación y registro) **no existe en el código**. Como el remix copia el código del original, lo más probable es que el original tampoco lo tenga, y que lo que se le mostró a Jennifer en junio fueran mensajes del agente, no un flujo completo. **Compruébalo en el original.** Mientras tanto, el pitch no presenta la capacitación como algo que ya funciona. Construirla queda para después del 27 (prompt 7).
