@@ -139,6 +139,17 @@ El original se quedó sin créditos y sin acceso (límite alcanzado). Consecuenc
 **18. Procesos programados**
 > En este proyecto no existen los procesos programados que tenía el proyecto original. Ya guardé las claves. Crea los procesos que necesita la app para funcionar: las alertas de vencimiento por WhatsApp a los contactos de cada empresa y las alertas de Vigía SST, además del proceso diario de vencidas que ya creaste. Al final dime cuáles creaste, a qué hora corre cada uno y cómo veo si corrieron.
 
+### Prompts 19 a 21 (para el remix, 22/10)
+
+**19. Verificar el flujo de evidencia por WhatsApp**
+> Ya guardé las claves de Twilio. Revisa de punta a punta el flujo de evidencia por WhatsApp, sin enviar mensajes a nadie todavía: dime la URL exacta del webhook que debo poner en el sandbox de Twilio, confirma que responde rápido aunque la IA tarde (si no, haz que responda de inmediato y procese el mensaje después) y que no guarda dos veces el mismo mensaje si Twilio lo reenvía (usa el MessageSid). Al final dime qué probaste y qué falta.
+
+**20. Estados y textos en español**
+> En los paneles que ve el consultor o la empresa, muestra los estados y la recurrencia en español (pendiente, vencida, cumplida; mensual, trimestral, semestral, anual) y oculta los nombres internos como "inspecciones_seguridad". No cambies el diseño ni la lógica.
+
+**21. Revisar la seguridad del panel de administración (solo revisar)**
+> No cambies nada: solo revisa y respóndeme. ¿Un usuario que no es superadmin puede abrir /admin o llamar a sus funciones? ¿La service role de la base de datos se usa solo en el servidor? ¿Un consultor puede ver datos de una empresa que no tiene asignada? Si encuentras un problema, descríbelo y propón la corrección, pero no la apliques.
+
 ### La capacitación por WhatsApp
 
 Lovable dice que el flujo de capacitación (cápsulas, envío al trabajador, pregunta de verificación y registro) **no existe en el código**. Como el remix copia el código del original, lo más probable es que el original tampoco lo tenga, y que lo que se le mostró a Jennifer en junio fueran mensajes del agente, no un flujo completo. **Compruébalo en el original.** Mientras tanto, el pitch no presenta la capacitación como algo que ya funciona. Construirla queda para después del 27 (prompt 7).
