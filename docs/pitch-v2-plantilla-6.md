@@ -88,7 +88,7 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 - **Coherencia con el video:** el video habla del posicionamiento anterior. La frase de la entrevista explica el cambio sin contradecirlo.
 - **La frase final** es la que el jurado debe recordar.
 
-**26/10:** la slide 2 y su guion se alinearon con el titular real de la web. El PDF del repo todavía es el anterior: expórtalo de nuevo desde PowerPoint.
+**26/10:** la slide 2 y su guion se alinearon con el titular real de la web. El PDF y las imágenes de `imagenes/pitch-v2/` se exportaron de nuevo el 26/10.
 
 **Lo que puede cambiar después de la mentoría de IA del jueves:** la frase de la propuesta de valor ("SAPHEN no redacta; consigue y prueba la evidencia"). Si Julián la mejora, cámbiala en la slide 4 y en el guion.
 
