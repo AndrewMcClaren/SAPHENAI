@@ -85,7 +85,7 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 | 6 | 10 s | "Lo he construido con asesores, profesores, mentores y la universidad. Con el premio lanzamos tres pilotos. Les muestro cómo funciona." |
 | Demo | 30 s | "El trabajador recibe el mensaje y manda la foto de la capacitación. SAPHEN la guarda con fecha, y en el panel la empresa ya la ve archivada, con su carpeta lista para la inspección. Así queremos que más empresas lleguen al año cinco y que cada trabajador vuelva sano a casa." |
 
-**Versión con demo (26/10, noche):** slides en 82 s (190 palabras) + demo grabado de 30 s narrado (51 palabras) = 241 palabras, unos 1:52. La versión anterior sin demo queda en .
+**Versión con demo (26/10, noche):** slides en 82 s (190 palabras) + demo grabado de 30 s narrado (51 palabras) = 241 palabras, unos 1:52. La versión anterior sin demo queda en `plantilla-santoto/scripts/textos_26oct.py`.
 
 **Ajuste del 26/10, última versión (276 palabras):** sin tecnicismos, menos foco en el consultor (el cliente es la empresa pequeña; el asesor es un camino para llegar), la datatón como fuente de validación con cifras y "le dedico todo mi empeño desde primer semestre". Se aplicó encima con `plantilla-santoto/scripts/ajustes_finales_26oct_b.py`.
 
