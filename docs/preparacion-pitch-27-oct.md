@@ -88,3 +88,19 @@ Si preguntan: "Los 10.000 consultores son una estimación propia, y las 7 empres
 2. **Si no sabes, dilo:** "No lo tengo medido todavía; es lo que vamos a medir en el piloto."
 3. **No inventes cifras.** Usa solo las de esta hoja.
 4. **Ten a mano** la prueba del primer lugar en la datatón.
+
+## 8. El demo de 30 segundos (al final)
+
+**Formato:** un video grabado, no en vivo. El WhatsApp de prueba puede fallar o tardar, y pasarse de los 2 minutos quita puntos. Si el demo en vivo funciona en el ensayo, igual ten el video listo.
+
+**Qué grabar (30 s, pantalla del celular y del computador):**
+
+| Segundos | Qué se ve | Qué dices |
+|---|---|---|
+| 0-10 | El WhatsApp del trabajador: llega el mensaje de SAPHEN pidiendo la foto de la capacitación, y el trabajador la manda | "El trabajador recibe el mensaje y manda la foto de la capacitación." |
+| 10-22 | El panel: la foto aparece guardada con fecha y hora en la empresa de prueba | "SAPHEN la guarda con fecha, y en el panel la empresa ya la ve archivada, con su carpeta lista para la inspección." |
+| 22-30 | La carpeta de la empresa (o el PDF para inspección) | "Así queremos que más empresas lleguen al año cinco y que cada trabajador vuelva sano a casa." |
+
+**Cómo mostrarlo:** al terminar la slide 6 ("Les muestro cómo funciona"), cambia a la ventana del video ya abierto y en pausa en el primer cuadro, y dale reproducir. Prueba antes que el video se vea al compartir pantalla. Si la plataforma no deja compartir video, muestra 3 capturas en su lugar y di lo mismo.
+
+**Confírmalo con la organización:** que se puede mostrar un video después de las 6 slides y que cuenta dentro de los 2 minutos.
