@@ -7,12 +7,12 @@
 
 | Slide | Termina en | Idea que no puede faltar |
 |---|---|---|
-| 1 | 0:13 | Datatón del DANE: 195.755 negocios de Bogotá |
-| 2 | 0:28 | Cumplir las normas sin papeleo; empezamos por seguridad laboral |
-| 3 | 0:48 | 534.444 accidentes en 2025; 85 de cada 100 trabajadores de micro son informales |
-| 4 | 1:28 | 1 de cada 3 microempresas llega al año 5; "no pagaría" → conseguimos las pruebas |
-| 5 | 1:46 | Dos caminos; $35.000 por empresa vs. $158.000 de la competencia |
-| 6 | 1:58 | "Que cada trabajador vuelva sano a casa" |
+| 1 | 0:15 | Ingeniería de Datos, desde primer semestre; datatón del DANE |
+| 2 | 0:30 | La IA ayuda, no reemplaza; flujo de 3 pasos |
+| 3 | 0:47 | 534.444 accidentes en 2025; 85 de cada 100 trabajadores de micro son informales |
+| 4 | 1:25 | 1 de cada 3 microempresas llega al año 5; "no pagaría" → conseguimos las pruebas |
+| 5 | 1:42 | $35.000 por empresa, la cuarta parte de la competencia |
+| 6 | 2:00 | Universidad + premio de $900.000 = 3 pilotos; "que cada trabajador vuelva sano a casa" |
 
 **Si vas tarde al llegar a la slide 4 (más de 0:55):** salta "Lo hace un consultor, a mano…" y ve directo a "Uno con veinte años me dijo…". **Nunca recortes la slide 6.**
 
@@ -60,13 +60,15 @@ Si preguntan: "Los 10.000 consultores son una estimación propia, y las 7 empres
 | **¿Cuánto costó desarrollarlo?** | "Casi nada en dinero: lo construí yo con herramientas de IA, en planes gratis y un mes de Lovable Pro (unos US$25). El costo real es mi tiempo." |
 | **¿Cuánto cuesta el piloto?** | "Unos $455.000 por 3 meses con 3 consultores: IA de pago que protege los datos, WhatsApp oficial y la plataforma. El mínimo es $208.000." |
 | **¿Cuánto les cuesta operar cada empresa?** | "Unos $3.300 al mes en WhatsApp e IA (estimación con 10 trabajadores y 15 mensajes por trabajador). Cobramos $35.000, así que el margen es alto." |
-| **¿Para qué el capital semilla?** | "Número oficial de WhatsApp, IA de pago que no use los datos de salud para entrenar, y los primeros 3 pilotos." |
+| **¿Qué harás con el premio de $900.000?** | "Tres pilotos de 3 meses: $210.000 en WhatsApp oficial e IA que protege los datos, $495.000 en la plataforma y la base de datos con copias de seguridad, y $195.000 en dominio propio y reserva." |
 | **¿Cuánto cuesta el producto?** | "Desde $35.000 por empresa al mes, pagado por el consultor. El precio lo validamos en el piloto." |
 
 ## 6. Preguntas probables (responder en menos de 20 segundos)
 
 | Pregunta | Respuesta |
 |---|---|
+| ¿Por qué tú? | Estudio Ingeniería de Datos, trabajo en SAPHEN desde primer semestre y el sábado ganamos la datatón del DANE con los datos de 195.755 negocios. Lo he trabajado con consultores, profesores, mentores y el coordinador de emprendimiento. |
+| ¿La IA reemplaza al consultor? | No. Le quita el papeleo para que dedique su tiempo a cuidar a las personas; él sigue decidiendo y asesorando. |
 | ¿Quién es el cliente? | El consultor de seguridad laboral que atiende varias empresas pequeñas. Después, el emprendedor que acaba de crear su empresa. |
 | ¿Por qué el consultor y no la empresa? | Con una venta llego a todas las empresas que atiende, y él ya sabe la norma. A la micropyme sola es más caro llegar. |
 | ¿Cómo evita que una empresa cierre? | No prometemos eso. Le quitamos una carga que pesa en sobrevivir: mantenerse en regla. Empezamos por la seguridad laboral. |
