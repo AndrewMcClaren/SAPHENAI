@@ -104,7 +104,7 @@ write(shape(s, 4), [
 ])
 write(shape(s, 5), [P(("Andres Felipe Parada Orozco · Fundador", False, 14, WHITE))])
 move(shape(s, 5), 1.00, 6.69, 6.5, 0.34)
-notes(s, "10 s · Soy Andrés Parada, de SAPHEN AI. Una consultora de seguridad laboral me dijo: para el Ministerio, lo que no está documentado no existe.")
+notes(s, "13 s · Soy Andrés Parada, de SAPHEN AI. El sábado, en la datatón del Censo Económico del DANE, analizamos los 195.755 negocios de Bogotá y ganamos el primer lugar. Eso confirmó este proyecto.")
 
 # ---------- Slide 2: describe tu idea ----------
 s = S[1]
@@ -116,15 +116,15 @@ body = shape(s, 6)
 move(body, 2.37, 2.15, 8.4, 3.9)
 write(body, [
     P(("Cumplimiento normativo automatizado con IA", True, 24, NAVY), space_after=14),
-    P(("Empezamos por la seguridad y salud en el trabajo (SG-SST) de todas las empresas del consultor: SAPHEN les pide las pruebas a los trabajadores por WhatsApp, las guarda con fecha y deja la carpeta de cada empresa lista para la inspección.", False, 18, INK), space_after=12),
-    P(("Para quién: ", True, 18, NAVY), ("el consultor de seguridad laboral que atiende varias empresas pequeñas.", False, 18, INK), space_after=12),
+    P(("Empezamos por la seguridad laboral, obligatoria desde el primer empleado: SAPHEN les pide las pruebas a los trabajadores por WhatsApp, las guarda con fecha y deja la carpeta lista para la inspección.", False, 18, INK), space_after=12),
+    P(("Para quién: ", True, 18, NAVY), ("primero, el consultor de seguridad laboral que atiende varias empresas pequeñas; después, el emprendedor que acaba de crear la suya.", False, 18, INK), space_after=12),
     P(("Etapa: ", True, 18, NAVY), ("idea en estructuración, con prototipo funcional y sin ingresos.", False, 18, INK)),
 ])
 vid = shape(s, 2)
 move(vid, 0.44, 6.85, 9.5, 0.45)
 tf = write(vid, [P(("Video de postulación: ", True, 14, NAVY), ("https://youtu.be/qIczj7hrNy8", False, 14, NAVY))])
 tf.paragraphs[0].runs[1].hyperlink.address = "https://youtu.be/qIczj7hrNy8"
-notes(s, "18 s · SAPHEN quiere que cumplir las normas laborales deje de ser papeleo. Empezamos por la seguridad laboral, obligatoria desde el primer empleado: pedimos las pruebas a cada trabajador por WhatsApp, las guardamos con fecha y dejamos la carpeta lista. Hoy es un prototipo funcional.")
+notes(s, "15 s · SAPHEN quiere que cumplir las normas deje de ser papeleo. Empezamos por la seguridad laboral, obligatoria desde el primer empleado: pedimos las pruebas a cada trabajador por WhatsApp, las guardamos con fecha y dejamos la carpeta lista.")
 
 # ---------- Slide 3: ODS ----------
 s = S[2]
@@ -132,7 +132,7 @@ b = shape(s, 29)
 move(b, 3.54, 1.83, 8.7, 2.3)
 write(b, [
     P(("ODS 8 · Trabajo decente y crecimiento económico", True, 20, NAVY), space_after=8),
-    P(("Meta 8.8: ", True, 16, NAVY), ("proteger los derechos laborales y promover entornos de trabajo seguros.", False, 16, INK), space_after=8),
+    P(("Metas 8.3 y 8.8: ", True, 16, NAVY), ("que las empresas pequeñas se formalicen y crezcan, con trabajo seguro.", False, 16, INK), space_after=8),
     P(("SAPHEN lleva la seguridad laboral a las empresas pequeñas, que casi nunca tienen a alguien dedicado a ella.", False, 16, INK)),
 ])
 for sid in (30, 31):
@@ -141,18 +141,18 @@ badge(s, 2.80, 4.575, 0.6, "1", NAVY, WHITE, "Icono 1")
 badge(s, 2.80, 5.425, 0.6, "2", NAVY, WHITE, "Icono 2")
 c1 = shape(s, 27)
 move(c1, 3.54, 4.50, 3.6, 0.75)
-write(c1, [P(("Pruebas desde el celular del trabajador, sin parar el trabajo", True, 14, NAVY))], anchor=MSO_ANCHOR.MIDDLE)
+write(c1, [P(("85 de cada 100 trabajadores de microempresas son informales (DANE)", True, 14, NAVY))], anchor=MSO_ANCHOR.MIDDLE)
 c2 = shape(s, 28)
 move(c2, 3.54, 5.35, 3.6, 0.75)
-write(c2, [P(("Pruebas que protegen a la empresa y al trabajador", True, 14, NAVY))], anchor=MSO_ANCHOR.MIDDLE)
+write(c2, [P(("8 de cada 10 negocios de Bogotá tienen menos de 6 personas (DANE, CENU)", True, 14, NAVY))], anchor=MSO_ANCHOR.MIDDLE)
 c3 = shape(s, 26)
 move(c3, 7.60, 4.35, 4.6, 1.9)
 write(c3, [
-    P(("~80%", True, 54, MAGENTA)),
-    P(("del empleo del país está en las micro, pequeñas y medianas empresas", True, 16, NAVY), space_after=4),
-    P(("Acopi y Anif, citados por La República", False, 11, MUTED)),
+    P(("534.444", True, 54, MAGENTA)),
+    P(("accidentes de trabajo en Colombia en 2025: casi 1.500 al día", True, 16, NAVY), space_after=4),
+    P(("Consejo Colombiano de Seguridad, con datos de Fasecolda", False, 11, MUTED)),
 ])
-notes(s, "12 s · Aportamos al objetivo 8 de la ONU: trabajo seguro. Las empresas pequeñas generan cerca del 80% del empleo y casi nunca tienen a alguien dedicado a la seguridad laboral.")
+notes(s, "20 s · Detrás de cada carpeta hay personas. En 2025 hubo más de 534.000 accidentes de trabajo: casi 1.500 al día. En las microempresas, 85 de cada 100 trabajadores son informales. Por eso aportamos al objetivo 8 de la ONU: trabajo seguro y empresas pequeñas que se formalizan y crecen.")
 
 # ---------- Slide 4: problema, propuesta, prototipo ----------
 s = S[3]
@@ -160,7 +160,7 @@ remove(s, shape(s, 4))        # gráfica de ejemplo "Serie1"
 remove(s, shape(s, 5))        # "TEXTO COMPLEMENTARIO" de la gráfica
 move(shape(s, 7), 2.64, 1.55, 4.2, 0.77)
 items = [
-    (14, 2.45, "El problema. ", "Toda empresa con un empleado debe tener un sistema de seguridad laboral (SG-SST). En un estudio de 28 empresas, cumplían solo el 42%."),
+    (14, 2.45, "El problema. ", "Solo 1 de cada 3 microempresas sigue viva a los 5 años, y estar formalizada es uno de los factores que la sostienen."),
     (15, 3.95, "Propuesta de valor. ", "La IA ya escribe documentos; nadie consigue las pruebas. SAPHEN las pide por WhatsApp."),
     (19, 5.15, "Diferencial. ", "Ninguno de 8 competidores junta varias empresas, WhatsApp y carpeta para imprimir."),
 ]
@@ -169,7 +169,7 @@ for sid, y, label, text in items:
     move(sh, 2.64, y, 4.25, 1.15)
     write(sh, [P((label, True, 16, NAVY), (text, False, 16, INK))])
 
-textbox(s, 2.64, 6.45, 4.6, 0.35, [P(("Fuente del 42%: García-Carreño y otros, U. Santo Tomás, 2020.", False, 10, MUTED))], "Fuentes problema")
+textbox(s, 2.64, 6.45, 4.6, 0.35, [P(("Fuente: Confecámaras, supervivencia a 5 años de las empresas creadas en 2017 (33,4 % en microempresas).", False, 10, MUTED))], "Fuentes problema")
 textbox(s, 7.30, 0.70, 5.3, 0.5, [P(("PROTOTIPO: ASÍ FUNCIONA", True, 18, NAVY))], "Titulo prototipo")
 steps = [
     "El consultor programa la tarea: capacitación, examen o inspección",
@@ -195,7 +195,7 @@ for i, txt in enumerate(steps):
     circ.text_frame.margin_left = circ.text_frame.margin_right = 0
     textbox(s, 8.30, y, 4.15, step_h, [P((txt, False, 14, INK))], f"Texto paso {i+1}", anchor=MSO_ANCHOR.MIDDLE)
 textbox(s, 7.30, 6.45, 5.3, 0.4, [P(("Prototipo funcional en saphen-ai.lovable.app", False, 11, MUTED))], "Pie prototipo")
-notes(s, "46 s · Toda empresa con un empleado debe tener un sistema de seguridad laboral, pero en un estudio de la Santo Tomás las empresas cumplían, en promedio, solo el 42% de los requisitos. El consultor persigue fotos y firmas por WhatsApp y las sube a mano. Uno con 20 años me dijo que no pagaría, porque ya escribe sus documentos con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no escribe documentos; consigue las pruebas con fecha. Revisé ocho competidores y ninguno junta varias empresas por consultor, WhatsApp y la carpeta lista para imprimir. Así funciona: el trabajador manda la foto y SAPHEN la guarda con fecha.")
+notes(s, "40 s · Solo una de cada tres microempresas sigue viva a los cinco años, y estar formalizada es uno de los factores que la sostienen. Pero el dueño de un negocio de cinco personas no tiene quién lo ayude a cumplir. Lo hace un consultor, a mano: persigue fotos y firmas por WhatsApp. Uno con veinte años me dijo que no pagaría por otra herramienta que escriba documentos. Tenía razón. Por eso SAPHEN hace lo que nadie hace: conseguir las pruebas. El trabajador manda la foto, SAPHEN la guarda con fecha y el consultor tiene la carpeta lista.")
 
 # ---------- Slide 5: mercado ----------
 s = S[4]
@@ -210,18 +210,18 @@ write(shape(s, 9), [
 ])
 bd = shape(s, 10)
 move(bd, 1.11, 3.30, 7.0, 1.25)
-write(bd, [P(("Le vendemos al consultor de seguridad laboral, no a la empresa. ", True, 16, WHITE), ("Foco inicial: técnicos y tecnólogos con licencia que atienden varias empresas pequeñas.", False, 16, WHITE))])
+write(bd, [P(("Llegamos por dos caminos. ", True, 16, WHITE), ("Primero, el consultor de seguridad laboral que atiende varias empresas pequeñas; después, el emprendedor que acaba de crear la suya.", False, 16, WHITE))])
 for sid, label, text in [
-    (26, "Cómo llegamos: ", "LinkedIn y referidos entre consultores."),
-    (28, "Cómo se compra: ", "demo por WhatsApp, configuramos 3 empresas y prueba de 2 semanas."),
-    (29, "Precio: ", "desde $35.000 por empresa al mes (plan de 10 empresas)."),
+    (26, "Hoy, consultores: ", "una sola venta llega a todas las empresas que atiende."),
+    (28, "Siguiente paso, emprendedores: ", "que la empresa nazca en regla."),
+    (29, "Impacto que mediremos: ", "trabajadores protegidos y empresas activas."),
 ]:
     sh = shape(s, sid)
     sh.width = Inches(6.9)
     write(sh, [P((label, True, 14, WHITE), (text, False, 14, WHITE))])
 stats = [
     ("+170.000", "licencias en seguridad laboral expedidas en Colombia (MinSalud, 2013-2022)"),
-    ("~10.000", "consultores independientes de seguridad laboral (estimación propia)"),
+    ("82,8 %", "de los negocios de Bogotá tienen de 1 a 5 personas (DANE, CENU 2024)"),
     ("8", "competidores revisados: ninguno junta varios clientes, WhatsApp y carpeta imprimible"),
 ]
 for i, (num, lab) in enumerate(stats):
@@ -230,7 +230,7 @@ for i, (num, lab) in enumerate(stats):
         P((num, True, 40, WHITE)),
         P((lab, False, 13, LIGHT)),
     ], f"Cifra {i+1}")
-notes(s, "19 s · Le vendemos al consultor, no a la empresa. Hay más de 170.000 licencias en seguridad laboral; empezamos por técnicos y tecnólogos con varias empresas pequeñas. Llegamos por LinkedIn y recomendaciones, configuramos sus primeras tres empresas y cobraríamos desde 35.000 pesos por empresa al mes.")
+notes(s, "18 s · Llegamos por dos caminos. Primero, el consultor de seguridad laboral: con una sola venta llegamos a todas las empresas que atiende, y hay más de 170.000 licencias. Segundo, el emprendedor que acaba de crear su empresa, para que nazca en regla.")
 
 # ---------- Slide 6: gracias ----------
 s = S[5]
@@ -248,7 +248,7 @@ g = shape(s, 6)
 move(g, 1.00, 5.75, 3.0, 0.6)
 g.text_frame.paragraphs[0].runs[0].font.size = Pt(26)
 textbox(s, 1.00, 6.35, 5.0, 0.4, [P(("saphen-ai.lovable.app", True, 14, WHITE))], "Enlace")
-notes(s, "15 s · Buscamos tres consultores para el piloto, el apoyo de la universidad para conectarnos con técnicos en seguridad laboral y capital semilla para un número oficial de WhatsApp. El consultor asesora; SAPHEN consigue las pruebas.")
+notes(s, "12 s · Buscamos tres consultores para el piloto y capital semilla. Queremos que más empresas pequeñas lleguen al año cinco y que cada trabajador vuelva sano a su casa.")
 
 prs.save(OUT)
 print("saved", OUT)

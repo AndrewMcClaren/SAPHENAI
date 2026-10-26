@@ -73,14 +73,16 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 
 ## Guion de 2 minutos (280 palabras, el tope de las 250-280 de la cartilla)
 
+**Versión del 26/10 en la tarde:** el problema pasa a ser la supervivencia de la micropyme (Confecámaras) y la historia de la datatón del CENU; más impacto social en la slide 3 (accidentes de trabajo e informalidad); dos líneas en la slide 5 (consultores hoy, emprendedores nuevos después) y **sin precio**, que la rúbrica de Ideación no pide. Datos y fuentes en `datos-cenu-y-supervivencia.md`. Antes de presentar: tener a mano la prueba del primer lugar en la datatón.
+
 | Slide | Tiempo | Guion |
 |---|---|---|
-| 1 | 10 s | "Soy Andrés Parada, de SAPHEN AI. Una consultora de seguridad laboral me dijo: para el Ministerio, lo que no está documentado no existe." |
-| 2 | 18 s | "SAPHEN quiere que cumplir las normas laborales deje de ser papeleo. Empezamos por la seguridad laboral, obligatoria desde el primer empleado: pedimos las pruebas a cada trabajador por WhatsApp, las guardamos con fecha y dejamos la carpeta lista. Hoy es un prototipo funcional." |
-| 3 | 12 s | "Aportamos al objetivo 8 de la ONU: trabajo seguro. Las empresas pequeñas generan cerca del 80% del empleo y casi nunca tienen a alguien dedicado a la seguridad laboral." |
-| 4 | 46 s | "Toda empresa con un empleado debe tener un sistema de seguridad laboral, pero en un estudio de la Santo Tomás las empresas cumplían, en promedio, solo el 42% de los requisitos. El consultor persigue fotos y firmas por WhatsApp y las sube a mano. Uno con 20 años me dijo que no pagaría, porque ya escribe sus documentos con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no escribe documentos; consigue las pruebas con fecha. Revisé ocho competidores y ninguno junta varias empresas por consultor, WhatsApp y la carpeta lista para imprimir. Así funciona: el trabajador manda la foto y SAPHEN la guarda con fecha." |
-| 5 | 19 s | "Le vendemos al consultor, no a la empresa. Hay más de 170.000 licencias en seguridad laboral; empezamos por técnicos y tecnólogos con varias empresas pequeñas. Llegamos por LinkedIn y recomendaciones, configuramos sus primeras tres empresas y cobraríamos desde 35.000 pesos por empresa al mes." |
-| 6 | 15 s | "Buscamos tres consultores para el piloto, el apoyo de la universidad para conectarnos con técnicos en seguridad laboral y capital semilla para un número oficial de WhatsApp. El consultor asesora; SAPHEN consigue las pruebas." |
+| 1 | 13 s | "Soy Andrés Parada, de SAPHEN AI. El sábado, en la datatón del Censo Económico del DANE, analizamos los 195.755 negocios de Bogotá y ganamos el primer lugar. Eso confirmó este proyecto." |
+| 2 | 15 s | "SAPHEN quiere que cumplir las normas deje de ser papeleo. Empezamos por la seguridad laboral, obligatoria desde el primer empleado: pedimos las pruebas a cada trabajador por WhatsApp, las guardamos con fecha y dejamos la carpeta lista." |
+| 3 | 20 s | "Detrás de cada carpeta hay personas. En 2025 hubo más de 534.000 accidentes de trabajo: casi 1.500 al día. En las microempresas, 85 de cada 100 trabajadores son informales. Por eso aportamos al objetivo 8 de la ONU: trabajo seguro y empresas pequeñas que se formalizan y crecen." |
+| 4 | 40 s | "Solo una de cada tres microempresas sigue viva a los cinco años, y estar formalizada es uno de los factores que la sostienen. Pero el dueño de un negocio de cinco personas no tiene quién lo ayude a cumplir. Lo hace un consultor, a mano: persigue fotos y firmas por WhatsApp. Uno con veinte años me dijo que no pagaría por otra herramienta que escriba documentos. Tenía razón. Por eso SAPHEN hace lo que nadie hace: conseguir las pruebas. El trabajador manda la foto, SAPHEN la guarda con fecha y el consultor tiene la carpeta lista." |
+| 5 | 18 s | "Llegamos por dos caminos. Primero, el consultor de seguridad laboral: con una sola venta llegamos a todas las empresas que atiende, y hay más de 170.000 licencias. Segundo, el emprendedor que acaba de crear su empresa, para que nazca en regla." |
+| 6 | 12 s | "Buscamos tres consultores para el piloto y capital semilla. Queremos que más empresas pequeñas lleguen al año cinco y que cada trabajador vuelva sano a su casa." |
 
 **Por qué este guion suma en cada criterio:**
 - **Liderazgo:** cuenta una decisión tomada con evidencia ("me dijo que no pagaría… eso definió el producto"). Es justo lo que pide la cartilla: "cuenta una decisión difícil que tomaste y qué aprendiste".
@@ -107,7 +109,10 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 |---|---|
 | ¿Quién es tu cliente y por qué te elegiría? | El consultor SST independiente con varias micropymes. Porque le conseguimos la evidencia de cada trabajador sin que tenga que perseguirla, y le dejamos la carpeta lista para la inspección. |
 | ¿Qué te diferencia de lo que ya existe? | Revisamos ocho competidores: unos le venden a la empresa, otros cobran el WhatsApp aparte y ninguno junta varios clientes, WhatsApp y la carpeta imprimible. Y frente a ChatGPT o Gemini: ellos responden en general; SAPHEN conoce cada empresa del consultor (trabajadores, riesgo, vencimientos) y además consigue la evidencia. |
-| ¿Cómo ganas dinero? | Suscripción mensual del consultor por número de empresas; el precio que vamos a probar es desde $35.000 por empresa. El piloto empieza con 3 empresas. |
+| ¿Cómo ganas dinero? | Suscripción mensual del consultor por número de empresas. El precio lo vamos a validar en el piloto. |
+| ¿Cómo evita SAPHEN que una empresa cierre? | No prometemos eso. Le quitamos una carga que pesa en sobrevivir, la de mantenerse en regla, y empezamos por la que el consultor ya atiende: la seguridad laboral. |
+| ¿Qué le ofrecen hoy al emprendedor? | Es el siguiente paso. La app ya tiene un copiloto legal y contable por WhatsApp; esa es la base para que la empresa nazca en regla. Hoy validamos con consultores. |
+| ¿Qué sector es el más grande? | El comercio al por menor: 47 % de los negocios de Bogotá. El al por mayor es más pequeño, pero el que más factura. |
 | ¿Qué harías con el capital semilla? | Pasar el WhatsApp del sandbox a un número verificado, usar IA de pago que proteja los datos de salud de los trabajadores y arrancar los primeros pilotos. |
 | ¿Qué sigue en los próximos tres meses? | Tres consultores usando SAPHEN cada semana con al menos una empresa real, y el primer pago antes de terminar noviembre. |
 | ¿Cómo mides tu impacto y tu ODS? | Evidencias recogidas y obligaciones al día por mes en las micropymes de los consultores del piloto. |
