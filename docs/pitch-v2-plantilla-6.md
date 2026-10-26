@@ -40,8 +40,9 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 - **El nombre tal como quedó en el formulario de inscripción.** La cartilla dice que si los nombres no coinciden con la inscripción es causal de descalificación. Revisa si te inscribiste como "Andres" o "Andrés" y usa exactamente eso.
 
 ### Slide 2 — Describe tu idea (con el enlace del video, obligatorio)
-- **Título de apoyo (igual al titular de la web desde el 26/10):** "Cumplimiento SST automatizado con IA"
-- SAPHEN hace por WhatsApp el seguimiento repetitivo del SG-SST: les pide la evidencia a los trabajadores, la archiva con fecha, avisa cada vencimiento y deja la carpeta de cada empresa lista para la inspección.
+- **Título de apoyo (igual al titular de la web, revisado en el celular el 26/10):** "Cumplimiento normativo automatizado con IA"
+- Empezamos por el SG-SST de todas las empresas del consultor, por WhatsApp: SAPHEN les pide la evidencia a los trabajadores, la archiva con fecha y deja la carpeta de cada empresa lista para la inspección.
+- **Si el jurado pregunta "¿normativo o SST?":** "La visión es el cumplimiento normativo de la micropyme; hoy solo hacemos SST, que es donde está el consultor que nos abre la puerta."
 - **Para quién:** el consultor SST independiente que atiende varias micropymes.
 - **Etapa:** idea en estructuración con prototipo funcional, sin ingresos.
 - **Enlace del video, abajo:** https://youtu.be/qIczj7hrNy8
@@ -87,7 +88,7 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 - **Coherencia con el video:** el video habla del posicionamiento anterior. La frase de la entrevista explica el cambio sin contradecirlo.
 - **La frase final** es la que el jurado debe recordar.
 
-**26/10:** la slide 2 y su guion se alinearon con el titular nuevo de la web (prompt 22). El PDF del repo todavía es el anterior: expórtalo de nuevo desde PowerPoint.
+**26/10:** la slide 2 y su guion se alinearon con el titular real de la web. El PDF del repo todavía es el anterior: expórtalo de nuevo desde PowerPoint.
 
 **Lo que puede cambiar después de la mentoría de IA del jueves:** la frase de la propuesta de valor ("SAPHEN no redacta; consigue y prueba la evidencia"). Si Julián la mejora, cámbiala en la slide 4 y en el guion.
 

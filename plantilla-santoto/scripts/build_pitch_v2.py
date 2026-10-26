@@ -112,8 +112,8 @@ write(shape(s, 5), [P(("(ETAPA DE IDEACIÓN)", True, 18, NAVY))])
 body = shape(s, 6)
 move(body, 2.37, 2.15, 8.4, 3.9)
 write(body, [
-    P(("Cumplimiento SST automatizado con IA", True, 24, NAVY), space_after=14),
-    P(("SAPHEN hace por WhatsApp el seguimiento repetitivo del SG-SST: les pide la evidencia a los trabajadores, la archiva con fecha, avisa cada vencimiento y deja la carpeta de cada empresa lista para la inspección.", False, 18, INK), space_after=12),
+    P(("Cumplimiento normativo automatizado con IA", True, 24, NAVY), space_after=14),
+    P(("Empezamos por el SG-SST de todas las empresas del consultor, por WhatsApp: SAPHEN les pide la evidencia a los trabajadores, la archiva con fecha y deja la carpeta de cada empresa lista para la inspección.", False, 18, INK), space_after=12),
     P(("Para quién: ", True, 18, NAVY), ("el consultor SST independiente que atiende varias micropymes.", False, 18, INK), space_after=12),
     P(("Etapa: ", True, 18, NAVY), ("idea en estructuración, con prototipo funcional y sin ingresos.", False, 18, INK)),
 ])
