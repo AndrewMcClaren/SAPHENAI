@@ -112,8 +112,8 @@ write(shape(s, 5), [P(("(ETAPA DE IDEACIÓN)", True, 18, NAVY))])
 body = shape(s, 6)
 move(body, 2.37, 2.15, 8.4, 3.9)
 write(body, [
-    P(("El asistente por WhatsApp del consultor SST", True, 24, NAVY), space_after=14),
-    P(("SAPHEN le escribe a cada trabajador, recoge la evidencia (foto, documento, asistencia), la archiva con fecha y deja la carpeta de cada empresa lista para la inspección.", False, 18, INK), space_after=12),
+    P(("Cumplimiento SST automatizado con IA", True, 24, NAVY), space_after=14),
+    P(("SAPHEN hace por WhatsApp el seguimiento repetitivo del SG-SST: les pide la evidencia a los trabajadores, la archiva con fecha, avisa cada vencimiento y deja la carpeta de cada empresa lista para la inspección.", False, 18, INK), space_after=12),
     P(("Para quién: ", True, 18, NAVY), ("el consultor SST independiente que atiende varias micropymes.", False, 18, INK), space_after=12),
     P(("Etapa: ", True, 18, NAVY), ("idea en estructuración, con prototipo funcional y sin ingresos.", False, 18, INK)),
 ])
@@ -121,7 +121,7 @@ vid = shape(s, 2)
 move(vid, 0.44, 6.85, 9.5, 0.45)
 tf = write(vid, [P(("Video de postulación: ", True, 14, NAVY), ("https://youtu.be/qIczj7hrNy8", False, 14, NAVY))])
 tf.paragraphs[0].runs[1].hyperlink.address = "https://youtu.be/qIczj7hrNy8"
-notes(s, "15 s · SAPHEN es el asistente por WhatsApp del consultor SST independiente: le escribe a cada trabajador, recoge la evidencia y la deja lista para la inspección. Hoy es un prototipo funcional.")
+notes(s, "15 s · Para el consultor SST, SAPHEN automatiza el seguimiento repetitivo del SG-SST: pide la evidencia por WhatsApp, la archiva con fecha, avisa cada vencimiento y deja la carpeta lista. Hoy es un prototipo funcional.")
 
 # ---------- Slide 3: ODS ----------
 s = S[2]

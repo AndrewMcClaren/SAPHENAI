@@ -40,8 +40,8 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 - **El nombre tal como quedó en el formulario de inscripción.** La cartilla dice que si los nombres no coinciden con la inscripción es causal de descalificación. Revisa si te inscribiste como "Andres" o "Andrés" y usa exactamente eso.
 
 ### Slide 2 — Describe tu idea (con el enlace del video, obligatorio)
-- **Título de apoyo:** "El asistente del consultor SST por WhatsApp"
-- SAPHEN le escribe a cada trabajador por WhatsApp, recoge la evidencia (foto, documento, asistencia), la archiva con fecha y deja la carpeta de cada empresa lista para la inspección.
+- **Título de apoyo (igual al titular de la web desde el 26/10):** "Cumplimiento SST automatizado con IA"
+- SAPHEN hace por WhatsApp el seguimiento repetitivo del SG-SST: les pide la evidencia a los trabajadores, la archiva con fecha, avisa cada vencimiento y deja la carpeta de cada empresa lista para la inspección.
 - **Para quién:** el consultor SST independiente que atiende varias micropymes.
 - **Etapa:** idea en estructuración con prototipo funcional, sin ingresos.
 - **Enlace del video, abajo:** https://youtu.be/qIczj7hrNy8
@@ -70,12 +70,12 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 - **La petición, en una línea:** "Buscamos 3 consultores para el piloto y capital semilla para pasar a WhatsApp verificado e IA con protección de datos."
 - Correo de contacto.
 
-## Guion de 2 minutos (274 palabras, dentro de las 250-280 de la cartilla)
+## Guion de 2 minutos (280 palabras, el tope de las 250-280 de la cartilla)
 
 | Slide | Tiempo | Guion |
 |---|---|---|
 | 1 | 10 s | "Soy Andrés Parada, de SAPHEN AI. Una consultora SST me dijo: para el Ministerio, lo que no está documentado no existe." |
-| 2 | 15 s | "SAPHEN es el asistente por WhatsApp del consultor SST independiente: le escribe a cada trabajador, recoge la evidencia y la deja lista para la inspección. Hoy es un prototipo funcional." |
+| 2 | 15 s | "Para el consultor SST, SAPHEN automatiza el seguimiento repetitivo del SG-SST: pide la evidencia por WhatsApp, la archiva con fecha, avisa cada vencimiento y deja la carpeta lista. Hoy es un prototipo funcional." |
 | 3 | 15 s | "Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan el 80% del empleo, y sus trabajadores casi no se capacitan porque la empresa no los suelta. Con SAPHEN van a poder aprender desde el celular, sin parar la operación." |
 | 4 | 55 s | "En Colombia hay 1,7 millones de empresas y toda empresa con un trabajador debe tener SG-SST, pero cumplen en promedio solo el 42% de los estándares. Ese cumplimiento lo sostiene un consultor que persigue fotos y firmas por WhatsApp y correo, y las sube a mano a Drive. Entrevisté consultores. Uno con 20 años me dijo que no pagaría, porque ya redacta con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no redacta; consigue y prueba la evidencia. Revisé ocho competidores y ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir. Este es el prototipo: el trabajador manda la foto, SAPHEN la archiva con fecha y el consultor la ve en su panel." |
 | 5 | 20 s | "Le vendemos al consultor, no a la pyme. Hay más de 170.000 licencias SST; empezamos por técnicos y tecnólogos con varias micropymes. Llegamos por LinkedIn y referidos, configuramos nosotros sus primeras tres empresas y cobramos desde 35.000 pesos por empresa al mes." |
@@ -86,6 +86,8 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 - **Convicción:** usa datos propios (entrevistas, 8 competidores revisados) en lugar de frases genéricas.
 - **Coherencia con el video:** el video habla del posicionamiento anterior. La frase de la entrevista explica el cambio sin contradecirlo.
 - **La frase final** es la que el jurado debe recordar.
+
+**26/10:** la slide 2 y su guion se alinearon con el titular nuevo de la web (prompt 22). El PDF del repo todavía es el anterior: expórtalo de nuevo desde PowerPoint.
 
 **Lo que puede cambiar después de la mentoría de IA del jueves:** la frase de la propuesta de valor ("SAPHEN no redacta; consigue y prueba la evidencia"). Si Julián la mejora, cámbiala en la slide 4 y en el guion.
 
@@ -103,7 +105,7 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 | Pregunta | Respuesta |
 |---|---|
 | ¿Quién es tu cliente y por qué te elegiría? | El consultor SST independiente con varias micropymes. Porque le conseguimos la evidencia de cada trabajador sin que tenga que perseguirla, y le dejamos la carpeta lista para la inspección. |
-| ¿Qué te diferencia de lo que ya existe? | Revisamos ocho competidores: unos le venden a la empresa, otros cobran el WhatsApp aparte y ninguno junta varios clientes, WhatsApp y la carpeta imprimible. Y frente a ChatGPT o Gemini: ellos redactan, nosotros conseguimos la evidencia. |
+| ¿Qué te diferencia de lo que ya existe? | Revisamos ocho competidores: unos le venden a la empresa, otros cobran el WhatsApp aparte y ninguno junta varios clientes, WhatsApp y la carpeta imprimible. Y frente a ChatGPT o Gemini: ellos responden en general; SAPHEN conoce cada empresa del consultor (trabajadores, riesgo, vencimientos) y además consigue la evidencia. |
 | ¿Cómo ganas dinero? | Suscripción mensual del consultor por número de empresas, desde $35.000 por empresa. El piloto empieza con 3 empresas. |
 | ¿Qué harías con el capital semilla? | Pasar el WhatsApp del sandbox a un número verificado, usar IA de pago que proteja los datos de salud de los trabajadores y arrancar los primeros pilotos. |
 | ¿Qué sigue en los próximos tres meses? | Tres consultores usando SAPHEN cada semana con al menos una empresa real, y el primer pago antes de terminar noviembre. |
