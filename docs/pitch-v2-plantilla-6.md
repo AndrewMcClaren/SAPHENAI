@@ -75,12 +75,12 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 
 | Slide | Tiempo | Guion |
 |---|---|---|
-| 1 | 10 s | "Soy Andrés Parada, de SAPHEN AI. Una consultora SST me dijo: para el Ministerio, lo que no está documentado no existe." |
-| 2 | 18 s | "SAPHEN quiere automatizar el cumplimiento normativo de la micropyme, y empezamos por el SG-SST, obligatorio desde el primer trabajador. Le pedimos la evidencia a cada trabajador por WhatsApp, la archivamos con fecha y dejamos la carpeta lista. Hoy es un prototipo funcional." |
-| 3 | 16 s | "Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan cerca del 80% del empleo y casi nunca tienen un responsable SST de planta. Con SAPHEN, el trabajador entrega su evidencia desde el celular." |
-| 4 | 45 s | "Hay 1,7 millones de empresas y toda empresa con un trabajador debe tener SG-SST, pero en un estudio de la Santo Tomás cumplían en promedio solo el 42%. El consultor persigue fotos y firmas por WhatsApp y las sube a mano a Drive. Un consultor con 20 años me dijo que no pagaría, porque ya redacta con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no redacta; consigue y prueba la evidencia. Revisé ocho competidores y ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir. Este es el prototipo: el trabajador manda la foto y SAPHEN la archiva con fecha." |
-| 5 | 18 s | "Le vendemos al consultor, no a la pyme. Hay más de 170.000 licencias SST; empezamos por técnicos y tecnólogos con varias micropymes. Llegamos por LinkedIn y referidos, configuramos nosotros sus primeras tres empresas y cobraríamos desde 35.000 pesos por empresa al mes." |
-| 6 | 13 s | "Buscamos tres consultores para el piloto, el apoyo de la universidad para conectarnos con técnicos SST y el capital semilla para pasar a WhatsApp verificado. El consultor asesora; SAPHEN consigue la evidencia." |
+| 1 | 10 s | "Soy Andrés Parada, de SAPHEN AI. Una consultora de seguridad laboral me dijo: para el Ministerio, lo que no está documentado no existe." |
+| 2 | 18 s | "SAPHEN quiere que cumplir las normas laborales deje de ser papeleo. Empezamos por la seguridad laboral, obligatoria desde el primer empleado: pedimos las pruebas a cada trabajador por WhatsApp, las guardamos con fecha y dejamos la carpeta lista. Hoy es un prototipo funcional." |
+| 3 | 12 s | "Aportamos al objetivo 8 de la ONU: trabajo seguro. Las empresas pequeñas generan cerca del 80% del empleo y casi nunca tienen a alguien dedicado a la seguridad laboral." |
+| 4 | 46 s | "Toda empresa con un empleado debe tener un sistema de seguridad laboral, pero en un estudio de la Santo Tomás las empresas cumplían, en promedio, solo el 42% de los requisitos. El consultor persigue fotos y firmas por WhatsApp y las sube a mano. Uno con 20 años me dijo que no pagaría, porque ya escribe sus documentos con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no escribe documentos; consigue las pruebas con fecha. Revisé ocho competidores y ninguno junta varias empresas por consultor, WhatsApp y la carpeta lista para imprimir. Así funciona: el trabajador manda la foto y SAPHEN la guarda con fecha." |
+| 5 | 19 s | "Le vendemos al consultor, no a la empresa. Hay más de 170.000 licencias en seguridad laboral; empezamos por técnicos y tecnólogos con varias empresas pequeñas. Llegamos por LinkedIn y recomendaciones, configuramos sus primeras tres empresas y cobraríamos desde 35.000 pesos por empresa al mes." |
+| 6 | 15 s | "Buscamos tres consultores para el piloto, el apoyo de la universidad para conectarnos con técnicos en seguridad laboral y capital semilla para un número oficial de WhatsApp. El consultor asesora; SAPHEN consigue las pruebas." |
 
 **Por qué este guion suma en cada criterio:**
 - **Liderazgo:** cuenta una decisión tomada con evidencia ("me dijo que no pagaría… eso definió el producto"). Es justo lo que pide la cartilla: "cuenta una decisión difícil que tomaste y qué aprendiste".
@@ -132,3 +132,20 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 | ¿Ya validaron el problema? | Todavía no del todo. Las entrevistas confirmaron que la evidencia llega dispersa por WhatsApp, y que el consultor con experiencia ya redacta con IA general. Por eso nos enfocamos en conseguir la evidencia. El siguiente paso es un piloto con 3 consultores. |
 | ¿Por qué ahora? | Desde julio, el Decreto 720 de 2026 deja que un inspector del Ministerio ordene medidas preventivas inmediatas, como suspender una actividad o exigir medidas urgentes del SG-SST, sin esperar un proceso sancionatorio. El consultor necesita poder mostrar en el momento, con fecha, qué se está haciendo en el día a día. Eso es lo que SAPHEN deja listo. |
 | ¿Por qué no las grandes empresas? | Las grandes ya tienen coordinador y software. El que no tiene herramienta es el consultor que atiende micropymes. Las grandes nos interesan después, por el control de sus contratistas, que son micropymes. |
+
+## Lenguaje simple (26/10, en la noche)
+
+El guion y las slides se reescribieron sin tecnicismos, para que los entienda cualquier jurado. El guion sigue en **280 palabras**.
+
+| Antes | Ahora | Dónde |
+|---|---|---|
+| "SG-SST" sin explicar | "seguridad laboral" al hablar; "sistema de seguridad y salud en el trabajo (SG-SST)" una vez en las slides 2 y 4 | Todo el pitch |
+| "evidencia" | "pruebas" | Slides 2, 3 y 4, y el guion |
+| "estándares" | "requisitos" | Slide 4 y guion |
+| "WhatsApp verificado" | "un número oficial de WhatsApp" | Slide 6 y guion |
+| "ODS 8, meta 8.8" (al hablar) | "el objetivo 8 de la ONU: trabajo seguro" (en la slide sigue "ODS 8") | Slide 3 |
+| "micropymes", "mipymes" | "empresas pequeñas"; en la cifra del 80%, "micro, pequeñas y medianas empresas" | Slides 2, 3 y 5 |
+| "programa la obligación" | "programa la tarea" | Slide 4 |
+| "redacta" | "escribe documentos" | Slide 4 y guion |
+
+Para que cupiera, el guion ya no dice en voz alta "1,7 millones de empresas" (sigue escrito en la slide 4) ni la frase de la slide 3 sobre el celular, que repetía la slide 2. **Ensayar al menos dos veces con el texto nuevo.**
