@@ -121,7 +121,7 @@ vid = shape(s, 2)
 move(vid, 0.44, 6.85, 9.5, 0.45)
 tf = write(vid, [P(("Video de postulación: ", True, 14, NAVY), ("https://youtu.be/qIczj7hrNy8", False, 14, NAVY))])
 tf.paragraphs[0].runs[1].hyperlink.address = "https://youtu.be/qIczj7hrNy8"
-notes(s, "15 s · Para el consultor SST, SAPHEN automatiza el seguimiento repetitivo del SG-SST: pide la evidencia por WhatsApp, la archiva con fecha, avisa cada vencimiento y deja la carpeta lista. Hoy es un prototipo funcional.")
+notes(s, "18 s · SAPHEN quiere automatizar el cumplimiento normativo de la micropyme, y empezamos por el SG-SST, obligatorio desde el primer trabajador. Le pedimos la evidencia a cada trabajador por WhatsApp, la archivamos con fecha y dejamos la carpeta lista. Hoy es un prototipo funcional.")
 
 # ---------- Slide 3: ODS ----------
 s = S[2]
@@ -138,18 +138,18 @@ badge(s, 2.80, 4.575, 0.6, "1", NAVY, WHITE, "Icono 1")
 badge(s, 2.80, 5.425, 0.6, "2", NAVY, WHITE, "Icono 2")
 c1 = shape(s, 27)
 move(c1, 3.54, 4.50, 3.6, 0.75)
-write(c1, [P(("Capacitación en el celular, sin parar la operación", True, 14, NAVY))], anchor=MSO_ANCHOR.MIDDLE)
+write(c1, [P(("Evidencia desde el celular del trabajador, sin parar la operación", True, 14, NAVY))], anchor=MSO_ANCHOR.MIDDLE)
 c2 = shape(s, 28)
 move(c2, 3.54, 5.35, 3.6, 0.75)
 write(c2, [P(("Evidencia que protege a la empresa y al trabajador", True, 14, NAVY))], anchor=MSO_ANCHOR.MIDDLE)
 c3 = shape(s, 26)
 move(c3, 7.60, 4.35, 4.6, 1.9)
 write(c3, [
-    P(("80%", True, 54, MAGENTA)),
+    P(("~80%", True, 54, MAGENTA)),
     P(("del empleo del país está en las mipymes", True, 16, NAVY), space_after=4),
     P(("Acopi y Anif, citados por La República", False, 11, MUTED)),
 ])
-notes(s, "15 s · Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan el 80% del empleo, y sus trabajadores casi no se capacitan porque la empresa no los suelta. Con SAPHEN van a poder aprender desde el celular, sin parar la operación.")
+notes(s, "16 s · Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan cerca del 80% del empleo y casi nunca tienen un responsable SST de planta. Con SAPHEN, el trabajador entrega su evidencia desde el celular.")
 
 # ---------- Slide 4: problema, propuesta, prototipo ----------
 s = S[3]
@@ -157,15 +157,16 @@ remove(s, shape(s, 4))        # gráfica de ejemplo "Serie1"
 remove(s, shape(s, 5))        # "TEXTO COMPLEMENTARIO" de la gráfica
 move(shape(s, 7), 2.64, 1.55, 4.2, 0.77)
 items = [
-    (14, 2.40, "1. El problema. ", "1,7 millones de empresas deben tener SG-SST y cumplen en promedio solo el 42% de los estándares. El consultor persigue fotos y firmas a mano."),
-    (15, 3.80, "2. Propuesta de valor. ", "Un consultor ya redacta con IA, pero nadie le consigue la evidencia. SAPHEN la recoge por WhatsApp y la deja lista para la inspección."),
-    (19, 5.20, "3. Diferencial. ", "De 8 competidores revisados, ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir."),
+    (14, 2.35, "1. El problema. ", "En Colombia hay 1,7 millones de empresas registradas y toda empresa con un trabajador debe tener SG-SST; en un estudio de 28 empresas cumplían en promedio solo el 42% de los estándares. El consultor persigue fotos y firmas a mano."),
+    (15, 4.00, "2. Propuesta de valor. ", "Un consultor ya redacta con IA, pero nadie le consigue la evidencia. SAPHEN la recoge por WhatsApp y la deja lista para la inspección."),
+    (19, 5.30, "3. Diferencial. ", "De 8 competidores revisados, ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir."),
 ]
 for sid, y, label, text in items:
     sh = shape(s, sid)
     move(sh, 2.64, y, 4.25, 1.30)
     write(sh, [P((label, True, 13, NAVY), (text, False, 13, INK))])
 
+textbox(s, 2.64, 6.45, 4.6, 0.35, [P(("Fuentes: Confecámaras, 2024; García-Carreño y otros, U. Santo Tomás, 2020.", False, 9, MUTED))], "Fuentes problema")
 textbox(s, 7.30, 0.70, 5.3, 0.5, [P(("PROTOTIPO: ASÍ FUNCIONA", True, 18, NAVY))], "Titulo prototipo")
 steps = [
     "El consultor programa la obligación: capacitación, examen o inspección",
@@ -190,8 +191,8 @@ for i, txt in enumerate(steps):
     write(circ, [P((str(i + 1), True, 18, WHITE), align=PP_ALIGN.CENTER)], anchor=MSO_ANCHOR.MIDDLE)
     circ.text_frame.margin_left = circ.text_frame.margin_right = 0
     textbox(s, 8.30, y, 4.15, step_h, [P((txt, False, 14, INK))], f"Texto paso {i+1}", anchor=MSO_ANCHOR.MIDDLE)
-textbox(s, 7.30, 6.45, 5.3, 0.4, [P(("Prototipo funcional en saphen-ai.lovable.app · 318 pruebas automatizadas", False, 11, MUTED))], "Pie prototipo")
-notes(s, "55 s · En Colombia hay 1,7 millones de empresas y toda empresa con un trabajador debe tener SG-SST, pero cumplen en promedio solo el 42% de los estándares. Ese cumplimiento lo sostiene un consultor que persigue fotos y firmas por WhatsApp y correo, y las sube a mano a Drive. Entrevisté consultores. Uno con 20 años me dijo que no pagaría, porque ya redacta con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no redacta; consigue y prueba la evidencia. Revisé ocho competidores y ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir. Este es el prototipo: el trabajador manda la foto, SAPHEN la archiva con fecha y el consultor la ve en su panel.")
+textbox(s, 7.30, 6.45, 5.3, 0.4, [P(("Prototipo funcional en saphen-ai.lovable.app", False, 11, MUTED))], "Pie prototipo")
+notes(s, "45 s · Hay 1,7 millones de empresas y toda empresa con un trabajador debe tener SG-SST, pero en un estudio de la Santo Tomás cumplían en promedio solo el 42%. El consultor persigue fotos y firmas por WhatsApp y las sube a mano a Drive. Un consultor con 20 años me dijo que no pagaría, porque ya redacta con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no redacta; consigue y prueba la evidencia. Revisé ocho competidores y ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir. Este es el prototipo: el trabajador manda la foto y SAPHEN la archiva con fecha.")
 
 # ---------- Slide 5: mercado ----------
 s = S[4]
@@ -226,15 +227,15 @@ for i, (num, lab) in enumerate(stats):
         P((num, True, 40, WHITE)),
         P((lab, False, 13, LIGHT)),
     ], f"Cifra {i+1}")
-notes(s, "20 s · Le vendemos al consultor, no a la pyme. Hay más de 170.000 licencias SST; empezamos por técnicos y tecnólogos con varias micropymes. Llegamos por LinkedIn y referidos, configuramos nosotros sus primeras tres empresas y cobramos desde 35.000 pesos por empresa al mes.")
+notes(s, "18 s · Le vendemos al consultor, no a la pyme. Hay más de 170.000 licencias SST; empezamos por técnicos y tecnólogos con varias micropymes. Llegamos por LinkedIn y referidos, configuramos nosotros sus primeras tres empresas y cobraríamos desde 35.000 pesos por empresa al mes.")
 
 # ---------- Slide 6: gracias ----------
 s = S[5]
 textbox(s, 3.09, 5.05, 4.2, 1.7, [
-    P(("Buscamos 3 consultores SST para el piloto y capital semilla para pasar a WhatsApp verificado e IA con protección de datos.", False, 15, WHITE), space_after=6),
+    P(("Buscamos 3 consultores SST para el piloto, el apoyo de la universidad para conectarnos con técnicos SST y capital semilla para pasar a WhatsApp verificado.", False, 15, WHITE), space_after=6),
     P(("saphen-ai.lovable.app", True, 14, WHITE)),
 ], "Peticion")
-notes(s, "5 s · Buscamos tres consultores para el piloto y el capital semilla para pasar a WhatsApp verificado. El consultor asesora; SAPHEN consigue la evidencia.")
+notes(s, "13 s · Buscamos tres consultores para el piloto, el apoyo de la universidad para conectarnos con técnicos SST y el capital semilla para pasar a WhatsApp verificado. El consultor asesora; SAPHEN consigue la evidencia.")
 
 prs.save(OUT)
 print("saved", OUT)

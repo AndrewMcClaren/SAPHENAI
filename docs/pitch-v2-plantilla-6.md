@@ -50,8 +50,8 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 ### Slide 3 — Alineación con los ODS
 - **ODS 8, meta 8.8:** proteger los derechos laborales y promover entornos de trabajo seguros.
 - Los tres textos complementarios de la plantilla:
-  1. "Las mipymes generan el 80% del empleo" (Acopi y Anif, citados por La República).
-  2. "Capacitación en el celular, sin parar la operación."
+  1. "Cerca del 80% del empleo está en las mipymes" (Acopi y Anif, citados por La República). Es empleo total; del empleo formal es cerca del 53%.
+  2. "Evidencia desde el celular del trabajador, sin parar la operación." (La capacitación por WhatsApp no existe todavía.)
   3. "Evidencia que protege a la empresa y al trabajador ante una inspección."
 
 ### Slide 4 — Describe: problema, propuesta de valor y prototipo
@@ -68,7 +68,7 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 - **Las 3 fotos de ejemplo de la plantilla** se cambian por imágenes propias (capturas del prototipo o del flujo). No uses imágenes con marcas ajenas.
 
 ### Slide 6 — Gracias
-- **La petición, en una línea:** "Buscamos 3 consultores para el piloto y capital semilla para pasar a WhatsApp verificado e IA con protección de datos."
+- **La petición, en una línea:** "Buscamos 3 consultores SST para el piloto, el apoyo de la universidad para conectarnos con técnicos SST y capital semilla para pasar a WhatsApp verificado."
 - Correo de contacto.
 
 ## Guion de 2 minutos (280 palabras, el tope de las 250-280 de la cartilla)
@@ -76,11 +76,11 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 | Slide | Tiempo | Guion |
 |---|---|---|
 | 1 | 10 s | "Soy Andrés Parada, de SAPHEN AI. Una consultora SST me dijo: para el Ministerio, lo que no está documentado no existe." |
-| 2 | 15 s | "Para el consultor SST, SAPHEN automatiza el seguimiento repetitivo del SG-SST: pide la evidencia por WhatsApp, la archiva con fecha, avisa cada vencimiento y deja la carpeta lista. Hoy es un prototipo funcional." |
-| 3 | 15 s | "Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan el 80% del empleo, y sus trabajadores casi no se capacitan porque la empresa no los suelta. Con SAPHEN van a poder aprender desde el celular, sin parar la operación." |
-| 4 | 55 s | "En Colombia hay 1,7 millones de empresas y toda empresa con un trabajador debe tener SG-SST, pero cumplen en promedio solo el 42% de los estándares. Ese cumplimiento lo sostiene un consultor que persigue fotos y firmas por WhatsApp y correo, y las sube a mano a Drive. Entrevisté consultores. Uno con 20 años me dijo que no pagaría, porque ya redacta con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no redacta; consigue y prueba la evidencia. Revisé ocho competidores y ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir. Este es el prototipo: el trabajador manda la foto, SAPHEN la archiva con fecha y el consultor la ve en su panel." |
-| 5 | 20 s | "Le vendemos al consultor, no a la pyme. Hay más de 170.000 licencias SST; empezamos por técnicos y tecnólogos con varias micropymes. Llegamos por LinkedIn y referidos, configuramos nosotros sus primeras tres empresas y cobramos desde 35.000 pesos por empresa al mes." |
-| 6 | 5 s | "Buscamos tres consultores para el piloto y el capital semilla para pasar a WhatsApp verificado. El consultor asesora; SAPHEN consigue la evidencia." |
+| 2 | 18 s | "SAPHEN quiere automatizar el cumplimiento normativo de la micropyme, y empezamos por el SG-SST, obligatorio desde el primer trabajador. Le pedimos la evidencia a cada trabajador por WhatsApp, la archivamos con fecha y dejamos la carpeta lista. Hoy es un prototipo funcional." |
+| 3 | 16 s | "Aportamos al ODS 8, meta 8.8: entornos de trabajo seguros. Las mipymes generan cerca del 80% del empleo y casi nunca tienen un responsable SST de planta. Con SAPHEN, el trabajador entrega su evidencia desde el celular." |
+| 4 | 45 s | "Hay 1,7 millones de empresas y toda empresa con un trabajador debe tener SG-SST, pero en un estudio de la Santo Tomás cumplían en promedio solo el 42%. El consultor persigue fotos y firmas por WhatsApp y las sube a mano a Drive. Un consultor con 20 años me dijo que no pagaría, porque ya redacta con inteligencia artificial. Tenía razón, y eso definió el producto: SAPHEN no redacta; consigue y prueba la evidencia. Revisé ocho competidores y ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir. Este es el prototipo: el trabajador manda la foto y SAPHEN la archiva con fecha." |
+| 5 | 18 s | "Le vendemos al consultor, no a la pyme. Hay más de 170.000 licencias SST; empezamos por técnicos y tecnólogos con varias micropymes. Llegamos por LinkedIn y referidos, configuramos nosotros sus primeras tres empresas y cobraríamos desde 35.000 pesos por empresa al mes." |
+| 6 | 13 s | "Buscamos tres consultores para el piloto, el apoyo de la universidad para conectarnos con técnicos SST y el capital semilla para pasar a WhatsApp verificado. El consultor asesora; SAPHEN consigue la evidencia." |
 
 **Por qué este guion suma en cada criterio:**
 - **Liderazgo:** cuenta una decisión tomada con evidencia ("me dijo que no pagaría… eso definió el producto"). Es justo lo que pide la cartilla: "cuenta una decisión difícil que tomaste y qué aprendiste".
@@ -107,7 +107,27 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 |---|---|
 | ¿Quién es tu cliente y por qué te elegiría? | El consultor SST independiente con varias micropymes. Porque le conseguimos la evidencia de cada trabajador sin que tenga que perseguirla, y le dejamos la carpeta lista para la inspección. |
 | ¿Qué te diferencia de lo que ya existe? | Revisamos ocho competidores: unos le venden a la empresa, otros cobran el WhatsApp aparte y ninguno junta varios clientes, WhatsApp y la carpeta imprimible. Y frente a ChatGPT o Gemini: ellos responden en general; SAPHEN conoce cada empresa del consultor (trabajadores, riesgo, vencimientos) y además consigue la evidencia. |
-| ¿Cómo ganas dinero? | Suscripción mensual del consultor por número de empresas, desde $35.000 por empresa. El piloto empieza con 3 empresas. |
+| ¿Cómo ganas dinero? | Suscripción mensual del consultor por número de empresas; el precio que vamos a probar es desde $35.000 por empresa. El piloto empieza con 3 empresas. |
 | ¿Qué harías con el capital semilla? | Pasar el WhatsApp del sandbox a un número verificado, usar IA de pago que proteja los datos de salud de los trabajadores y arrancar los primeros pilotos. |
 | ¿Qué sigue en los próximos tres meses? | Tres consultores usando SAPHEN cada semana con al menos una empresa real, y el primer pago antes de terminar noviembre. |
-| ¿Cómo mides tu impacto y tu ODS? | Trabajadores capacitados y evidencias recogidas por mes en las micropymes de los consultores del piloto. |
+| ¿Cómo mides tu impacto y tu ODS? | Evidencias recogidas y obligaciones al día por mes en las micropymes de los consultores del piloto. |
+
+## Cambios del 26/10 (revisión del verificador de cifras)
+
+- **Slide 4:** "1,7 millones de empresas **registradas**", y el 42% atribuido a un estudio de 28 empresas, con las fuentes al pie. Se quitó "318 pruebas automatizadas".
+- **Slide 3:** "Evidencia desde el celular del trabajador" en lugar de la capacitación, que no existe. "~80%" en lugar de "80%".
+- **Slide 2 (notas):** la visión de cumplimiento normativo y por qué empezamos por SST. Ya no dice "avisa cada vencimiento".
+- **Slide 5 (notas):** "cobraríamos", porque todavía no hay ingresos.
+- **Slide 6:** el cierre le pide a la universidad contactos con técnicos SST.
+- El guion sigue en **280 palabras**.
+
+### Preguntas que pueden tumbar algo (del verificador)
+
+| Pregunta | Respuesta (menos de 20 segundos) |
+|---|---|
+| ¿El 42% es de todas las empresas? | No. Es un estudio académico de la Santo Tomás con 28 empresas. No hay una cifra oficial nacional; por eso citamos ese. |
+| ¿Ya capacita por WhatsApp? | No. Hoy recoge y archiva la evidencia. La capacitación es lo siguiente, y la vamos a construir con los pilotos. |
+| ¿Cuántos consultores entrevistaste? | Dos a fondo. Uno con 20 años me dijo que no pagaría, y eso nos llevó a enfocarnos en técnicos y tecnólogos con muchas micropymes. |
+| ¿Quién paga $35.000 si Gemini cuesta $20.000 al mes? | Gemini redacta, pero no le escribe al trabajador ni le guarda la prueba con fecha. Y CumpleSST cobra $790.000 al mes por 5 empresas. |
+| ¿Ya validaron el problema? | Todavía no del todo. Las entrevistas confirmaron que la evidencia llega dispersa por WhatsApp, y que el consultor con experiencia ya redacta con IA general. Por eso nos enfocamos en conseguir la evidencia. El siguiente paso es un piloto con 3 consultores. |
+| ¿Por qué no las grandes empresas? | Las grandes ya tienen coordinador y software. El que no tiene herramienta es el consultor que atiende micropymes. Las grandes nos interesan después, por el control de sus contratistas, que son micropymes. |
