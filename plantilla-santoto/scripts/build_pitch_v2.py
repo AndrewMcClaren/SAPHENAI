@@ -195,7 +195,7 @@ for i, txt in enumerate(steps):
     circ.text_frame.margin_left = circ.text_frame.margin_right = 0
     textbox(s, 8.30, y, 4.15, step_h, [P((txt, False, 14, INK))], f"Texto paso {i+1}", anchor=MSO_ANCHOR.MIDDLE)
 textbox(s, 7.30, 6.45, 5.3, 0.4, [P(("Prototipo funcional en saphen-ai.lovable.app", False, 11, MUTED))], "Pie prototipo")
-notes(s, "40 s · Solo una de cada tres microempresas sigue viva a los cinco años, y estar formalizada es uno de los factores que la sostienen. Pero el dueño de un negocio de cinco personas no tiene quién lo ayude a cumplir. Lo hace un consultor, a mano: persigue fotos y firmas por WhatsApp. Uno con veinte años me dijo que no pagaría por otra herramienta que escriba documentos. Tenía razón. Por eso SAPHEN hace lo que nadie hace: conseguir las pruebas. El trabajador manda la foto, SAPHEN la guarda con fecha y el consultor tiene la carpeta lista.")
+notes(s, "40 s · Solo una de cada tres microempresas sigue viva a los cinco años, y estar formalizada es uno de los factores que la sostienen. Pero el dueño de un negocio de cinco personas no tiene quién lo ayude a cumplir. Lo hace un consultor, a mano: persigue fotos y firmas por WhatsApp. Uno con veinte años me dijo que no pagaría por otra herramienta que redacte. Tenía razón. Por eso SAPHEN hace lo que nadie hace: conseguir las pruebas. El trabajador manda la foto, SAPHEN la guarda con fecha y el consultor tiene la carpeta lista.")
 
 # ---------- Slide 5: mercado ----------
 s = S[4]
@@ -222,7 +222,7 @@ for sid, label, text in [
 stats = [
     ("+170.000", "licencias en seguridad laboral expedidas en Colombia (MinSalud, 2013-2022)"),
     ("82,8 %", "de los negocios de Bogotá tienen de 1 a 5 personas (DANE, CENU 2024)"),
-    ("8", "competidores revisados: ninguno junta varios clientes, WhatsApp y carpeta imprimible"),
+    ("$35.000", "por empresa al mes. La competencia directa (CumpleSST) cobra cerca de $158.000"),
 ]
 for i, (num, lab) in enumerate(stats):
     y = 1.00 + i * 1.95
@@ -230,7 +230,7 @@ for i, (num, lab) in enumerate(stats):
         P((num, True, 40, WHITE)),
         P((lab, False, 13, LIGHT)),
     ], f"Cifra {i+1}")
-notes(s, "18 s · Llegamos por dos caminos. Primero, el consultor de seguridad laboral: con una sola venta llegamos a todas las empresas que atiende, y hay más de 170.000 licencias. Segundo, el emprendedor que acaba de crear su empresa, para que nazca en regla.")
+notes(s, "18 s · Llegamos por dos caminos. Primero, el consultor: con una venta llegamos a todas sus empresas, a 35.000 pesos al mes cada una; la competencia directa cobra cuatro veces más. Segundo, el emprendedor que acaba de crear su empresa, para que nazca en regla.")
 
 # ---------- Slide 6: gracias ----------
 s = S[5]
@@ -248,7 +248,7 @@ g = shape(s, 6)
 move(g, 1.00, 5.75, 3.0, 0.6)
 g.text_frame.paragraphs[0].runs[0].font.size = Pt(26)
 textbox(s, 1.00, 6.35, 5.0, 0.4, [P(("saphen-ai.lovable.app", True, 14, WHITE))], "Enlace")
-notes(s, "12 s · Buscamos tres consultores para el piloto y capital semilla. Queremos que más empresas pequeñas lleguen al año cinco y que cada trabajador vuelva sano a su casa.")
+notes(s, "12 s · Buscamos tres consultores para el piloto y capital semilla. Queremos que más empresas pequeñas lleguen al año cinco y que cada trabajador vuelva sano a casa.")
 
 prs.save(OUT)
 print("saved", OUT)

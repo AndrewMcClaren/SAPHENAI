@@ -1,0 +1,88 @@
+# Preparación del pitch — martes 27 de octubre de 2026
+
+**Pedido del coordinador (26/10):** usar bien el tiempo, preparar las preguntas, tener claras las cifras y los competidores, ser concreto, y saber el costo del producto, cuánto cuesta desarrollarlo y qué hace SAPHEN que la competencia no hace.
+**Guion completo:** notas del orador del `.pptx` y `docs/pitch-v2-plantilla-6.md` (280 palabras). **Fuentes de las cifras:** `docs/datos-cenu-y-supervivencia.md`, `docs/ax1-y-competencia-sst.md`, `docs/inversion-stack-piloto.md`.
+
+## 1. El reloj (2:00 en total)
+
+| Slide | Termina en | Idea que no puede faltar |
+|---|---|---|
+| 1 | 0:13 | Datatón del DANE: 195.755 negocios de Bogotá |
+| 2 | 0:28 | Cumplir las normas sin papeleo; empezamos por seguridad laboral |
+| 3 | 0:48 | 534.444 accidentes en 2025; 85 de cada 100 trabajadores de micro son informales |
+| 4 | 1:28 | 1 de cada 3 microempresas llega al año 5; "no pagaría" → conseguimos las pruebas |
+| 5 | 1:46 | Dos caminos; $35.000 por empresa vs. $158.000 de la competencia |
+| 6 | 1:58 | "Que cada trabajador vuelva sano a casa" |
+
+**Si vas tarde al llegar a la slide 4 (más de 0:55):** salta "Lo hace un consultor, a mano…" y ve directo a "Uno con veinte años me dijo…". **Nunca recortes la slide 6.**
+
+## 2. Las cifras que debes saber de memoria
+
+| Cifra | Fuente |
+|---|---|
+| **33,4 %** de las microempresas sigue viva a los 5 años (empresas creadas en 2017) | Confecámaras, con datos del RUES |
+| **195.755** negocios en Bogotá; **82,8 %** tiene de 1 a 5 personas | DANE, Censo Económico (CENU) 2024 |
+| **47 %** de los negocios de Bogotá son comercio al por menor | DANE, CENU |
+| **49 %** de los negocios del país tiene RUT | DANE, CENU, tercera entrega (mayo de 2026) |
+| **534.444** accidentes de trabajo y **438** muertes en 2025 | Consejo Colombiano de Seguridad, con datos de Fasecolda |
+| **85,1 %** de los trabajadores de microempresas son informales | DANE, GEIH |
+| **+170.000** licencias en seguridad laboral expedidas | MinSalud 2013-2022 |
+| **~300.000** unidades productivas nuevas al año (296.896 en 2017) | Confecámaras |
+
+## 3. Mercado: TAM, SAM y SOM
+
+Precio supuesto: $35.000 por empresa al mes = **$420.000 al año**.
+
+| | Cálculo | Valor al año |
+|---|---|---|
+| **TAM** (todo el país) | Más de 2 millones de negocios (CENU) × $420.000 | **~$840.000 millones** |
+| **SAM** (por el canal del consultor) | ~10.000 consultores (estimación propia) × 7 empresas (dato de una entrevista) × $420.000 | **~$29.400 millones** |
+| **SOM** (meta a 2 años, Bogotá) | 50 consultores × 7 empresas × $420.000 | **~$147 millones** |
+
+Si preguntan: "Los 10.000 consultores son una estimación propia, y las 7 empresas salen de una entrevista. El piloto las valida."
+
+## 4. Competencia: precios y diferencia
+
+| Competidor | Qué hace | Precio | Lo que no hace |
+|---|---|---|---|
+| **CumpleSST** (directo) | Software para consultores con varias empresas: repositorio, alertas, IA | $790.000/mes hasta 5 empresas (**~$158.000 por empresa**) | No usa WhatsApp; el consultor sigue persiguiendo las pruebas |
+| **SST Master Pro** (Progresst) | Evaluaciones y certificados con IA para asesores | $49.900/mes | Solo capacitaciones por enlace; no recoge pruebas ni arma la carpeta |
+| **Gemini o ChatGPT** | Redactan documentos | ~$20.000/mes | No le escriben al trabajador, no guardan pruebas con fecha |
+| **WhatsApp + Drive + Excel** | Lo que hace hoy el consultor | Gratis | Todo a mano |
+| **SAPHEN** | Pide la prueba por WhatsApp, la guarda con fecha y arma la carpeta de cada empresa | **$35.000 por empresa al mes** | — |
+
+**La frase:** "Los demás le ayudan al consultor a escribir. SAPHEN consigue las pruebas: le escribe al trabajador por WhatsApp, guarda la foto con fecha y deja la carpeta lista. Y cuesta la cuarta parte que la competencia directa."
+
+## 5. Costos
+
+| Pregunta | Respuesta concreta |
+|---|---|
+| **¿Cuánto costó desarrollarlo?** | "Casi nada en dinero: lo construí yo con herramientas de IA, en planes gratis y un mes de Lovable Pro (unos US$25). El costo real es mi tiempo." |
+| **¿Cuánto cuesta el piloto?** | "Unos $455.000 por 3 meses con 3 consultores: IA de pago que protege los datos, WhatsApp oficial y la plataforma. El mínimo es $208.000." |
+| **¿Cuánto les cuesta operar cada empresa?** | "Unos $3.300 al mes en WhatsApp e IA (estimación con 10 trabajadores y 15 mensajes por trabajador). Cobramos $35.000, así que el margen es alto." |
+| **¿Para qué el capital semilla?** | "Número oficial de WhatsApp, IA de pago que no use los datos de salud para entrenar, y los primeros 3 pilotos." |
+| **¿Cuánto cuesta el producto?** | "Desde $35.000 por empresa al mes, pagado por el consultor. El precio lo validamos en el piloto." |
+
+## 6. Preguntas probables (responder en menos de 20 segundos)
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Quién es el cliente? | El consultor de seguridad laboral que atiende varias empresas pequeñas. Después, el emprendedor que acaba de crear su empresa. |
+| ¿Por qué el consultor y no la empresa? | Con una venta llego a todas las empresas que atiende, y él ya sabe la norma. A la micropyme sola es más caro llegar. |
+| ¿Cómo evita que una empresa cierre? | No prometemos eso. Le quitamos una carga que pesa en sobrevivir: mantenerse en regla. Empezamos por la seguridad laboral. |
+| ¿Qué validaste? | Hablé con consultores por LinkedIn: 4 de 4 respondieron y entrevisté a 2 a fondo. Uno de 20 años me dijo que no pagaría por algo que solo redacte, y por eso SAPHEN se enfocó en conseguir las pruebas. Todavía nadie paga. |
+| ¿Qué tienes hoy? | Un prototipo funcional: el trabajador manda la foto por WhatsApp, queda guardada con fecha y el consultor la ve en su panel. |
+| ¿Qué le ofreces hoy al emprendedor? | Es el siguiente paso. La app ya tiene un copiloto legal y contable por WhatsApp; esa es la base. |
+| ¿Y si CumpleSST agrega WhatsApp? | Nosotros nacimos en WhatsApp y cobramos la cuarta parte. Y lo que acumulamos (quién cumple, qué se retrasa) es difícil de copiar. |
+| ¿Cómo proteges los datos de los trabajadores? | Autorización de cada trabajador antes del primer mensaje (Ley 1581) e IA de pago que no usa los datos para entrenar. Eso es parte del capital semilla. |
+| ¿Qué sigue en 3 meses? | 3 consultores usando SAPHEN cada semana con al menos una empresa real, y el primer pago antes de terminar enero. |
+| ¿Cómo mides el impacto? | Trabajadores con sus pruebas al día, minutos que el consultor deja de perseguir fotos, y empresas que siguen activas. |
+| ¿Qué sector es el más grande? | Comercio al por menor: 47 % de los negocios de Bogotá. El al por mayor es más pequeño, pero el que más factura. |
+| ¿Qué es la datatón? | El sábado, en la datatón del Censo Económico del DANE, analizamos con la API oficial los 195.755 negocios de Bogotá. |
+
+## 7. Reglas para responder
+
+1. **Primero el dato, después la explicación.** "Treinta y cinco mil pesos por empresa. Es la cuarta parte de CumpleSST."
+2. **Si no sabes, dilo:** "No lo tengo medido todavía; es lo que vamos a medir en el piloto."
+3. **No inventes cifras.** Usa solo las de esta hoja.
+4. **Ten a mano** la prueba del primer lugar en la datatón.
