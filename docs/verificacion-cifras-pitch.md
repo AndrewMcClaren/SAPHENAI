@@ -72,3 +72,9 @@
 
 - Nombre en la portada: dice "Andres", sin tilde. Si tu nombre lleva tilde, corrígelo.
 - El video de 2 minutos en YouTube, enlazado en la slide 2, se grabó con el posicionamiento anterior ("4 agentes"). No se puede cambiar el que ya está inscrito, pero en el pitch en vivo manda el discurso nuevo.
+
+## Norma nueva verificada (26/10/2026)
+
+| Dato | Estado | Fuente | Cómo usarlo |
+|---|---|---|---|
+| Decreto 720 de 2026: los inspectores del Ministerio del Trabajo pueden ordenar 13 medidas preventivas inmediatas (entre ellas, suspender actividades y exigir medidas urgentes del SG-SST), que no son sanción y rigen desde la notificación | Verificado | Decreto 720 del 7 de julio de 2026, Diario Oficial 53547 del 8 de julio; agrega los artículos 2.2.3.4.1 a 2.2.3.4.6 al Decreto 1072 de 2015 ([compilación de la Alcaldía de Bogotá](https://www.alcaldiabogota.gov.co/sisjur//normas/Norma1.jsp?i=193639)) | Respuesta a "¿por qué ahora?". **No decir** que SAPHEN evita las medidas: el decreto actúa sobre riesgos reales, no sobre papeles. La frase "ya no basta el checklist documental" es de comentaristas en LinkedIn, no del decreto |
