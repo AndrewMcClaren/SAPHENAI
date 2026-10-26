@@ -149,3 +149,9 @@ El guion y las slides se reescribieron sin tecnicismos, para que los entienda cu
 | "redacta" | "escribe documentos" | Slide 4 y guion |
 
 Para que cupiera, el guion ya no dice en voz alta "1,7 millones de empresas" (sigue escrito en la slide 4) ni la frase de la slide 3 sobre el celular, que repetía la slide 2. **Ensayar al menos dos veces con el texto nuevo.**
+
+## Ajustes de diseño (26/10, en la noche)
+
+- **Slide 2:** el título genérico de la plantilla ("Describe tu idea o emprendimiento") se cambió por "QUÉ ES SAPHEN AI", con el mismo estilo. Ya no se sale de la slide.
+- **Slide 4:** la columna izquierda pasó de unas 110 palabras a 3 frases cortas en letra de 16 puntos. La fuente al pie quedó solo para el 42%.
+- **Slide 6:** la petición pasó arriba y en grande ("Buscamos", con 3 puntos en letra de 20 puntos); "GRACIAS" quedó abajo, más pequeño.

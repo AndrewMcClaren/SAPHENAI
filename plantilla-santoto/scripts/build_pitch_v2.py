@@ -108,6 +108,9 @@ notes(s, "10 s · Soy Andrés Parada, de SAPHEN AI. Una consultora de seguridad 
 
 # ---------- Slide 2: describe tu idea ----------
 s = S[1]
+_t = shape(s, 4).text_frame.paragraphs[0].runs  # título de la plantilla (letra inicial + resto)
+_t[0].text = "Q"
+_t[1].text = "UÉ ES SAPHEN AI"
 write(shape(s, 5), [P(("(ETAPA DE IDEACIÓN)", True, 18, NAVY))])
 body = shape(s, 6)
 move(body, 2.37, 2.15, 8.4, 3.9)
@@ -157,16 +160,16 @@ remove(s, shape(s, 4))        # gráfica de ejemplo "Serie1"
 remove(s, shape(s, 5))        # "TEXTO COMPLEMENTARIO" de la gráfica
 move(shape(s, 7), 2.64, 1.55, 4.2, 0.77)
 items = [
-    (14, 2.35, "1. El problema. ", "En Colombia hay 1,7 millones de empresas registradas y toda empresa con un trabajador debe tener un sistema de seguridad y salud en el trabajo (SG-SST); en un estudio de 28 empresas cumplían en promedio solo el 42% de los requisitos. El consultor persigue fotos y firmas a mano."),
-    (15, 4.15, "2. Propuesta de valor. ", "Un consultor ya escribe documentos con IA, pero nadie le consigue las pruebas. SAPHEN las pide por WhatsApp y las deja listas para la inspección."),
-    (19, 5.42, "3. Diferencial. ", "De 8 competidores revisados, ninguno junta varios clientes por consultor, WhatsApp y la carpeta lista para imprimir."),
+    (14, 2.45, "El problema. ", "Toda empresa con un empleado debe tener un sistema de seguridad laboral (SG-SST). En un estudio de 28 empresas, cumplían solo el 42%."),
+    (15, 3.95, "Propuesta de valor. ", "La IA ya escribe documentos; nadie consigue las pruebas. SAPHEN las pide por WhatsApp."),
+    (19, 5.15, "Diferencial. ", "Ninguno de 8 competidores junta varias empresas, WhatsApp y carpeta para imprimir."),
 ]
 for sid, y, label, text in items:
     sh = shape(s, sid)
-    move(sh, 2.64, y, 4.25, 1.30)
-    write(sh, [P((label, True, 13, NAVY), (text, False, 13, INK))])
+    move(sh, 2.64, y, 4.25, 1.15)
+    write(sh, [P((label, True, 16, NAVY), (text, False, 16, INK))])
 
-textbox(s, 2.64, 6.45, 4.6, 0.35, [P(("Fuentes: Confecámaras, 2024; García-Carreño y otros, U. Santo Tomás, 2020.", False, 9, MUTED))], "Fuentes problema")
+textbox(s, 2.64, 6.45, 4.6, 0.35, [P(("Fuente del 42%: García-Carreño y otros, U. Santo Tomás, 2020.", False, 10, MUTED))], "Fuentes problema")
 textbox(s, 7.30, 0.70, 5.3, 0.5, [P(("PROTOTIPO: ASÍ FUNCIONA", True, 18, NAVY))], "Titulo prototipo")
 steps = [
     "El consultor programa la tarea: capacitación, examen o inspección",
@@ -231,10 +234,20 @@ notes(s, "19 s · Le vendemos al consultor, no a la empresa. Hay más de 170.000
 
 # ---------- Slide 6: gracias ----------
 s = S[5]
-textbox(s, 3.09, 5.05, 4.2, 1.7, [
-    P(("Buscamos 3 consultores para el piloto, el apoyo de la universidad para conectarnos con técnicos en seguridad laboral y capital semilla para un número oficial de WhatsApp.", False, 15, WHITE), space_after=6),
-    P(("saphen-ai.lovable.app", True, 14, WHITE)),
-], "Peticion")
+move(shape(s, 3), 1.00, 0.80, 1.37, 1.10)          # logo de la universidad
+textbox(s, 1.00, 2.15, 5.6, 0.7, [P(("Buscamos", True, 32, WHITE))], "Titulo peticion")
+asks = [
+    (2.95, 0.55, "3 consultores para el piloto"),
+    (3.65, 0.90, "Contactos con técnicos en seguridad laboral, con apoyo de la universidad"),
+    (4.70, 0.90, "Capital semilla para un número oficial de WhatsApp"),
+]
+for n_, (y, h, txt) in enumerate(asks, start=1):
+    badge(s, 1.00, y + 0.03, 0.44, str(n_), WHITE, NAVY, f"Peticion {n_}")
+    textbox(s, 1.62, y, 4.9, h, [P((txt, False, 20, WHITE))], f"Texto peticion {n_}")
+g = shape(s, 6)
+move(g, 1.00, 5.75, 3.0, 0.6)
+g.text_frame.paragraphs[0].runs[0].font.size = Pt(26)
+textbox(s, 1.00, 6.35, 5.0, 0.4, [P(("saphen-ai.lovable.app", True, 14, WHITE))], "Enlace")
 notes(s, "15 s · Buscamos tres consultores para el piloto, el apoyo de la universidad para conectarnos con técnicos en seguridad laboral y capital semilla para un número oficial de WhatsApp. El consultor asesora; SAPHEN consigue las pruebas.")
 
 prs.save(OUT)
