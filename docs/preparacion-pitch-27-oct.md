@@ -131,3 +131,13 @@ Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empre
 | Multa de hasta $8,7 millones | Decreto 472 de 2015, hoy en el Decreto 1072: hasta 5 salarios mínimos para una microempresa | "Es el tope para una microempresa por incumplir las normas de seguridad laboral. Si hay un accidente mortal, sube a unos $42 millones." |
 | Cuesta la cuarta parte | $35.000 frente a ~$158.000 por empresa de CumpleSST | "CumpleSST cobra $790.000 al mes por 5 empresas." |
 | "SAPHEN la guarda con fecha y la revisa" | La IA lee la foto o el documento al recibirlo | "Revisa que llegó el documento y lo clasifica; el responsable sigue siendo la persona." |
+
+## 12. Slide 4 final: "cómo crece SAPHEN"
+
+La slide 4 dejó las multas y los 4 pasos (el demo y la slide 2 ya muestran cómo funciona) y ahora muestra el crecimiento: hoy seguridad laboral (prototipo funcional) → próximo contratos, nómina e impuestos → visión, el asistente legal de toda empresa.
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué de eso funciona hoy? | La seguridad laboral: avisos, pruebas por WhatsApp y carpeta. La app ya tiene un copiloto legal y contable que es la base del siguiente paso, pero todavía no lo ofrecemos. |
+| ¿Por qué empezar por seguridad laboral? | Es obligatoria desde el primer empleado y necesita pruebas cada mes; es donde más papeleo hay. |
+| ¿No es mucho abarcar? | Por eso vamos por etapas: no pasamos a la siguiente hasta que la primera tenga empresas pagando. |
