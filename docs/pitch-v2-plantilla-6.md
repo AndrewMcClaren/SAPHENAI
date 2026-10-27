@@ -81,9 +81,11 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 | 2 | 13 s | "SAPHEN es tu asistente por WhatsApp que, desde el primer día, ayuda a tu empresa a estar en regla, empezando por la seguridad de los trabajadores. No reemplaza a nadie: acompaña al emprendedor." |
 | 3 | 12 s | "Emprender en Colombia es difícil: solo una de cada tres microempresas llega a los cinco años. Aportamos al objetivo 8 de la ONU: trabajo decente y empresas que crecen." |
 | 4 | 17 s | "Emprender en Colombia es un laberinto de normas, y el emprendedor no tiene quién lo guíe. SAPHEN lo acompaña desde el primer día: hoy con la seguridad laboral, después con contratos, nómina e impuestos. Un solo WhatsApp para estar en regla." |
-| 5 | 15 s | "Nuestro mercado vale unos 840.000 millones de pesos al año en Colombia. Empezamos por los 195.755 negocios de Bogotá que analizamos en la datatón: 82.000 millones. Cuesta 35.000 pesos al mes, la cuarta parte que la competencia." |
+| 5 | 15 s | "Nuestro mercado vale unos 840.000 millones de pesos al año en Colombia. Empezamos por los 195.755 negocios de Bogotá que analizamos en la datatón: 82.000 millones. En dos años queremos acompañar a 400 empresas." |
 | 6 | 15 s | "Lo he construido con asesores, profesores, mentores y el coordinador de emprendimiento. SAPHEN es un negocio de largo plazo con impacto social real, y queremos crecerlo con la universidad. Con el premio lanzamos tres pilotos. Miren cómo funciona." |
 | Demo | 25 s | "El trabajador recibe el mensaje y manda la foto. SAPHEN la guarda con fecha, y en el panel la empresa la ve archivada, con su carpeta lista para la inspección. Para que más empresas lleguen al año cinco, y cada trabajador vuelva sano a casa." |
+
+**27/10, sin precio:** el pitch ya no dice el precio (todavía no está validado); la slide 5 muestra "Validación: datos del DANE" en su lugar, el TAM y el SAM se calculan con una "suscripción anual estimada", y la slide 6 muestra el uso del premio solo por categorías. 258 palabras con demo. Aplicado con `plantilla-santoto/scripts/ajustes_finales_27oct_d.py`.
 
 **Ajuste del 27/10 (261 palabras, unos 1:55):** la slide 4 dice lo que hace la tecnología (avisa, recibe, arma la carpeta de cada empresa) y la slide 6 presenta SAPHEN como negocio de largo plazo con impacto social, de la mano de la universidad. Aplicado con `plantilla-santoto/scripts/ajustes_finales_27oct_c.py`.
 

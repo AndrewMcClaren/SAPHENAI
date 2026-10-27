@@ -141,3 +141,16 @@ La slide 4 dejó las multas y los 4 pasos (el demo y la slide 2 ya muestran cóm
 | ¿Qué de eso funciona hoy? | La seguridad laboral: avisos, pruebas por WhatsApp y carpeta. La app ya tiene un copiloto legal y contable que es la base del siguiente paso, pero todavía no lo ofrecemos. |
 | ¿Por qué empezar por seguridad laboral? | Es obligatoria desde el primer empleado y necesita pruebas cada mes; es donde más papeleo hay. |
 | ¿No es mucho abarcar? | Por eso vamos por etapas: no pasamos a la siguiente hasta que la primera tenga empresas pagando. |
+
+## 13. Sin precio en el pitch: cómo responder si preguntan
+
+El precio ya no se dice en el pitch porque todavía no está validado. Si el jurado pregunta, **no des una cifra**: di qué se necesita y una referencia.
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuánto costaría? | "Será una suscripción mensual por empresa, que se ajusta según cuántos trabajadores tenga. La idea es que cueste una fracción de lo que hoy cobran los programas del mercado o un asesor por horas, para que una empresa pequeña la pueda pagar. El precio exacto lo definimos en los pilotos." |
+| ¿Qué se necesita para operarlo? | "Un número oficial de WhatsApp, inteligencia artificial de pago que proteja los datos y una plataforma con copias de respaldo. Por empresa, el costo de operación es bajo: son mensajes y almacenamiento." |
+| ¿Cómo calcularon el TAM y el SAM sin precio? | "Con una suscripción anual estimada, la que vamos a probar en los pilotos. El número de negocios es oficial del DANE." |
+| ¿En qué van a invertir el premio? | "En tres cosas: un número oficial de WhatsApp, inteligencia artificial que protege los datos de los trabajadores y la plataforma para los tres pilotos." |
+
+**Si insisten en una cifra:** "Estamos probando alrededor de lo que cuesta un almuerzo al mes por empresa, pero lo vamos a validar con los pilotos."
