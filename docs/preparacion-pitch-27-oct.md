@@ -104,3 +104,13 @@ Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empre
 **Cómo mostrarlo:** al terminar la slide 6 ("Les muestro cómo funciona"), cambia a la ventana del video ya abierto y en pausa en el primer cuadro, y dale reproducir. Prueba antes que el video se vea al compartir pantalla. Si la plataforma no deja compartir video, muestra 3 capturas en su lugar y di lo mismo.
 
 **Confírmalo con la organización:** que se puede mostrar un video después de las 6 slides y que cuenta dentro de los 2 minutos.
+
+## 9. Preguntas nuevas de la versión final
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué tiene que ver la datatón con SAPHEN? | Analizamos con la API del DANE los 195.755 negocios de Bogotá: 8 de cada 10 tienen menos de 6 personas, es decir, casi ninguno tiene a alguien dedicado a cumplir las normas. Eso es lo que SAPHEN resuelve. |
+| ¿Quién paga? | La empresa, con una suscripción mensual desde $35.000. Empresas de todos los tamaños, empezando por Bogotá. |
+| ¿Cómo pagan los vendedores informales? | No pagan. Es un programa social con la universidad, financiado por las empresas que sí pagan y buscando alianzas con la Alcaldía y el SENA. |
+| ¿Qué hace hoy el producto? | Pide las pruebas de seguridad laboral por WhatsApp, las guarda con fecha y arma la carpeta para la inspección. Lo demás es hacia dónde vamos. |
+| ¿Cómo funcionaría el programa de estudiantes? | Estudiantes en práctica usan SAPHEN para acompañar a vendedores informales a formalizarse. Ganan experiencia real y el vendedor gana un acompañante. Lo diseñaríamos con la universidad. |
