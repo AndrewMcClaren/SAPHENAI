@@ -3,16 +3,19 @@
 **Pedido del coordinador (26/10):** usar bien el tiempo, preparar las preguntas, tener claras las cifras y los competidores, ser concreto, y saber el costo del producto, cuánto cuesta desarrollarlo y qué hace SAPHEN que la competencia no hace.
 **Guion completo:** notas del orador del `.pptx` y `docs/pitch-v2-plantilla-6.md` (280 palabras). **Fuentes de las cifras:** `docs/datos-cenu-y-supervivencia.md`, `docs/ax1-y-competencia-sst.md`, `docs/inversion-stack-piloto.md`.
 
+**Versión final (27/10):** el pitch no dice el precio (secciones 13 y 14 mandan sobre precio y competencia), la slide 4 es "cómo crece SAPHEN" (sección 12) y el guion final está en las notas del `.pptx` y en `docs/pitch-v2-plantilla-6.md`.
+
 ## 1. El reloj (2:00 en total)
 
 | Slide | Termina en | Idea que no puede faltar |
 |---|---|---|
-| 1 | 0:15 | Ingeniería de Datos, desde primer semestre; datatón del DANE |
-| 2 | 0:30 | La IA ayuda, no reemplaza; flujo de 3 pasos |
-| 3 | 0:47 | 534.444 accidentes en 2025; 85 de cada 100 trabajadores de micro son informales |
-| 4 | 1:25 | 1 de cada 3 microempresas llega al año 5; "no pagaría" → conseguimos las pruebas |
-| 5 | 1:42 | $35.000 por empresa, la cuarta parte de la competencia |
-| 6 | 2:00 | Universidad + premio de $900.000 = 3 pilotos; "que cada trabajador vuelva sano a casa" |
+| 1 | 0:15 | Ingeniería de Datos, empeño desde primer semestre; la datatón del DANE confirmó el problema |
+| 2 | 0:28 | Tu asistente por WhatsApp desde el primer día; acompaña, no reemplaza |
+| 3 | 0:40 | 1 de cada 3 microempresas llega a los 5 años; ODS 8 |
+| 4 | 0:57 | Laberinto de normas; hoy seguridad laboral, después contratos, nómina e impuestos |
+| 5 | 1:12 | TAM $840.000 M, SAM $82.000 M (datatón), 400 empresas en 2 años |
+| 6 | 1:27 | Construido con asesores, profesores, mentores y el coordinador; impacto social; 3 pilotos |
+| Demo | 1:52 | WhatsApp → panel → carpeta; "que cada trabajador vuelva sano a casa" |
 
 **Si vas tarde al llegar a la slide 4 (más de 0:55):** salta "Lo hace un consultor, a mano…" y ve directo a "Uno con veinte años me dijo…". **Nunca recortes la slide 6.**
 
@@ -31,7 +34,7 @@
 
 ## 3. Mercado: TAM, SAM y SOM
 
-Precio supuesto: $35.000 por empresa al mes = **$420.000 al año**.
+Precio interno para el cálculo (no se dice en el pitch): $35.000 por empresa al mes = **$420.000 al año**.
 
 | | Cálculo | Valor al año |
 |---|---|---|
@@ -39,7 +42,7 @@ Precio supuesto: $35.000 por empresa al mes = **$420.000 al año**.
 | **SAM** (Bogotá, validado en la datatón) | 195.755 negocios (DANE, CENU, analizados en la datatón) × $420.000 | **~$82.200 millones** |
 | **SOM** (meta a 2 años) | 400 empresas en Bogotá (0,2 % del SAM) × $420.000 | **~$168 millones** |
 
-Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empresa al mes. El número de negocios es oficial del DANE; la meta de 400 empresas es nuestra."
+Si preguntan: "Son cálculos con una suscripción anual estimada, la que vamos a probar en los pilotos. El número de negocios es oficial del DANE; la meta de 400 empresas es nuestra."
 
 ## 4. Competencia: precios y diferencia
 
@@ -49,7 +52,7 @@ Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empre
 | **SST Master Pro** (Progresst) | Evaluaciones y certificados con IA para asesores | $49.900/mes | Solo capacitaciones por enlace; no recoge pruebas ni arma la carpeta |
 | **Gemini o ChatGPT** | Redactan documentos | ~$20.000/mes | No le escriben al trabajador, no guardan pruebas con fecha |
 | **WhatsApp + Drive + Excel** | Lo que hace hoy el consultor | Gratis | Todo a mano |
-| **SAPHEN** | Pide la prueba por WhatsApp, la guarda con fecha y arma la carpeta de cada empresa | **$35.000 por empresa al mes** | — |
+| **SAPHEN** | Pide la prueba por WhatsApp, la guarda con fecha y arma la carpeta de cada empresa | **Suscripción mensual (precio por validar en los pilotos)** | — |
 
 **La frase:** "Los demás le ayudan al consultor a escribir. SAPHEN consigue las pruebas: le escribe al trabajador por WhatsApp, guarda la foto con fecha y deja la carpeta lista. Y cuesta la cuarta parte que la competencia directa."
 
@@ -61,7 +64,7 @@ Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empre
 | **¿Cuánto cuesta el piloto?** | "Unos $455.000 por 3 meses con 3 consultores: IA de pago que protege los datos, WhatsApp oficial y la plataforma. El mínimo es $208.000." |
 | **¿Cuánto les cuesta operar cada empresa?** | "Unos $3.300 al mes en WhatsApp e IA (estimación con 10 trabajadores y 15 mensajes por trabajador). Cobramos $35.000, así que el margen es alto." |
 | **¿Qué harás con el premio de $900.000?** | "Tres pilotos de 3 meses: $210.000 en WhatsApp oficial e IA que protege los datos, $495.000 en la plataforma y la base de datos con copias de seguridad, y $195.000 en dominio propio y reserva." |
-| **¿Cuánto cuesta el producto?** | "Desde $35.000 por empresa al mes, pagado por el consultor. El precio lo validamos en el piloto." |
+| **¿Cuánto cuesta el producto?** | "Una suscripción mensual por empresa; el precio lo definimos en los pilotos (ver sección 13)." |
 
 ## 6. Preguntas probables (responder en menos de 20 segundos)
 
@@ -110,12 +113,12 @@ Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empre
 | Pregunta | Respuesta |
 |---|---|
 | ¿Qué tiene que ver la datatón con SAPHEN? | Analizamos con la API del DANE los 195.755 negocios de Bogotá: 8 de cada 10 tienen menos de 6 personas, es decir, casi ninguno tiene a alguien dedicado a cumplir las normas. Eso es lo que SAPHEN resuelve. |
-| ¿Quién paga? | La empresa, con una suscripción mensual desde $35.000. Empresas de todos los tamaños, empezando por Bogotá. |
+| ¿Quién paga? | La empresa, con una suscripción mensual. Empresas de todos los tamaños, empezando por Bogotá. |
 | ¿Cómo pagan los vendedores informales? | No pagan. Es un programa social con la universidad, financiado por las empresas que sí pagan y buscando alianzas con la Alcaldía y el SENA. |
 | ¿Qué hace hoy el producto? | Pide las pruebas de seguridad laboral por WhatsApp, las guarda con fecha y arma la carpeta para la inspección. Lo demás es hacia dónde vamos. |
 | ¿Cómo funcionaría el programa de estudiantes? | Estudiantes en práctica usan SAPHEN para acompañar a vendedores informales a formalizarse. Ganan experiencia real y el vendedor gana un acompañante. Lo diseñaríamos con la universidad. |
 
-## 10. Si preguntan por lo que dice la slide 4
+## 10. Si preguntan por lo que dice la slide 4 (versión anterior; manda la sección 12)
 
 | Pregunta | Respuesta |
 |---|---|
@@ -123,7 +126,7 @@ Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empre
 | ¿Cómo se adapta a cada empresa? | Al registrar la empresa se guardan su tamaño y su actividad, y con eso se definen sus obligaciones. Ajustar las reglas por tamaño todavía está en desarrollo. |
 | ¿Cuál es el impacto social concreto? | Más empresas en regla y trabajadores protegidos. Con la universidad queremos llevarlo a quienes menos acceso tienen, por ejemplo con estudiantes en práctica. |
 
-## 11. Slide 4 rediseñada: de dónde sale cada dato
+## 11. Slide 4 rediseñada: de dónde sale cada dato (versión anterior; manda la sección 12)
 
 | Dato | Fuente | Si preguntan |
 |---|---|---|
