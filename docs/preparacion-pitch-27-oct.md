@@ -54,7 +54,7 @@ Si preguntan: "Son cálculos con una suscripción anual estimada, la que vamos a
 | **WhatsApp + Drive + Excel** | Lo que hace hoy el consultor | Gratis | Todo a mano |
 | **SAPHEN** | Pide la prueba por WhatsApp, la guarda con fecha y arma la carpeta de cada empresa | **Suscripción mensual (precio por validar en los pilotos)** | — |
 
-**La frase:** "Los demás le ayudan al consultor a escribir. SAPHEN consigue las pruebas: le escribe al trabajador por WhatsApp, guarda la foto con fecha y deja la carpeta lista. Y cuesta la cuarta parte que la competencia directa."
+**La frase:** "Los demás son programas que alguien tiene que llenar. SAPHEN va a buscar la información: le escribe al trabajador por WhatsApp, guarda la prueba con fecha y deja la carpeta lista."
 
 ## 5. Costos
 
@@ -78,7 +78,7 @@ Si preguntan: "Son cálculos con una suscripción anual estimada, la que vamos a
 | ¿Qué validaste? | Hablé con consultores por LinkedIn: 4 de 4 respondieron y entrevisté a 2 a fondo. Uno de 20 años me dijo que no pagaría por algo que solo redacte, y por eso SAPHEN se enfocó en conseguir las pruebas. Todavía nadie paga. |
 | ¿Qué tienes hoy? | Un prototipo funcional: el trabajador manda la foto por WhatsApp, queda guardada con fecha y el consultor la ve en su panel. |
 | ¿Qué le ofreces hoy al emprendedor? | Es el siguiente paso. La app ya tiene un copiloto legal y contable por WhatsApp; esa es la base. |
-| ¿Y si CumpleSST agrega WhatsApp? | Nosotros nacimos en WhatsApp y cobramos la cuarta parte. Y lo que acumulamos (quién cumple, qué se retrasa) es difícil de copiar. |
+| ¿Y si CumpleSST agrega WhatsApp? | Nosotros nacimos en WhatsApp y para empresas pequeñas. Y lo que acumulamos (quién cumple, qué se retrasa) es difícil de copiar. |
 | ¿Cómo proteges los datos de los trabajadores? | Autorización de cada trabajador antes del primer mensaje (Ley 1581) e IA de pago que no usa los datos para entrenar. Eso es parte del capital semilla. |
 | ¿Qué sigue en 3 meses? | 3 consultores usando SAPHEN cada semana con al menos una empresa real, y el primer pago antes de terminar enero. |
 | ¿Cómo mides el impacto? | Trabajadores con sus pruebas al día, minutos que el consultor deja de perseguir fotos, y empresas que siguen activas. |
@@ -87,7 +87,7 @@ Si preguntan: "Son cálculos con una suscripción anual estimada, la que vamos a
 
 ## 7. Reglas para responder
 
-1. **Primero el dato, después la explicación.** "Treinta y cinco mil pesos por empresa. Es la cuarta parte de CumpleSST."
+1. **Primero el dato, después la explicación.** "195.755 negocios en Bogotá. Los analizamos en la datatón."
 2. **Si no sabes, dilo:** "No lo tengo medido todavía; es lo que vamos a medir en el piloto."
 3. **No inventes cifras.** Usa solo las de esta hoja.
 4. **Ten a mano** la prueba del primer lugar en la datatón.
@@ -132,7 +132,7 @@ Si preguntan: "Son cálculos con una suscripción anual estimada, la que vamos a
 |---|---|---|
 | 8 de cada 10 negocios tienen menos de 6 personas | DANE, CENU 2024 (82,8 % de 1 a 5 personas en Bogotá), analizado en la datatón | "Son los datos del censo que analizamos en la datatón." |
 | Multa de hasta $8,7 millones | Decreto 472 de 2015, hoy en el Decreto 1072: hasta 5 salarios mínimos para una microempresa | "Es el tope para una microempresa por incumplir las normas de seguridad laboral. Si hay un accidente mortal, sube a unos $42 millones." |
-| Cuesta la cuarta parte | $35.000 frente a ~$158.000 por empresa de CumpleSST | "CumpleSST cobra $790.000 al mes por 5 empresas." |
+| (Ya no se dice) Comparación de precio | — | No comparar precios: el precio se define en los pilotos (sección 13). |
 | "SAPHEN la guarda con fecha y la revisa" | La IA lee la foto o el documento al recibirlo | "Revisa que llegó el documento y lo clasifica; el responsable sigue siendo la persona." |
 
 ## 12. Slide 4 final: "cómo crece SAPHEN"

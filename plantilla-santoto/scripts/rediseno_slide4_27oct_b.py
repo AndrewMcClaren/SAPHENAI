@@ -12,7 +12,7 @@ def textos(n,ts):
     for pa,t in zip(por_nombre(n).text_frame.paragraphs,ts): pa.runs[0].text=t
 textos('Bloque problema',["EL PROBLEMA","Un laberinto de normas","Seguridad laboral, contratos, nómina e impuestos, sin nadie que guíe al emprendedor."])
 textos('Bloque propuesta',["LA PROPUESTA","Un asistente desde el primer día","Avisa qué hacer y cuándo, recoge las pruebas por WhatsApp y organiza todo."])
-textos('Bloque diferencial',["LO QUE NOS DIFERENCIA","No hay que llenar nada","SAPHEN va a buscar la información por WhatsApp, a la cuarta parte del precio de la competencia."])
+textos('Bloque diferencial',["LO QUE NOS DIFERENCIA","No hay que llenar nada","SAPHEN va a buscar la información por WhatsApp: sin instalar nada ni aprender un programa nuevo."])
 for x in [x for x in s.shapes if 22<=x.shape_id<=33]:
     x._element.getparent().remove(x._element)
 por_nombre('Titulo prototipo').text_frame.paragraphs[0].runs[0].text='CÓMO CRECE SAPHEN'
