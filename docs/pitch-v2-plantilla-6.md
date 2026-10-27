@@ -77,13 +77,15 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 
 | Slide | Tiempo | Guion |
 |---|---|---|
-| 1 | 17 s | "Soy Andrés Parada, estudiante de Ingeniería de Datos, y desde primer semestre le dedico todo mi empeño a SAPHEN. El sábado ganamos la datatón del Censo Económico del DANE analizando los negocios de Bogotá: ahí confirmamos con datos el problema que SAPHEN resuelve." |
+| 1 | 15 s | "Soy Andrés Parada, estudiante de Ingeniería de Datos, y desde primer semestre le dedico todo mi empeño a SAPHEN. El sábado ganamos la datatón del Censo Económico del DANE, y sus datos confirmaron el problema que SAPHEN resuelve." |
 | 2 | 13 s | "SAPHEN es tu asistente por WhatsApp que, desde el primer día, ayuda a tu empresa a estar en regla, empezando por la seguridad de los trabajadores. No reemplaza a nadie: acompaña al emprendedor." |
-| 3 | 14 s | "Emprender en Colombia es difícil: solo una de cada tres microempresas llega a los cinco años, y en 2025 hubo más de 534.000 accidentes de trabajo. Aportamos al objetivo 8 de la ONU: trabajo decente." |
-| 4 | 12 s | "Hoy las pruebas de que una empresa cumple se pierden entre chats. SAPHEN las pide por WhatsApp, las guarda con fecha y deja la carpeta lista para la inspección." |
-| 5 | 17 s | "Nuestro mercado: más de 2 millones de negocios, unos 840.000 millones de pesos al año. Empezamos por los 195.755 de Bogotá que analizamos en la datatón: 82.000 millones. Cuesta 35.000 pesos al mes, la cuarta parte que la competencia." |
-| 6 | 15 s | "Lo he construido con asesores, profesores, mentores y el coordinador de emprendimiento. Con la universidad, estudiantes en práctica acompañarán a vendedores informales a formalizarse, y con el premio lanzamos tres pilotos. Miren cómo funciona." |
-| Demo | 28 s | "El trabajador recibe el mensaje y manda la foto. SAPHEN la guarda con fecha, y en el panel la empresa la ve archivada, con su carpeta lista para la inspección. Así queremos que más empresas lleguen al año cinco y que cada trabajador vuelva sano a casa." |
+| 3 | 12 s | "Emprender en Colombia es difícil: solo una de cada tres microempresas llega a los cinco años. Aportamos al objetivo 8 de la ONU: trabajo decente y empresas que crecen." |
+| 4 | 17 s | "Nuestra tecnología avisa antes de que algo se venza, recibe por WhatsApp los documentos y las fotos de los trabajadores, y arma la carpeta de cada empresa según su tamaño y su actividad. Así la empresa previene en lugar de correr." |
+| 5 | 15 s | "Nuestro mercado vale unos 840.000 millones de pesos al año en Colombia. Empezamos por los 195.755 negocios de Bogotá que analizamos en la datatón: 82.000 millones. Cuesta 35.000 pesos al mes, la cuarta parte que la competencia." |
+| 6 | 15 s | "Lo he construido con asesores, profesores, mentores y el coordinador de emprendimiento. SAPHEN es un negocio de largo plazo con impacto social real, y queremos crecerlo con la universidad. Con el premio lanzamos tres pilotos. Miren cómo funciona." |
+| Demo | 25 s | "El trabajador recibe el mensaje y manda la foto. SAPHEN la guarda con fecha, y en el panel la empresa la ve archivada, con su carpeta lista para la inspección. Para que más empresas lleguen al año cinco, y cada trabajador vuelva sano a casa." |
+
+**Ajuste del 27/10 (261 palabras, unos 1:55):** la slide 4 dice lo que hace la tecnología (avisa, recibe, arma la carpeta de cada empresa) y la slide 6 presenta SAPHEN como negocio de largo plazo con impacto social, de la mano de la universidad. Aplicado con `plantilla-santoto/scripts/ajustes_finales_27oct_c.py`.
 
 **Versión final (27/10):** SAPHEN como "tu asistente para tener tu empresa en regla desde el primer día"; el cliente es la empresa de cualquier tamaño; la datatón explica el problema desde la slide 1; lo social es un programa con la universidad (estudiantes en práctica con vendedores informales); se dice "Lo he construido con asesores, profesores, mentores y el coordinador de emprendimiento". 260 palabras con demo, unos 1:56. Ajuste aplicado con `plantilla-santoto/scripts/ajustes_finales_27oct_b.py`.
 

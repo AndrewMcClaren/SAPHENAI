@@ -114,3 +114,11 @@ Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empre
 | ¿Cómo pagan los vendedores informales? | No pagan. Es un programa social con la universidad, financiado por las empresas que sí pagan y buscando alianzas con la Alcaldía y el SENA. |
 | ¿Qué hace hoy el producto? | Pide las pruebas de seguridad laboral por WhatsApp, las guarda con fecha y arma la carpeta para la inspección. Lo demás es hacia dónde vamos. |
 | ¿Cómo funcionaría el programa de estudiantes? | Estudiantes en práctica usan SAPHEN para acompañar a vendedores informales a formalizarse. Ganan experiencia real y el vendedor gana un acompañante. Lo diseñaríamos con la universidad. |
+
+## 10. Si preguntan por lo que dice la slide 4
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué quiere decir que "avisa antes de cada vencimiento"? | Cada obligación (capacitación, examen, inspección) tiene fecha. Antes de que se venza, SAPHEN le escribe por WhatsApp a quien debe cumplirla. |
+| ¿Cómo se adapta a cada empresa? | Al registrar la empresa se guardan su tamaño y su actividad, y con eso se definen sus obligaciones. Ajustar las reglas por tamaño todavía está en desarrollo. |
+| ¿Cuál es el impacto social concreto? | Más empresas en regla y trabajadores protegidos. Con la universidad queremos llevarlo a quienes menos acceso tienen, por ejemplo con estudiantes en práctica. |
