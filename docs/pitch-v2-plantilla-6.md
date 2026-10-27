@@ -85,7 +85,7 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 | 6 | 10 s | "Lo he construido con asesores, profesores, mentores y la universidad. Con el premio lanzamos tres pilotos. Les muestro cómo funciona." |
 | Demo | 30 s | "El trabajador recibe el mensaje y manda la foto de la capacitación. SAPHEN la guarda con fecha, y en el panel la empresa ya la ve archivada, con su carpeta lista para la inspección. Así queremos que más empresas lleguen al año cinco y que cada trabajador vuelva sano a casa." |
 
-**27/10, por recomendación del coordinador:** se quitó "Etapa de Ideación" de todas las slides, la slide 5 muestra TAM, SAM y SOM, y el guion de la slide 5 los dice. Total con demo: 249 palabras, unos 1:57. Ajuste aplicado con .
+**27/10, por recomendación del coordinador:** se quitó "Etapa de Ideación" de todas las slides, la slide 5 muestra TAM, SAM y SOM, y el guion de la slide 5 los dice. Total con demo: 249 palabras, unos 1:57. Ajuste aplicado con `plantilla-santoto/scripts/ajustes_finales_27oct.py`.
 
 **Versión con demo (26/10, noche):** slides en 82 s (190 palabras) + demo grabado de 30 s narrado (51 palabras) = 241 palabras, unos 1:52. La versión anterior sin demo queda en `plantilla-santoto/scripts/textos_26oct.py`.
 
