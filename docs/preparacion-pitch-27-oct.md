@@ -154,3 +154,18 @@ El precio ya no se dice en el pitch porque todavía no está validado. Si el jur
 | ¿En qué van a invertir el premio? | "En tres cosas: un número oficial de WhatsApp, inteligencia artificial que protege los datos de los trabajadores y la plataforma para los tres pilotos." |
 
 **Si insisten en una cifra:** "Estamos probando alrededor de lo que cuesta un almuerzo al mes por empresa, pero lo vamos a validar con los pilotos."
+
+## 14. Competencia: respuestas finales (sin cifras de precio)
+
+Fuente: `docs/ax1-y-competencia-sst.md` (8 competidores revisados en octubre de 2026).
+
+| Pregunta | Respuesta (menos de 20 segundos) |
+|---|---|
+| ¿Ya existe algo así en el mercado? | "Sí, hay programas de seguridad laboral, y eso confirma que el problema es real. Revisamos ocho. Casi todos son plataformas web que alguien de la empresa tiene que entrar a llenar, y están pensados para empresas medianas o para consultores." |
+| ¿Qué hacen los demás? | "Guardan documentos, generan formatos y mandan alertas por correo o dentro de la plataforma. CumpleSST, por ejemplo, es un software para consultores; SST Master Pro hace capacitaciones por enlace; Verifty tiene WhatsApp, pero como un complemento que se paga aparte." |
+| ¿Por qué SAPHEN? | "Porque va a buscar la información en lugar de esperar a que alguien la llene. Le escribe al trabajador por WhatsApp, recibe la foto, la guarda con fecha y arma la carpeta. La empresa no tiene que instalar nada ni aprender un programa nuevo." |
+| ¿Qué hacen mejor? | "Tres cosas: el WhatsApp es el centro, no un extra; está pensado para la empresa que no tiene a nadie dedicado a esto; y crece con ella, de la seguridad laboral a contratos, nómina e impuestos, en el mismo chat." |
+| ¿Y si un competidor grande agrega WhatsApp? | "Nosotros nacimos en WhatsApp y para empresas pequeñas. Y con cada empresa aprendemos qué se cumple y qué se atrasa; esa información no se copia de un día para otro." |
+| ¿Por qué no usar ChatGPT o Gemini? | "Ellos responden preguntas y redactan. No le escriben al trabajador, no guardan la prueba con fecha ni saben qué le vence a cada empresa." |
+
+**No digas** "somos los únicos con WhatsApp": Verifty lo tiene como complemento pago. Di "el WhatsApp es el centro, no un extra".
