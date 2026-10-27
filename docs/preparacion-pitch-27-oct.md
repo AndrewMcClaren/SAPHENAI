@@ -13,7 +13,7 @@
 | 2 | 0:28 | Tu asistente por WhatsApp desde el primer día; acompaña, no reemplaza |
 | 3 | 0:40 | 1 de cada 3 microempresas llega a los 5 años; ODS 8 |
 | 4 | 0:57 | Laberinto de normas; hoy seguridad laboral, después contratos, nómina e impuestos |
-| 5 | 1:12 | TAM $840.000 M, SAM $82.000 M (datatón), 400 empresas en 2 años |
+| 5 | 1:13 | TAM $550.000 M (empresas con ARL), SAM $181.600 M (empresas activas de Bogotá), 400 empresas en 2 años |
 | 6 | 1:27 | Construido con asesores, profesores, mentores y el coordinador; impacto social; 3 pilotos |
 | Demo | 1:52 | WhatsApp → panel → carpeta; "que cada trabajador vuelva sano a casa" |
 
@@ -38,11 +38,15 @@ Precio interno para el cálculo (no se dice en el pitch): $35.000 por empresa al
 
 | | Cálculo | Valor al año |
 |---|---|---|
-| **TAM** (todo el país) | Más de 2 millones de negocios (CENU) × $420.000 | **~$840.000 millones** |
-| **SAM** (Bogotá, validado en la datatón) | 195.755 negocios (DANE, CENU, analizados en la datatón) × $420.000 | **~$82.200 millones** |
-| **SOM** (meta a 2 años) | 400 empresas en Bogotá (0,2 % del SAM) × $420.000 | **~$168 millones** |
+| **TAM** (Colombia) | 1.310.396 empresas con trabajadores afiliados a una ARL (Fasecolda, cierre de 2025) × $420.000 | **~$550.000 millones** |
+| **SAM** (Bogotá) | 432.275 empresas activas en Bogotá (Cámara de Comercio de Bogotá, 2025) × $420.000 | **~$181.600 millones** |
+| **SOM** (meta a 2 años) | 400 empresas en Bogotá (0,09 % del SAM) × $420.000 | **~$168 millones** |
 
-Si preguntan: "Son cálculos con una suscripción anual estimada, la que vamos a probar en los pilotos. El número de negocios es oficial del DANE; la meta de 400 empresas es nuestra."
+Si preguntan:
+- "¿Por qué empresas afiliadas a una ARL?" → "Son las que tienen trabajadores, y por eso están obligadas a tener seguridad laboral."
+- "¿Y los 2 millones de negocios del censo?" → "El censo cuenta también puestos en la calle y negocios sin empleados; nosotros contamos solo a quien está obligado a cumplir."
+- "¿Y la datatón?" → "En la datatón analizamos 195.755 negocios de Bogotá con información económica del censo; Bogotá tiene 359.991 en total según el visor del DANE."
+- "¿Cómo calculan el valor sin precio?" → "Con una suscripción anual estimada, la que vamos a probar en los pilotos."
 
 ## 4. Competencia: precios y diferencia
 
