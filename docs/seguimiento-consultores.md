@@ -25,6 +25,8 @@ Solo datos necesarios (Ley 1581): no guardes aquí correos ni teléfonos; esos q
 |---|---|---|---|
 | Martha Helena Hurtado Carrasco | Inversionista ángel, miembro de juntas directivas | Inversión y consejo más adelante. Hoy no hay tracción que mostrarle, y pedirle algo ahora gasta la relación | Después del 30/11, con el primer piloto. Antes del pitch, como mucho, pedirle una opinión de 10 minutos sobre el pitch |
 | Federico López Andrade | CRO en una startup en modo oculto | Consejo sobre cómo venderle a consultores (B2B) | Cuando arranque el piloto pagado. No es prioridad antes del 27 |
+| Belkis Barreto Díaz | Ventas de ciberseguridad, 15 años en tecnología empresarial (ex-F5); fundadora de "Belkis in the Valley", educación en ciberseguridad e IA para LATAM; San Francisco; 11.000 seguidores | Consejo sobre cómo venderle tecnología a empresas y cómo proteger los datos de los trabajadores; visibilidad en LATAM | Ella pidió conectar (27/10). Aceptar y escribirle después del pitch |
+| David Felipe Osorio Méndez | Asuntos públicos y diplomacia corporativa; ONG Fundación Fernando Murillo; Escuela Superior de Guerra; Bogotá | Contacto con entidades públicas y ONG para el programa social (formalización) | Él pidió conectar (27/10). Aceptar; sin mensaje por ahora |
 
 ### Carolina: su pregunta es una buena señal
 
