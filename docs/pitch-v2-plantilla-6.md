@@ -77,13 +77,15 @@ Lo que pide la cartilla para Ideación: el problema real y por qué nadie lo ati
 
 | Slide | Tiempo | Guion |
 |---|---|---|
-| 1 | 15 s | "Soy Andrés Parada, estudiante de Ingeniería de Datos, y desde primer semestre le dedico todo mi empeño a SAPHEN. El sábado ganamos la datatón del Censo Económico del DANE, y sus datos confirmaron el problema que SAPHEN resuelve." |
-| 2 | 13 s | "SAPHEN es tu asistente por WhatsApp que, desde el primer día, ayuda a tu empresa a estar en regla, empezando por la seguridad de los trabajadores. No reemplaza a nadie: acompaña al emprendedor." |
-| 3 | 12 s | "Emprender en Colombia es difícil: solo una de cada tres microempresas llega a los cinco años. Aportamos al objetivo 8 de la ONU: trabajo decente y empresas que crecen." |
-| 4 | 17 s | "Además, el emprendedor enfrenta un laberinto de normas y no tiene quién lo guíe. SAPHEN lo acompaña desde el primer día: hoy con la seguridad laboral, después con contratos, nómina e impuestos. Un solo WhatsApp para estar en regla." |
-| 5 | 15 s | "Nuestro mercado: más de 1,2 millones de empresas con trabajadores afiliados a riesgos laborales, más de 500.000 millones de pesos al año. Empezamos por las más de 430.000 empresas activas de Bogotá: más de 180.000 millones. En dos años, 400 empresas." |
-| 6 | 15 s | "Lo he construido con asesores, profesores, mentores y el coordinador de emprendimiento. SAPHEN es un negocio de largo plazo con impacto social real, y queremos crecerlo con la universidad. Con el premio lanzamos tres pilotos. Miren cómo funciona." |
-| Demo | 25 s | "El trabajador recibe el mensaje y manda la foto. SAPHEN la guarda con fecha, y en el panel la empresa la ve archivada, con todas sus pruebas en orden para una inspección. Para que más empresas lleguen al año cinco, y cada trabajador vuelva sano a casa." |
+| 1 | 14 s | "Soy Andrés Parada, estudiante de Ingeniería de Datos. SAPHEN es un asistente por WhatsApp que ayuda a las empresas a cumplir la ley, sin papeleo. Y ganamos la datatón del DANE con datos de las empresas de Bogotá." |
+| 2 | 18 s | "Un ejemplo. Toda empresa con trabajadores debe demostrar que los capacita y los protege. SAPHEN le escribe al trabajador por WhatsApp, recibe la foto y la guarda con fecha. Si llega el Ministerio del Trabajo, la empresa tiene todo listo." |
+| 3 | 16 s | "¿Por qué importa? Solo una de cada tres microempresas sigue abierta a los cinco años, y en 2025 hubo más de 500.000 accidentes de trabajo. Aportamos al objetivo 8 de la ONU: trabajo decente." |
+| 4 | 9 s | "Hoy empezamos por la seguridad de los trabajadores; después, contratos, nómina e impuestos. Todo en un solo WhatsApp." |
+| 5 | 12 s | "Más de 1,2 millones de empresas con trabajadores deben cumplir estas normas: un mercado de más de 500.000 millones al año. Empezamos por Bogotá." |
+| 6 | 13 s | "Desde primer semestre lo construyo con asesores, profesores, mentores y el coordinador de emprendimiento. Con el premio y la universidad haremos tres pruebas con empresas reales. Miren cómo funciona." |
+| Demo | 25 s | "Juan manda la foto y la empresa la ve guardada con fecha. Así de simple: empresas que cumplen la ley y trabajadores que vuelven sanos a casa." |
+
+**27/10, versión clara (después de la prueba con un amigo):** la idea principal va en la primera frase ("SAPHEN es un asistente por WhatsApp que ayuda a las empresas a cumplir la ley, sin papeleo") y se repite en la portada y en el título de la slide 2; la slide 2 cuenta un ejemplo concreto; sin TAM ni cifras en pesos de más en voz alta (quedan en la slide 5). 210 palabras con demo, para hablar más despacio. Aplicado con `plantilla-santoto/scripts/ajustes_finales_27oct_g.py`. La versión anterior queda en `plantilla-santoto/scripts/textos_27oct_final.py`.
 
 **27/10, cifras verificadas:** el TAM usa 1.234.903 empresas afiliadas a riesgos laborales (Fasecolda, comunicado del 24/09/2025) en lugar de 1.310.396, que no tiene fuente primaria; las fuentes de la slide 3 quedaron con su año o corte; el SOM dice "menos del 0,1 %" y la slide 5 dice "pagará". Aplicado con `plantilla-santoto/scripts/ajustes_finales_27oct_f.py`. Detalle en `docs/mercado-cifras-oficiales-27oct.md`.
 

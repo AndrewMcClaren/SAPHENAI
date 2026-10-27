@@ -9,13 +9,13 @@
 
 | Slide | Termina en | Idea que no puede faltar |
 |---|---|---|
-| 1 | 0:15 | Ingeniería de Datos, empeño desde primer semestre; la datatón del DANE confirmó el problema |
-| 2 | 0:28 | Tu asistente por WhatsApp desde el primer día; acompaña, no reemplaza |
-| 3 | 0:40 | 1 de cada 3 microempresas llega a los 5 años; ODS 8 |
-| 4 | 0:57 | Laberinto de normas; hoy seguridad laboral, después contratos, nómina e impuestos |
-| 5 | 1:13 | TAM más de $500.000 M (más de 1,2 millones de empresas con riesgos laborales), SAM más de $180.000 M (empresas activas de Bogotá), 400 empresas en 2 años |
-| 6 | 1:27 | Construido con asesores, profesores, mentores y el coordinador; impacto social; 3 pilotos |
-| Demo | 1:52 | WhatsApp → panel → carpeta; "que cada trabajador vuelva sano a casa" |
+| 1 | 0:14 | **La idea en una frase:** "SAPHEN es un asistente por WhatsApp que ayuda a las empresas a cumplir la ley, sin papeleo" + datatón del DANE |
+| 2 | 0:32 | El ejemplo: SAPHEN le escribe al trabajador, recibe la foto y la guarda; si llega el Ministerio del Trabajo, todo está listo |
+| 3 | 0:48 | 1 de cada 3 microempresas sigue abierta a los 5 años; más de 500.000 accidentes; ODS 8 |
+| 4 | 0:57 | Hoy seguridad de los trabajadores; después contratos, nómina e impuestos |
+| 5 | 1:09 | Más de 1,2 millones de empresas; más de 500.000 millones al año; empezamos por Bogotá |
+| 6 | 1:22 | Desde primer semestre, con asesores, profesores, mentores y el coordinador; premio y universidad: 3 pruebas |
+| Demo | 1:47 | Juan manda la foto; "empresas que cumplen la ley y trabajadores que vuelven sanos a casa" |
 
 **Si vas tarde al llegar a la slide 4 (más de 0:55):** salta "Lo hace un consultor, a mano…" y ve directo a "Uno con veinte años me dijo…". **Nunca recortes la slide 6.**
 
