@@ -19,7 +19,7 @@ Es la API del Visor Interactivo, no una API pública documentada para terceros: 
 ## Cifras verificadas que sirven para el pitch
 
 ### Supervivencia (el problema grande)
-- **Solo el 33,5 % de las empresas creadas en Colombia sigue activa a los 5 años** (cohorte 2017 → 2022: 98.696 de 296.896). **Microempresas: 33,4 %**; pequeñas 60,9 %; medianas 73,7 %. Fuente: Confecámaras, "La supervivencia empresarial en Colombia", con datos del RUES (Infobae, 16/05/2023; La FM).
+- **Solo el 32,1 % de las empresas creadas en Colombia en 2019 seguía activa en 2024** (98.383 de 306.607); **microempresas: 32 %**; pequeñas, medianas y grandes: más del 64 %. Fuente: Confecámaras con BID Invest, octubre de 2025. El estudio anterior (mayo de 2023, cohorte 2017 → 2022) daba 33,5 % en total y 33,4 % en microempresas; la cifra "98.696 de 296.896" que se citaba antes da 33,2 %, no 33,5 %.
 - **Entre los factores que el mismo estudio asocia con sobrevivir está la formalización jurídica** (además del tamaño, el crédito y estar en un clúster). Es el puente con SAPHEN: mantenerse en regla no es solo evitar multas, está asociado a permanecer.
 - La OCDE está por encima del 40 % a 5 años.
 

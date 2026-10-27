@@ -13,7 +13,7 @@
 | 2 | 0:28 | Tu asistente por WhatsApp desde el primer día; acompaña, no reemplaza |
 | 3 | 0:40 | 1 de cada 3 microempresas llega a los 5 años; ODS 8 |
 | 4 | 0:57 | Laberinto de normas; hoy seguridad laboral, después contratos, nómina e impuestos |
-| 5 | 1:13 | TAM $550.000 M (empresas con ARL), SAM $181.600 M (empresas activas de Bogotá), 400 empresas en 2 años |
+| 5 | 1:13 | TAM más de $500.000 M (más de 1,2 millones de empresas con riesgos laborales), SAM más de $180.000 M (empresas activas de Bogotá), 400 empresas en 2 años |
 | 6 | 1:27 | Construido con asesores, profesores, mentores y el coordinador; impacto social; 3 pilotos |
 | Demo | 1:52 | WhatsApp → panel → carpeta; "que cada trabajador vuelva sano a casa" |
 
@@ -23,14 +23,14 @@
 
 | Cifra | Fuente |
 |---|---|
-| **33,4 %** de las microempresas sigue viva a los 5 años (empresas creadas en 2017) | Confecámaras, con datos del RUES |
+| **32 %** de las microempresas sigue activa a los 5 años (306.607 empresas creadas en 2019; 98.383 seguían activas en 2024). El estudio anterior (2017→2022) daba 33,4 % | Confecámaras con BID Invest, octubre de 2025 (datos del RUES) |
 | **195.755** negocios en Bogotá; **82,8 %** tiene de 1 a 5 personas | DANE, Censo Económico (CENU) 2024 |
 | **47 %** de los negocios de Bogotá son comercio al por menor | DANE, CENU |
-| **49 %** de los negocios del país tiene RUT | DANE, CENU, tercera entrega (mayo de 2026) |
+| **49,2 %** de los negocios que dieron información (unos 1,55 millones) tiene RUT | DANE, CENU, tercera entrega (mayo de 2026). Sobre los 2.005.613 negocios sería 37,9 %: no decir "la mitad de los negocios del país" |
 | **534.444** accidentes de trabajo y **438** muertes en 2025 | Consejo Colombiano de Seguridad, con datos de Fasecolda |
 | **85,1 %** de los trabajadores de microempresas son informales | DANE, GEIH |
 | **+170.000** licencias en seguridad laboral expedidas | MinSalud 2013-2022 |
-| **~300.000** unidades productivas nuevas al año (296.896 en 2017) | Confecámaras |
+| **297.475** empresas creadas en 2024 (173.907 en el primer semestre de 2025) | Confecámaras |
 
 ## 3. Mercado: TAM, SAM y SOM
 
@@ -38,7 +38,7 @@ Precio interno para el cálculo (no se dice en el pitch): $35.000 por empresa al
 
 | | Cálculo | Valor al año |
 |---|---|---|
-| **TAM** (Colombia) | 1.310.396 empresas con trabajadores afiliados a una ARL (Fasecolda, cierre de 2025) × $420.000 | **~$550.000 millones** |
+| **TAM** (Colombia) | 1.234.903 empresas con trabajadores afiliados a riesgos laborales (Fasecolda, corte a mitad de 2025) × $420.000 | **~$518.700 millones** ("más de $500.000 millones") |
 | **SAM** (Bogotá) | 432.275 empresas activas en Bogotá (Cámara de Comercio de Bogotá, 2025) × $420.000 | **~$181.600 millones** |
 | **SOM** (meta a 2 años) | 400 empresas en Bogotá (0,09 % del SAM) × $420.000 | **~$168 millones** |
 
@@ -87,7 +87,7 @@ Si preguntan:
 | ¿Qué sigue en 3 meses? | 3 consultores usando SAPHEN cada semana con al menos una empresa real, y el primer pago antes de terminar enero. |
 | ¿Cómo mides el impacto? | Trabajadores con sus pruebas al día, minutos que el consultor deja de perseguir fotos, y empresas que siguen activas. |
 | ¿Qué sector es el más grande? | Comercio al por menor: 47 % de los negocios de Bogotá. El al por mayor es más pequeño, pero el que más factura. |
-| ¿Qué es la datatón? | El sábado, en la datatón del Censo Económico del DANE, analizamos con la API oficial los 195.755 negocios de Bogotá. |
+| ¿Qué es la datatón? | El sábado, en la datatón del Censo Económico del DANE, analizamos con la API oficial 195.755 negocios de Bogotá, los que tienen información económica; Bogotá tiene 359.991 en total. |
 
 ## 7. Reglas para responder
 
@@ -116,7 +116,7 @@ Si preguntan:
 
 | Pregunta | Respuesta |
 |---|---|
-| ¿Qué tiene que ver la datatón con SAPHEN? | Analizamos con la API del DANE los 195.755 negocios de Bogotá: 8 de cada 10 tienen menos de 6 personas, es decir, casi ninguno tiene a alguien dedicado a cumplir las normas. Eso es lo que SAPHEN resuelve. |
+| ¿Qué tiene que ver la datatón con SAPHEN? | Analizamos con la API del DANE 195.755 negocios de Bogotá: 8 de cada 10 tienen menos de 6 personas, es decir, casi ninguno tiene a alguien dedicado a cumplir las normas. Eso es lo que SAPHEN resuelve. |
 | ¿Quién paga? | La empresa, con una suscripción mensual. Empresas de todos los tamaños, empezando por Bogotá. |
 | ¿Cómo pagan los vendedores informales? | No pagan. Es un programa social con la universidad, financiado por las empresas que sí pagan y buscando alianzas con la Alcaldía y el SENA. |
 | ¿Qué hace hoy el producto? | Pide las pruebas de seguridad laboral por WhatsApp, las guarda con fecha y arma la carpeta para la inspección. Lo demás es hacia dónde vamos. |
@@ -157,7 +157,7 @@ El precio ya no se dice en el pitch porque todavía no está validado. Si el jur
 |---|---|
 | ¿Cuánto costaría? | "Será una suscripción mensual por empresa, que se ajusta según cuántos trabajadores tenga. La idea es que cueste una fracción de lo que hoy cobran los programas del mercado o un asesor por horas, para que una empresa pequeña la pueda pagar. El precio exacto lo definimos en los pilotos." |
 | ¿Qué se necesita para operarlo? | "Un número oficial de WhatsApp, inteligencia artificial de pago que proteja los datos y una plataforma con copias de respaldo. Por empresa, el costo de operación es bajo: son mensajes y almacenamiento." |
-| ¿Cómo calcularon el TAM y el SAM sin precio? | "Con una suscripción anual estimada, la que vamos a probar en los pilotos. El número de negocios es oficial del DANE." |
+| ¿Cómo calcularon el TAM y el SAM sin precio? | "Con una suscripción anual estimada, la que vamos a probar en los pilotos. Los conteos son de Fasecolda y de la Cámara de Comercio de Bogotá." |
 | ¿En qué van a invertir el premio? | "En tres cosas: un número oficial de WhatsApp, inteligencia artificial que protege los datos de los trabajadores y la plataforma para los tres pilotos." |
 
 **Si insisten en una cifra:** "Estamos probando alrededor de lo que cuesta un almuerzo al mes por empresa, pero lo vamos a validar con los pilotos."
@@ -176,3 +176,17 @@ Fuente: `docs/ax1-y-competencia-sst.md` (8 competidores revisados en octubre de 
 | ¿Por qué no usar ChatGPT o Gemini? | "Ellos responden preguntas y redactan. No le escriben al trabajador, no guardan la prueba con fecha ni saben qué le vence a cada empresa." |
 
 **No digas** "somos los únicos con WhatsApp": Verifty lo tiene como complemento pago. Di "el WhatsApp es el centro, no un extra".
+
+## 15. Cifras verificadas el 27/10 y preguntas sobre los datos
+
+Verificación contra fuentes originales (detalle en `docs/mercado-cifras-oficiales-27oct.md`):
+- **No decir:** "1.310.396 empresas afiliadas" (sin fuente primaria), "12,83 millones de trabajadores en 2025" (es del primer trimestre), "los 195.755 negocios de Bogotá" como si fueran todos, "534.444 accidentes calificados" o "con datos de Fasecolda", "el 85 % de las microempresas son informales" (es un porcentaje de personas), "el 92,4 % de las 432.275 empresas son micro" (otro universo y otro corte), "1.805.564 empresas activas" con siete dígitos (solo está en prensa) y "estar en regla hace que la empresa sobreviva" (el estudio no mide esa causa).
+
+| Pregunta | Respuesta (menos de 20 segundos) |
+|---|---|
+| ¿De dónde sale el 1 de cada 3? | "Confecámaras con BID Invest, 2025: de 306.607 empresas creadas en 2019, solo el 32 % seguía activa en 2024; en las microempresas, también el 32 %." |
+| ¿El 85 % son microempresas informales? | "Son personas, no empresas: el 85 % de quienes trabajan en negocios de hasta 10 personas es informal. En todo el país es el 54,8 %. DANE, junio a agosto de 2026." |
+| ¿Los 534.444 accidentes incluyen a los informales? | "No. Son los de los 13,5 millones de trabajadores afiliados a riesgos laborales. Los informales no entran en la cuenta, así que el número real es mayor." |
+| ¿Por qué el mercado son las empresas afiliadas a riesgos laborales y no los 2 millones del censo? | "La seguridad laboral es obligatoria para quien tiene trabajadores, y esas son las empresas que los tienen afiliados. El censo cuenta también ventas en la calle y negocios de una sola persona." |
+| ¿Todas las empresas de Bogotá necesitan esto? | "No, solo las que tienen trabajadores. Por eso Bogotá es nuestro techo, y la meta a dos años es menos del 0,1 %: 400 empresas." |
+| ¿Qué es una microempresa? | "Para el DANE, la de hasta 10 personas. Confecámaras la clasifica con los datos del registro mercantil. En los dos casos es el negocio más pequeño." |
