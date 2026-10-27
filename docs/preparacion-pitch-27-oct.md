@@ -36,10 +36,10 @@ Precio supuesto: $35.000 por empresa al mes = **$420.000 al año**.
 | | Cálculo | Valor al año |
 |---|---|---|
 | **TAM** (todo el país) | Más de 2 millones de negocios (CENU) × $420.000 | **~$840.000 millones** |
-| **SAM** (por el canal del consultor) | ~10.000 consultores (estimación propia) × 7 empresas (dato de una entrevista) × $420.000 | **~$29.400 millones** |
-| **SOM** (meta a 2 años, Bogotá) | 50 consultores × 7 empresas × $420.000 | **~$147 millones** |
+| **SAM** (Bogotá, validado en la datatón) | 195.755 negocios (DANE, CENU, analizados en la datatón) × $420.000 | **~$82.200 millones** |
+| **SOM** (meta a 2 años) | 400 empresas en Bogotá (0,2 % del SAM) × $420.000 | **~$168 millones** |
 
-Si preguntan: "Los 10.000 consultores son una estimación propia, y las 7 empresas salen de una entrevista. El piloto las valida."
+Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empresa al mes. El número de negocios es oficial del DANE; la meta de 400 empresas es nuestra."
 
 ## 4. Competencia: precios y diferencia
 
