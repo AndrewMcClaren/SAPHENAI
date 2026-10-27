@@ -8,7 +8,8 @@
 | Dato | Cifra | Fuente | Qué tan sólida |
 |---|---|---|---|
 | Unidades económicas urbanas en Colombia | **2.005.613** | DANE, Censo Económico Nacional Urbano 2024 (resultados preliminares) | Oficial. Incluye negocios sin trabajadores y sin registro |
-| Unidades económicas en Bogotá | **360.565** (18 % del país) | DANE, CENU 2024 (preliminar) | Oficial |
+| Unidades económicas en Bogotá | **359.991** (Visor CENU, consultado el 27/10/2026); 360.565 en el comunicado preliminar | DANE, Visor del Censo Económico Nacional Urbano | Oficial. **Usar 359.991**, que es la cifra del visor actual |
+| Sectores en Bogotá | Comercio 55,1 % · Servicios 33,4 % · el resto industria, transporte, construcción y otros | DANE, Visor CENU (27/10/2026) | Oficial |
 | Unidades de Bogotá con información económica 2023 | **195.755** | DANE, CENU, módulo de referencia sectorial 2023 (API usada en la datatón) | Oficial. **Es un subconjunto**, no el total de Bogotá |
 | Empresas activas (formales) en Colombia, cierre 2025 | **1.805.564** | Confecámaras con datos del RUES (vía prensa) | Gremial/oficial; verificar en el informe de Confecámaras |
 | Empresas afiliadas a riesgos laborales (ARL), cierre 2025 | **1.310.396** (1,28 millones en el primer trimestre) | Fasecolda (vía documento técnico de estadísticas del SGRL y ACHC) | Gremial; **es la cifra más cercana a "empresas obligadas a tener SG-SST"**, porque son las que tienen trabajadores afiliados |
@@ -21,7 +22,7 @@
 
 ## Corrección importante para el pitch
 
-Hoy el guion dice "Empezamos por **los 195.755 negocios de Bogotá**". Bogotá tiene **360.565** unidades según el CENU; las 195.755 son las que tienen información económica en el módulo que se analizó en la datatón. Hay que decir "**analizamos 195.755 negocios de Bogotá**" (sin "los"), o usar el total.
+Hoy el guion dice "Empezamos por **los 195.755 negocios de Bogotá**". Bogotá tiene **359.991** unidades según el visor del CENU; las 195.755 son las que tienen información económica en el módulo que se analizó en la datatón. Hay que decir "**analizamos 195.755 negocios de Bogotá**" (sin "los"), o usar el total.
 
 ## Propuesta de TAM, SAM y SOM con estas cifras
 
