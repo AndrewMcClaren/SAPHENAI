@@ -122,3 +122,12 @@ Si preguntan: "Son cálculos con el precio que vamos a probar, $35.000 por empre
 | ¿Qué quiere decir que "avisa antes de cada vencimiento"? | Cada obligación (capacitación, examen, inspección) tiene fecha. Antes de que se venza, SAPHEN le escribe por WhatsApp a quien debe cumplirla. |
 | ¿Cómo se adapta a cada empresa? | Al registrar la empresa se guardan su tamaño y su actividad, y con eso se definen sus obligaciones. Ajustar las reglas por tamaño todavía está en desarrollo. |
 | ¿Cuál es el impacto social concreto? | Más empresas en regla y trabajadores protegidos. Con la universidad queremos llevarlo a quienes menos acceso tienen, por ejemplo con estudiantes en práctica. |
+
+## 11. Slide 4 rediseñada: de dónde sale cada dato
+
+| Dato | Fuente | Si preguntan |
+|---|---|---|
+| 8 de cada 10 negocios tienen menos de 6 personas | DANE, CENU 2024 (82,8 % de 1 a 5 personas en Bogotá), analizado en la datatón | "Son los datos del censo que analizamos en la datatón." |
+| Multa de hasta $8,7 millones | Decreto 472 de 2015, hoy en el Decreto 1072: hasta 5 salarios mínimos para una microempresa | "Es el tope para una microempresa por incumplir las normas de seguridad laboral. Si hay un accidente mortal, sube a unos $42 millones." |
+| Cuesta la cuarta parte | $35.000 frente a ~$158.000 por empresa de CumpleSST | "CumpleSST cobra $790.000 al mes por 5 empresas." |
+| "SAPHEN la guarda con fecha y la revisa" | La IA lee la foto o el documento al recibirlo | "Revisa que llegó el documento y lo clasifica; el responsable sigue siendo la persona." |
